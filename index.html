@@ -5,6 +5,42 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#10344a">
 <title>موقع المنهج — أسئلة ومراجعات وفهم</title>
+<script>
+/* static-host shim: the bundle was built for the Instinct file viewer and expects
+   window.instinctFile. Provide the parts it uses, backed by localStorage. */
+(function () {
+  var seg = location.pathname.split("/")[1] || "";
+  var base = seg ? "/" + seg : "";
+  function currentRoute() {
+    var p = location.pathname;
+    if (base && p.indexOf(base) === 0) p = p.slice(base.length);
+    if (p === "/index.html") p = "/";
+    if (!p) p = "/";
+    return p + location.search + location.hash;
+  }
+  function request(op, args) {
+    args = args || {};
+    try {
+      if (op === "local.read") {
+        var v = localStorage.getItem("ame:" + args.key);
+        return Promise.resolve(v === null ? { status: "memory" } : { status: "saved", value: v });
+      }
+      if (op === "local.write") {
+        localStorage.setItem("ame:" + args.key, args.value);
+        return Promise.resolve({ status: "saved" });
+      }
+    } catch (e) {}
+    return Promise.resolve({ status: "memory" });
+  }
+  window.instinctFile = {
+    initialRoute: currentRoute(),
+    route: function (p) {
+      try { history.replaceState(history.state, "", base + p); } catch (e) {}
+    },
+    request: request
+  };
+})();
+</script>
 <link rel="stylesheet" href="./main.css">
 </head>
 <body>
