@@ -17054,14 +17054,103 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   // src/audio_ma.ts
   var MODEL_A_CLIPS = {};
 
-  // src/photos/mascot-cat.png
-  var mascot_cat_default = "./assets/OAUMJ4VF.png";
+  // src/Mascots.tsx
+  var import_jsx_runtime27 = __toESM(require_jsx_runtime());
+  function Zaki({ state = "idle" }) {
+    return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("svg", { viewBox: "0 0 64 64", className: `zk-fig zk-zaki is-${state}`, role: "img", "aria-label": "\u0632\u0643\u064A", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("g", { className: "zk-fig-body", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M15 24.5 L16.6 9.6 L28.4 16.6 Z", fill: "var(--fig-fill)", stroke: "var(--fig-ink)", strokeWidth: "2.4", strokeLinejoin: "round" }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M49 24.5 L47.4 9.6 L35.6 16.6 Z", fill: "var(--fig-fill)", stroke: "var(--fig-ink)", strokeWidth: "2.4", strokeLinejoin: "round" }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M18.8 20.4 L19.5 13.8 L24.9 17.2 Z", fill: "var(--fig-accent)", opacity: ".5" }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M45.2 20.4 L44.5 13.8 L39.1 17.2 Z", fill: "var(--fig-accent)", opacity: ".5" }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("ellipse", { cx: "32", cy: "34", rx: "18.6", ry: "15.6", fill: "var(--fig-fill)", stroke: "var(--fig-ink)", strokeWidth: "2.4" }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("g", { stroke: "var(--fig-accent)", strokeWidth: "2", fill: "none", strokeLinecap: "round", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("circle", { cx: "25", cy: "32.4", r: "6.2" }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("circle", { cx: "39", cy: "32.4", r: "6.2" }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M31.2 32.4 h1.6" }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M18.9 30.8 l-2.6 -1.3" }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M45.1 30.8 l2.6 -1.3" })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("g", { className: "zk-glint", fill: "#fff", opacity: ".55", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("circle", { cx: "22.6", cy: "30.2", r: "1.3" }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("circle", { cx: "36.6", cy: "30.2", r: "1.3" })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("g", { className: "zk-eyes", fill: "var(--fig-ink)", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("circle", { cx: "25", cy: "32.4", r: "1.9" }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("circle", { cx: "39", cy: "32.4", r: "1.9" })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("g", { className: "zk-eyes-happy", stroke: "var(--fig-ink)", strokeWidth: "1.9", fill: "none", strokeLinecap: "round", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M22.4 33.2 q2.6 -3.2 5.2 0" }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M36.4 33.2 q2.6 -3.2 5.2 0" })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M32 37.4 l-1.9 -1.6 h3.8 z", fill: "var(--fig-accent)" }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { className: "zk-mouth", d: "M32 37.4 q-2.2 2.6 -4.2 .5 M32 37.4 q2.2 2.6 4.2 .5", stroke: "var(--fig-ink)", strokeWidth: "1.5", fill: "none", strokeLinecap: "round" }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("ellipse", { className: "zk-mouth-o", cx: "32", cy: "39.6", rx: "2.1", ry: "2.4", fill: "none", stroke: "var(--fig-ink)", strokeWidth: "1.5" }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("g", { stroke: "var(--fig-ink)", strokeWidth: "1.2", opacity: ".4", strokeLinecap: "round", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M14.2 33.4 h-4.2" }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M14.6 36.6 h-4.2" }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M49.8 33.4 h4.2" }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M49.4 36.6 h4.2" })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M22.5 44.6 q9.5 4.2 19 0", fill: "none", stroke: "var(--fig-accent)", strokeWidth: "2.6", strokeLinecap: "round" }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("circle", { cx: "32", cy: "47.6", r: "2.4", fill: "var(--fig-accent)", stroke: "var(--fig-fill)", strokeWidth: "1.2" })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("g", { className: "zk-spark", fill: "var(--fig-accent)", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M53 11 l1.3 3.1 3.1 1.3 -3.1 1.3 -1.3 3.1 -1.3 -3.1 -3.1 -1.3 3.1 -1.3 z" }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M10.5 14 l.9 2.1 2.1 .9 -2.1 .9 -.9 2.1 -.9 -2.1 -2.1 -.9 2.1 -.9 z" })
+      ] })
+    ] });
+  }
+  function Basiit({ state = "idle" }) {
+    return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("svg", { viewBox: "0 0 64 64", className: `zk-fig zk-basiit is-${state}`, role: "img", "aria-label": "\u0628\u0633\u064A\u0637", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("g", { className: "zk-fig-body", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M32 13.5 v-4.6", stroke: "var(--fig-ink)", strokeWidth: "2", strokeLinecap: "round" }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("circle", { cx: "32", cy: "6.6", r: "2.9", fill: "var(--fig-accent)" }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(
+          "path",
+          {
+            className: "zk-bubble",
+            d: "M32 12 c10.8 0 19.5 7.4 19.5 16.8 c0 9.4 -8.7 16.8 -19.5 16.8 c-2.4 0 -4.8 -.4 -6.9 -1.1 l-8.4 4 l1.8 -6.3 c-3.5 -3.1 -6 -7.7 -6 -13.4 c0 -9.4 8.7 -16.8 19.5 -16.8 z",
+            fill: "var(--fig-fill)",
+            stroke: "var(--fig-ink)",
+            strokeWidth: "2.4",
+            strokeLinejoin: "round"
+          }
+        ),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("circle", { cx: "19.6", cy: "30.4", r: "3.1", fill: "var(--fig-accent)", opacity: ".25" }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("circle", { cx: "44.4", cy: "30.4", r: "3.1", fill: "var(--fig-accent)", opacity: ".25" }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("g", { className: "zk-glint", fill: "#fff", opacity: ".55", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("circle", { cx: "22.6", cy: "30.2", r: "1.3" }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("circle", { cx: "36.6", cy: "30.2", r: "1.3" })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("g", { className: "zk-eyes", fill: "var(--fig-ink)", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("circle", { cx: "26", cy: "27.6", r: "2.5" }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("circle", { cx: "38", cy: "27.6", r: "2.5" })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("g", { className: "zk-eyes-happy", stroke: "var(--fig-ink)", strokeWidth: "2", fill: "none", strokeLinecap: "round", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M23.1 28.2 q2.9 -3.3 5.8 0" }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M35.1 28.2 q2.9 -3.3 5.8 0" })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { className: "zk-mouth", d: "M28 33.8 q4 3.4 8 0", stroke: "var(--fig-ink)", strokeWidth: "1.9", fill: "none", strokeLinecap: "round" }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("circle", { className: "zk-mouth-o", cx: "32", cy: "35", r: "2.4", fill: "none", stroke: "var(--fig-ink)", strokeWidth: "1.7" })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("g", { className: "zk-spark", fill: "var(--fig-accent)", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M53 10 l1.2 2.9 2.9 1.2 -2.9 1.2 -1.2 2.9 -1.2 -2.9 -2.9 -1.2 2.9 -1.2 z" }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M11 16 l.9 2.1 2.1 .9 -2.1 .9 -.9 2.1 -.9 -2.1 -2.1 -.9 2.1 -.9 z" })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("g", { className: "zk-dots", fill: "var(--fig-accent)", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("circle", { cx: "44.5", cy: "46.5", r: "1.7" }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("circle", { cx: "49.5", cy: "46.5", r: "1.7" }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("circle", { cx: "54.5", cy: "46.5", r: "1.7" })
+      ] })
+    ] });
+  }
+
+  // src/site.ts
+  var SITE_TAGLINE = "AME Senior 27";
 
   // src/photos/ame-logo.svg
   var ame_logo_default = "./assets/FBILZIIA.svg";
-
-  // src/photos/mascot-bouncy.png
-  var mascot_bouncy_default = "./assets/QDDJBFYP.png";
 
   // src/Ask.tsx
   var import_react30 = __toESM(require_react());
@@ -17143,8 +17232,14 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     return remainingSubjects();
   }
 
+  // src/photos/mascot-cat.png
+  var mascot_cat_default = "./assets/OAUMJ4VF.png";
+
+  // src/photos/mascot-bouncy.png
+  var mascot_bouncy_default = "./assets/QDDJBFYP.png";
+
   // src/Ask.tsx
-  var import_jsx_runtime27 = __toESM(require_jsx_runtime());
+  var import_jsx_runtime28 = __toESM(require_jsx_runtime());
   var STOP = new Set("\u0645\u0646 \u0641\u064A \u0639\u0646 \u0639\u0644\u0649 \u0627\u0644\u0649 \u0625\u0644\u0649 \u0627\u0644\u0644\u064A \u0627\u064A\u0647 \u0625\u064A\u0647 \u0647\u0648 \u0647\u064A \u0647\u0645\u0627 \u0645\u0627 \u0644\u0627 \u0627\u0646 \u0623\u0646 \u0627\u0648 \u0623\u0648 \u0648 \u064A\u0627 \u062F\u0647 \u062F\u064A \u0643\u062F\u0647 \u0645\u0645\u0643\u0646 \u0639\u0627\u064A\u0632 \u0639\u0627\u0648\u0632 \u0627\u0639\u0631\u0641 \u0623\u0639\u0631\u0641 \u064A\u0639\u0646\u064A \u0645\u0639 \u062B\u0645 \u0642\u062F \u0643\u0644 \u0628\u0639\u0636 \u063A\u064A\u0631 \u0628\u064A\u0646 \u0639\u0646\u062F \u0644\u0645\u0627 \u0644\u0643\u0646 \u0625\u0646 \u0627\u0632\u0627\u064A \u0625\u0632\u0627\u064A \u0627\u0645\u062A\u0649 \u0644\u064A\u0647 \u0644\u064A\u0634 \u0647\u0644 \u0641\u064A\u0647 \u0641\u064A\u0647\u0627 \u0643\u0627\u0646 \u0643\u0627\u0646\u062A \u064A\u0643\u0648\u0646 \u062A\u0643\u0648\u0646 \u062F\u0647 \u062F\u064A\u0647 \u062F\u0629 \u062F\u0627 \u0643\u0645\u0627\u0646 \u0628\u0631\u0636\u0647 \u0628\u0631\u0636\u0648 \u0627\u064A\u0647 \u064A\u0639\u0646\u064A \u062D\u0627\u062C\u0629 \u062D\u0627\u062C\u0647 \u0644\u064A\u0647 \u0644\u064A\u0629 \u0627\u0632\u0627\u0649".split(/\s+/).filter(Boolean));
   function norm(s) {
     return (s || "").replace(/[\u064B-\u0652\u0670\u0640]/g, "").replace(/[أإآٱ]/g, "\u0627").replace(/ى/g, "\u064A").replace(/ئ/g, "\u064A").replace(/ؤ/g, "\u0648").replace(/ة/g, "\u0647").replace(/[^\p{L}\p{N}]+/gu, " ").toLowerCase();
@@ -17305,34 +17400,34 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   }
   function ExplainCard({ hit }) {
     const e2 = hit.e;
-    return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "zk-ask-card", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "zk-ask-who", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("img", { src: mascot_cat_default, alt: "\u0632\u0643\u064A", width: 28, height: 28 }),
-        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("span", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("b", { children: "\u0632\u0643\u064A" }),
+    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-ask-card", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-ask-who", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("img", { src: mascot_cat_default, alt: "\u0632\u0643\u064A", width: 28, height: 28 }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("b", { children: "\u0632\u0643\u064A" }),
           " \u0644\u0642\u0649 \u0627\u0644\u0634\u0631\u062D \u062F\u0647"
         ] })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("p", { className: "zk-ask-src", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("p", { className: "zk-ask-src", children: [
         `${e2.sname} \xB7 ${e2.ltitle}`,
         e2.head ? ` \xB7 ${e2.head}` : ""
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "zk-ask-text", children: clip(e2.text, 520) }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Link, { to: e2.to, className: "zk-ask-open", children: "\u0627\u0641\u062A\u062D \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0629 \u0643\u0627\u0645\u0644\u0629" })
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-ask-text", children: clip(e2.text, 520) }),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: e2.to, className: "zk-ask-open", children: "\u0627\u0641\u062A\u062D \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0629 \u0643\u0627\u0645\u0644\u0629" })
     ] });
   }
   function QuestionCard({ hit }) {
     const e2 = hit.e;
-    return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "zk-ask-card", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "zk-ask-who", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("img", { src: mascot_bouncy_default, alt: "\u0628\u0633\u064A\u0637", width: 28, height: 28 }),
-        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("span", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("b", { children: "\u0628\u0633\u064A\u0637" }),
+    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-ask-card", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-ask-who", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("img", { src: mascot_bouncy_default, alt: "\u0628\u0633\u064A\u0637", width: 28, height: 28 }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("b", { children: "\u0628\u0633\u064A\u0637" }),
           " \u0644\u0642\u0649 \u0627\u062E\u062A\u0628\u0627\u0631 \u0641\u064A\u0647 \u0633\u0624\u0627\u0644 \u0642\u0631\u064A\u0628"
         ] })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "zk-ask-src", children: e2.ln ? `${e2.sname} \xB7 ${e2.ltitle}` : e2.ltitle }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Link, { to: e2.to, className: "zk-ask-open", children: "\u0627\u0641\u062A\u062D \u0627\u0644\u0627\u062E\u062A\u0628\u0627\u0631" })
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-ask-src", children: e2.ln ? `${e2.sname} \xB7 ${e2.ltitle}` : e2.ltitle }),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: e2.to, className: "zk-ask-open", children: "\u0627\u0641\u062A\u062D \u0627\u0644\u0627\u062E\u062A\u0628\u0627\u0631" })
     ] });
   }
   var SAMPLES = ["\u0627\u0644\u0627\u062D\u062A\u064A\u0627\u0637\u064A \u0627\u0644\u0642\u0627\u0646\u0648\u0646\u064A", "\u062A\u0648\u0632\u064A\u0639 \u0627\u0644\u0623\u0631\u0628\u0627\u062D", "\u0627\u0644\u0632\u0643\u0627\u0629 \u0639\u0644\u0649 \u0627\u0644\u0623\u0633\u0647\u0645", "\u0633\u0644\u0633\u0644\u0629 \u0627\u0644\u0642\u064A\u0645\u0629", "\u0627\u0644\u062A\u0636\u062E\u0645", "\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u062D\u0633\u0627\u0628\u0627\u062A"];
@@ -17341,8 +17436,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const [asked, setAsked] = (0, import_react30.useState)("");
     const res = (0, import_react30.useMemo)(() => asked ? search(asked) : null, [asked]);
     const nothing = res && !res.empty && res.explain.length === 0 && res.question.length === 0;
-    return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(import_jsx_runtime27.Fragment, { children: [
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(
+    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(import_jsx_runtime28.Fragment, { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
         Do,
         {
           title: "\u0627\u0633\u0623\u0644\u0646\u064A",
@@ -17350,34 +17445,34 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           intro: "\u0627\u0643\u062A\u0628 \u0633\u0624\u0627\u0644\u0643 \u0632\u064A \u0645\u0627 \u0647\u0648 \u0628\u0627\u0644\u0639\u0627\u0645\u064A\u0629 \u0623\u0648 \u0628\u0627\u0644\u0641\u0635\u062D\u0649. \u0628\u0646\u062C\u064A\u0628 \u0644\u0643 \u0627\u0644\u0634\u0631\u062D \u0645\u0646 \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0627\u062A\u060C \u0623\u0648 \u0646\u0648\u0635\u0651\u0644\u0643 \u0644\u0627\u062E\u062A\u0628\u0627\u0631 \u0641\u064A\u0647 \u0633\u0624\u0627\u0644 \u0642\u0631\u064A\u0628."
         }
       ),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "zk-mascots", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "zk-mascot", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("img", { src: mascot_cat_default, alt: "\u0632\u0643\u064A", width: 56, height: 56 }),
-          /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "zk-mtext", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("p", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("b", { children: "\u0632\u0643\u064A" }),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-mascots", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-mascot", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("img", { src: mascot_cat_default, alt: "\u0632\u0643\u064A", width: 56, height: 56 }),
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-mtext", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("p", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("b", { children: "\u0632\u0643\u064A" }),
               " \u0628\u064A\u0631\u062F \u0639\u0644\u064A\u0643 \u0628\u0627\u0644\u0634\u0631\u062D \u0648\u0627\u0644\u0645\u0644\u062E\u0635 \u0645\u0646 \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0627\u062A."
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "zk-role", children: "\u0627\u0644\u0634\u0631\u062D" })
+            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-role", children: "\u0627\u0644\u0634\u0631\u062D" })
           ] })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "zk-mascot", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("img", { src: mascot_bouncy_default, alt: "\u0628\u0633\u064A\u0637", width: 56, height: 56 }),
-          /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "zk-mtext", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("p", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("b", { children: "\u0628\u0633\u064A\u0637" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-mascot", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("img", { src: mascot_bouncy_default, alt: "\u0628\u0633\u064A\u0637", width: 56, height: 56 }),
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-mtext", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("p", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("b", { children: "\u0628\u0633\u064A\u0637" }),
               " \u0628\u064A\u0648\u0635\u0651\u0644\u0643 \u0644\u0627\u062E\u062A\u0628\u0627\u0631 \u0641\u064A\u0647 \u0633\u0624\u0627\u0644 \u0642\u0631\u064A\u0628. \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u062C\u0648\u0647 \u0627\u0644\u0627\u062E\u062A\u0628\u0627\u0631 \u0628\u0633."
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "zk-role", children: "\u0627\u0644\u0623\u0633\u0626\u0644\u0629" })
+            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-role", children: "\u0627\u0644\u0623\u0633\u0626\u0644\u0629" })
           ] })
         ] })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("form", { className: "zk-ask-form", onSubmit: (ev) => {
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("form", { className: "zk-ask-form", onSubmit: (ev) => {
         ev.preventDefault();
         setAsked(q2.trim());
       }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("label", { className: "zk-ask-label", htmlFor: "zk-ask-input", children: "\u0633\u0624\u0627\u0644\u0643" }),
-        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("label", { className: "zk-ask-label", htmlFor: "zk-ask-input", children: "\u0633\u0624\u0627\u0644\u0643" }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
           "input",
           {
             id: "zk-ask-input",
@@ -17388,12 +17483,12 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
             autoComplete: "off"
           }
         ),
-        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("button", { type: "submit", className: "file-button", "data-variant": "primary", children: "\u0627\u0633\u0623\u0644" })
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("button", { type: "submit", className: "file-button", "data-variant": "primary", children: "\u0627\u0633\u0623\u0644" })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "zk-ask-chips", children: SAMPLES.filter((s) => {
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-ask-chips", children: SAMPLES.filter((s) => {
         const r = search(s);
         return r.explain.length > 0 || r.question.length > 0;
-      }).map((s) => /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(
+      }).map((s) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
         "button",
         {
           type: "button",
@@ -17406,16 +17501,16 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         },
         s
       )) }),
-      res && res.empty && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Ko, { title: "\u0627\u0643\u062A\u0628 \u0643\u0644\u0645\u0629 \u0623\u0648 \u0627\u062A\u0646\u064A\u0646 \u0639\u0644\u0649 \u0627\u0644\u0623\u0642\u0644", tone: "warning", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { children: "\u0627\u0644\u0633\u0624\u0627\u0644 \u0641\u0627\u0636\u064A \u0623\u0648 \u0643\u0644\u0647 \u0643\u0644\u0645\u0627\u062A \u0639\u0627\u0645\u0629. \u0627\u0643\u062A\u0628 \u0627\u0644\u0645\u0648\u0636\u0648\u0639 \u0646\u0641\u0633\u0647 \u0628\u062F\u0644 \u0627\u0644\u0643\u0644\u0645\u0627\u062A \u0627\u0644\u0639\u0627\u0645\u0629." }) }),
-      nothing && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Ko, { title: "\u0645\u0641\u064A\u0634 \u062D\u0627\u062C\u0629 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639 \u0628\u062A\u062C\u0627\u0648\u0628 \u0639\u0644\u0649 \u0627\u0644\u0633\u0624\u0627\u0644 \u062F\u0647", tone: "warning", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { children: "\u062F\u0648\u0631\u062A \u0641\u064A \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0648\u0627\u0644\u0645\u0644\u062E\u0635\u0627\u062A \u0648\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0644\u064A \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639\u060C \u0648\u0645\u0641\u064A\u0634 \u062C\u0632\u0621 \u0628\u064A\u063A\u0637\u064A \u0627\u0644\u0633\u0624\u0627\u0644 \u062F\u0647. \u0645\u0634 \u0647\u0646\u0623\u0644\u0641 \u0625\u062C\u0627\u0628\u0629 \u0645\u0646 \u0639\u0646\u062F\u0646\u0627. \u062C\u0631\u0651\u0628 \u0643\u0644\u0645\u0627\u062A \u062A\u0627\u0646\u064A\u0629\u060C \u0623\u0648 \u0627\u0641\u062A\u062D \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0645\u0646 \u0635\u0641\u062D\u0629 \u0627\u0644\u0645\u0627\u062F\u0629." }) }),
-      res && res.explain.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { label: "\u0627\u0644\u0634\u0631\u062D", heading: true, children: res.explain.map((h2, i) => /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(ExplainCard, { hit: h2 }, i)) }),
-      res && res.question.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { label: "\u0627\u062E\u062A\u0628\u0627\u0631\u0627\u062A \u0641\u064A\u0647\u0627 \u0623\u0633\u0626\u0644\u0629 \u0642\u0631\u064A\u0628\u0629", heading: true, children: res.question.map((h2, i) => /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(QuestionCard, { hit: h2 }, i)) }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Ko, { title: "\u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u062F\u064A \u062C\u0627\u064A\u0629 \u0645\u0646\u064A\u0646", tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { children: "\u0643\u0644 \u062D\u0627\u062C\u0629 \u0628\u062A\u0638\u0647\u0631 \u0647\u0646\u0627 \u0645\u0623\u062E\u0648\u0630\u0629 \u062D\u0631\u0641\u064A\u064B\u0627 \u0645\u0646 \u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0627\u0644\u0645\u0648\u0642\u0639 \u0648\u0645\u0644\u062E\u0635\u0627\u062A\u0647\u0627 \u0648\u0623\u0633\u0626\u0644\u062A\u0647\u0627\u060C \u0648\u0645\u0643\u062A\u0648\u0628 \u062C\u0646\u0628\u0647\u0627 \u0627\u0644\u0645\u0627\u062F\u0629 \u0648\u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0629. \u0645\u0641\u064A\u0634 \u0625\u062C\u0627\u0628\u0629 \u0645\u062A\u0648\u0644\u0651\u062F\u0629 \u0623\u0648 \u0645\u0636\u0627\u0641\u0629 \u0645\u0646 \u0628\u0631\u0647 \u0627\u0644\u0645\u0648\u0642\u0639\u060C \u0648\u0644\u0648 \u0645\u0641\u064A\u0634 \u062D\u0627\u062C\u0629 \u0642\u0631\u064A\u0628\u0629 \u0645\u0646 \u0633\u0624\u0627\u0644\u0643 \u0628\u064A\u0642\u0648\u0644\u0643 \u0643\u062F\u0647 \u0628\u062F\u0644 \u0645\u0627 \u064A\u062E\u0645\u0651\u0646." }) })
+      res && res.empty && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Ko, { title: "\u0627\u0643\u062A\u0628 \u0643\u0644\u0645\u0629 \u0623\u0648 \u0627\u062A\u0646\u064A\u0646 \u0639\u0644\u0649 \u0627\u0644\u0623\u0642\u0644", tone: "warning", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: "\u0627\u0644\u0633\u0624\u0627\u0644 \u0641\u0627\u0636\u064A \u0623\u0648 \u0643\u0644\u0647 \u0643\u0644\u0645\u0627\u062A \u0639\u0627\u0645\u0629. \u0627\u0643\u062A\u0628 \u0627\u0644\u0645\u0648\u0636\u0648\u0639 \u0646\u0641\u0633\u0647 \u0628\u062F\u0644 \u0627\u0644\u0643\u0644\u0645\u0627\u062A \u0627\u0644\u0639\u0627\u0645\u0629." }) }),
+      nothing && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Ko, { title: "\u0645\u0641\u064A\u0634 \u062D\u0627\u062C\u0629 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639 \u0628\u062A\u062C\u0627\u0648\u0628 \u0639\u0644\u0649 \u0627\u0644\u0633\u0624\u0627\u0644 \u062F\u0647", tone: "warning", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: "\u062F\u0648\u0631\u062A \u0641\u064A \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0648\u0627\u0644\u0645\u0644\u062E\u0635\u0627\u062A \u0648\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0644\u064A \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639\u060C \u0648\u0645\u0641\u064A\u0634 \u062C\u0632\u0621 \u0628\u064A\u063A\u0637\u064A \u0627\u0644\u0633\u0624\u0627\u0644 \u062F\u0647. \u0645\u0634 \u0647\u0646\u0623\u0644\u0641 \u0625\u062C\u0627\u0628\u0629 \u0645\u0646 \u0639\u0646\u062F\u0646\u0627. \u062C\u0631\u0651\u0628 \u0643\u0644\u0645\u0627\u062A \u062A\u0627\u0646\u064A\u0629\u060C \u0623\u0648 \u0627\u0641\u062A\u062D \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0645\u0646 \u0635\u0641\u062D\u0629 \u0627\u0644\u0645\u0627\u062F\u0629." }) }),
+      res && res.explain.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Fo, { label: "\u0627\u0644\u0634\u0631\u062D", heading: true, children: res.explain.map((h2, i) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(ExplainCard, { hit: h2 }, i)) }),
+      res && res.question.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Fo, { label: "\u0627\u062E\u062A\u0628\u0627\u0631\u0627\u062A \u0641\u064A\u0647\u0627 \u0623\u0633\u0626\u0644\u0629 \u0642\u0631\u064A\u0628\u0629", heading: true, children: res.question.map((h2, i) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(QuestionCard, { hit: h2 }, i)) }),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Ko, { title: "\u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u062F\u064A \u062C\u0627\u064A\u0629 \u0645\u0646\u064A\u0646", tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: "\u0643\u0644 \u062D\u0627\u062C\u0629 \u0628\u062A\u0638\u0647\u0631 \u0647\u0646\u0627 \u0645\u0623\u062E\u0648\u0630\u0629 \u062D\u0631\u0641\u064A\u064B\u0627 \u0645\u0646 \u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0627\u0644\u0645\u0648\u0642\u0639 \u0648\u0645\u0644\u062E\u0635\u0627\u062A\u0647\u0627 \u0648\u0623\u0633\u0626\u0644\u062A\u0647\u0627\u060C \u0648\u0645\u0643\u062A\u0648\u0628 \u062C\u0646\u0628\u0647\u0627 \u0627\u0644\u0645\u0627\u062F\u0629 \u0648\u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0629. \u0645\u0641\u064A\u0634 \u0625\u062C\u0627\u0628\u0629 \u0645\u062A\u0648\u0644\u0651\u062F\u0629 \u0623\u0648 \u0645\u0636\u0627\u0641\u0629 \u0645\u0646 \u0628\u0631\u0647 \u0627\u0644\u0645\u0648\u0642\u0639\u060C \u0648\u0644\u0648 \u0645\u0641\u064A\u0634 \u062D\u0627\u062C\u0629 \u0642\u0631\u064A\u0628\u0629 \u0645\u0646 \u0633\u0624\u0627\u0644\u0643 \u0628\u064A\u0642\u0648\u0644\u0643 \u0643\u062F\u0647 \u0628\u062F\u0644 \u0645\u0627 \u064A\u062E\u0645\u0651\u0646." }) })
     ] });
   }
 
   // src/App.tsx
-  var import_jsx_runtime28 = __toESM(require_jsx_runtime());
+  var import_jsx_runtime29 = __toESM(require_jsx_runtime());
   var LETTERS = ["\u0623", "\u0628", "\u062C", "\u062F", "\u0647\u0640", "\u0648", "\u0632", "\u062D", "\u0637", "\u064A", "\u0643", "\u0644"];
   var SHOW_SEC3 = false;
   var ar = (n) => String(n).replace(/[0-9]/g, (d) => "\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669"[Number(d)]);
@@ -17440,7 +17535,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     eco: "M12 3a9 9 0 100 18 9 9 0 000-18zM3 12h18M12 3c2.5 2.6 2.5 15.4 0 18M12 3c-2.5 2.6-2.5 15.4 0 18"
   };
   function SubjIcon({ id: id2 }) {
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+    return /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
       "svg",
       {
         viewBox: "0 0 24 24",
@@ -17452,7 +17547,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         strokeLinecap: "round",
         strokeLinejoin: "round",
         "aria-hidden": "true",
-        children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("path", { d: ICON_PATHS[id2] || ICON_PATHS.zakat })
+        children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("path", { d: ICON_PATHS[id2] || ICON_PATHS.zakat })
       }
     );
   }
@@ -17485,23 +17580,23 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const lec = (s.review.lectures || []).flatMap((l2) => l2.q || []).filter(keep);
     return [...bank, ...lec];
   })();
-  function Mascot({ src, name, line, role, inline }) {
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: inline ? "zk-mascot zk-inline" : "zk-mascot", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("img", { src, alt: name, width: 56, height: 56 }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-mtext", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("p", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("b", { children: name }),
+  function Mascot({ who, state = "idle", name, line, role, inline }) {
+    return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: inline ? "zk-mascot zk-inline" : "zk-mascot", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-mascot-fig", children: who === "zaki" ? /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Zaki, { state }) : /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Basiit, { state }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-mtext", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("p", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("b", { children: name }),
           " ",
           line
         ] }),
-        role && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-role", children: role })
+        role && /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-role", children: role })
       ] })
     ] });
   }
   function Mascots() {
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-mascots", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Mascot, { src: mascot_cat_default, name: "\u0632\u0643\u064A", line: "\u0628\u064A\u0645\u0634\u064A \u0645\u0639\u0627\u0643 \u062E\u0637\u0648\u0629 \u0628\u062E\u0637\u0648\u0629 \u0641\u064A \u0627\u0644\u0634\u0631\u062D.", role: "\u0627\u0644\u0634\u0631\u062D \u0648\u0627\u0644\u0645\u0644\u062E\u0635" }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Mascot, { src: mascot_bouncy_default, name: "\u0628\u0633\u064A\u0637", line: "\u0628\u064A\u0633\u0623\u0644\u0643\u060C \u0648\u0644\u0648 \u063A\u0644\u0637\u062A \u064A\u0642\u0648\u0644\u0643 \u0627\u0644\u0635\u062D \u0648\u0644\u064A\u0647.", role: "\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0648\u0627\u0644\u062A\u0635\u062D\u064A\u062D" })
+    return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-mascots", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Mascot, { who: "zaki", name: "\u0632\u0643\u064A", line: "\u0628\u064A\u0645\u0634\u064A \u0645\u0639\u0627\u0643 \u062E\u0637\u0648\u0629 \u0628\u062E\u0637\u0648\u0629 \u0641\u064A \u0627\u0644\u0634\u0631\u062D.", role: "\u0627\u0644\u0634\u0631\u062D \u0648\u0627\u0644\u0645\u0644\u062E\u0635" }),
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Mascot, { who: "basiit", name: "\u0628\u0633\u064A\u0637", line: "\u0628\u064A\u0633\u0623\u0644\u0643\u060C \u0648\u0644\u0648 \u063A\u0644\u0637\u062A \u064A\u0642\u0648\u0644\u0643 \u0627\u0644\u0635\u062D \u0648\u0644\u064A\u0647.", role: "\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0648\u0627\u0644\u062A\u0635\u062D\u064A\u062D" })
     ] });
   }
   function Body({ items }) {
@@ -17509,7 +17604,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     let rows = [];
     const flush = (key) => {
       if (!rows.length) return;
-      blocks.push(/* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Vo, { children: rows.map((cells, i) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Ho, { name: cells[0], detail: cells.slice(1).join(" \u2014 ") }, i)) }, key));
+      blocks.push(/* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Vo, { children: rows.map((cells, i) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Ho, { name: cells[0], detail: cells.slice(1).join(" \u2014 ") }, i)) }, key));
       rows = [];
     };
     items.forEach((item, i) => {
@@ -17518,11 +17613,11 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         return;
       }
       flush(`r${i}`);
-      if (item.k === "label") blocks.push(/* @__PURE__ */ (0, import_jsx_runtime28.jsx)(_o, { sub: true, children: item.t }, i));
-      else blocks.push(/* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: item.t }, i));
+      if (item.k === "label") blocks.push(/* @__PURE__ */ (0, import_jsx_runtime29.jsx)(_o, { sub: true, children: item.t }, i));
+      else blocks.push(/* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: item.t }, i));
     });
     flush("r-end");
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(import_jsx_runtime28.Fragment, { children: blocks });
+    return /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(import_jsx_runtime29.Fragment, { children: blocks });
   }
   var SPEECH_RATES = [{ v: 0.7, l: "\u0628\u0637\u064A\u0621" }, { v: 0.85, l: "\u0639\u0627\u062F\u064A" }, { v: 1.1, l: "\u0633\u0631\u064A\u0639" }];
   var CHEERS = ["\u062A\u0645\u0627\u0645 \u0643\u062F\u0647!", "\u0628\u0631\u0627\u0641\u0648 \u0639\u0644\u064A\u0643.", "\u0625\u062C\u0627\u0628\u0629 \u0635\u062D\u060C \u0643\u0645\u0651\u0644 \u0643\u062F\u0647.", "\u0634\u063A\u0644\u0643 \u0645\u0638\u0628\u0648\u0637.", "\u062D\u0644\u0648 \u0648\u0627\u0644\u0644\u0647\u060C \u0643\u0645\u0651\u0644.", "\u0643\u062F\u0647 \u0628\u0627\u0644\u0638\u0628\u0637."];
@@ -17562,6 +17657,14 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const [picked, setPicked] = (0, import_react31.useState)(null);
     const [answers, setAnswers] = (0, import_react31.useState)([]);
     const [progress, setProgress, saved] = yl("study-progress.v1", {});
+    const [resumeMap, setResumeMap] = yl("quiz-resume.v1", {});
+    const bankFp = questions[0]?.q || "";
+    const savedRun = resumeMap[progressKey];
+    const canResume = !!savedRun && savedRun.fp === bankFp && savedRun.i > 0 && savedRun.i < questions.length;
+    const [banner, setBanner] = (0, import_react31.useState)(canResume);
+    const remember = (nextIdx, nextAnswers) => {
+      setResumeMap({ ...resumeMap, [progressKey]: { i: nextIdx, a: nextAnswers, fp: bankFp } });
+    };
     const { state: voiceState, voice } = useArabicVoice();
     const [rate, setRate] = (0, import_react31.useState)(0.85);
     const [speaking, setSpeaking] = (0, import_react31.useState)(false);
@@ -17654,21 +17757,21 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       }
     };
     if (finished) {
-      return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(import_jsx_runtime28.Fragment, { children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Do, { title: "\u062E\u0644\u0635\u062A", fact: `${ar(score)} \u0645\u0646 ${ar(questions.length)}` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-scorecard", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-score-big", children: `${ar(score)}/${ar(questions.length)}` }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-score-label", children: score === questions.length ? "\u0643\u0627\u0645\u0644" : score >= questions.length * 0.6 ? "\u0643\u0648\u064A\u0633" : "\u0645\u062D\u062A\u0627\u062C \u0645\u0631\u0627\u062C\u0639\u0629" })
+      return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(import_jsx_runtime29.Fragment, { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Do, { title: "\u062E\u0644\u0635\u062A", fact: `${ar(score)} \u0645\u0646 ${ar(questions.length)}` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-scorecard", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-score-big", children: `${ar(score)}/${ar(questions.length)}` }),
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-score-label", children: score === questions.length ? "\u0643\u0627\u0645\u0644" : score >= questions.length * 0.6 ? "\u0643\u0648\u064A\u0633" : "\u0645\u062D\u062A\u0627\u062C \u0645\u0631\u0627\u062C\u0639\u0629" })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Mascot, { inline: true, src: mascot_bouncy_default, name: "\u0628\u0633\u064A\u0637", line: score === questions.length ? "\u0643\u0644\u0647\u0645 \u0635\u062D\u060C \u0627\u0644\u0645\u0627\u062F\u0629 \u062F\u064A \u0645\u0639\u0627\u0643." : score >= questions.length * 0.6 ? "\u0643\u0648\u064A\u0633\u060C \u0631\u0627\u062C\u0639 \u0627\u0644\u0644\u064A \u063A\u0644\u0637 \u0648\u0627\u0631\u062C\u0639 \u062A\u0627\u0646\u064A." : "\u0645\u062D\u062A\u0627\u062C \u0645\u0631\u0627\u062C\u0639\u0629 \u0633\u0631\u064A\u0639\u0629\u060C \u0627\u0628\u062F\u0623 \u0628\u0627\u0644\u0645\u0644\u062E\u0635." }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `\u062C\u0627\u0648\u0628\u062A ${ar(score)} \u0635\u062D \u0645\u0646 ${ar(questions.length)}. \u0643\u0644 \u0633\u0624\u0627\u0644 \u063A\u0644\u0637\u060C \u0627\u0631\u062C\u0639 \u0644\u0645\u0644\u062E\u0635 \u0645\u062D\u0627\u0636\u0631\u062A\u0647.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-actions", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(ne2, { variant: "primary", onClick: () => {
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Mascot, { inline: true, who: "basiit", name: "\u0628\u0633\u064A\u0637", line: score === questions.length ? "\u0643\u0644\u0647\u0645 \u0635\u062D\u060C \u0627\u0644\u0645\u0627\u062F\u0629 \u062F\u064A \u0645\u0639\u0627\u0643." : score >= questions.length * 0.6 ? "\u0643\u0648\u064A\u0633\u060C \u0631\u0627\u062C\u0639 \u0627\u0644\u0644\u064A \u063A\u0644\u0637 \u0648\u0627\u0631\u062C\u0639 \u062A\u0627\u0646\u064A." : "\u0645\u062D\u062A\u0627\u062C \u0645\u0631\u0627\u062C\u0639\u0629 \u0633\u0631\u064A\u0639\u0629\u060C \u0627\u0628\u062F\u0623 \u0628\u0627\u0644\u0645\u0644\u062E\u0635." }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `\u062C\u0627\u0648\u0628\u062A ${ar(score)} \u0635\u062D \u0645\u0646 ${ar(questions.length)}. \u0643\u0644 \u0633\u0624\u0627\u0644 \u063A\u0644\u0637\u060C \u0627\u0631\u062C\u0639 \u0644\u0645\u0644\u062E\u0635 \u0645\u062D\u0627\u0636\u0631\u062A\u0647.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-actions", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(ne2, { variant: "primary", onClick: () => {
             setAnswers([]);
             setIdx(0);
             setPicked(null);
           }, children: "\u0623\u0639\u062F \u0627\u0644\u0627\u062E\u062A\u0628\u0627\u0631" }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: backTo, className: "file-button is-compact", "data-variant": "secondary", children: "\u0631\u062C\u0648\u0639" })
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: backTo, className: "file-button is-compact", "data-variant": "secondary", children: "\u0631\u062C\u0648\u0639" })
         ] })
       ] });
     }
@@ -17688,79 +17791,99 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const canVoice = voiceState === "ready";
     const canClipQ = Boolean(clip2?.q);
     const canClipW = Boolean(clip2?.w);
-    const speakBar = /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-speak", children: [
-      (canVoice || canClipQ) && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(ne2, { variant: "secondary", compact: true, onClick: playQuestion, children: speaking ? "\u{1F50A} \u0628\u064A\u062A\u0643\u0644\u0645" : "\u{1F50A} \u0627\u0633\u0645\u0639 \u0627\u0644\u0633\u0624\u0627\u0644" }),
-      done && (canVoice || canClipW) && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(ne2, { variant: "secondary", compact: true, onClick: playExplanation, children: "\u{1F50A} \u0627\u0633\u0645\u0639 \u0627\u0644\u062A\u0641\u0633\u064A\u0631" }),
-      (canVoice || canClipQ || canClipW) && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(ne2, { variant: "ghost", compact: true, onClick: shut, children: "\u23F9 \u0648\u0642\u0641" }),
-      canVoice && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("label", { className: "zk-rate", children: [
+    const speakBar = /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-speak", children: [
+      (canVoice || canClipQ) && /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(ne2, { variant: "secondary", compact: true, onClick: playQuestion, children: speaking ? "\u{1F50A} \u0628\u064A\u062A\u0643\u0644\u0645" : "\u{1F50A} \u0627\u0633\u0645\u0639 \u0627\u0644\u0633\u0624\u0627\u0644" }),
+      done && (canVoice || canClipW) && /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(ne2, { variant: "secondary", compact: true, onClick: playExplanation, children: "\u{1F50A} \u0627\u0633\u0645\u0639 \u0627\u0644\u062A\u0641\u0633\u064A\u0631" }),
+      (canVoice || canClipQ || canClipW) && /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(ne2, { variant: "ghost", compact: true, onClick: shut, children: "\u23F9 \u0648\u0642\u0641" }),
+      canVoice && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("label", { className: "zk-rate", children: [
         "\u0627\u0644\u0633\u0631\u0639\u0629",
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("select", { value: rate, onChange: (e2) => setRate(Number(e2.target.value)), children: SPEECH_RATES.map((r) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("option", { value: r.v, children: r.l }, r.v)) })
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("select", { value: rate, onChange: (e2) => setRate(Number(e2.target.value)), children: SPEECH_RATES.map((r) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("option", { value: r.v, children: r.l }, r.v)) })
       ] }),
-      !hideVoiceNote && !canVoice && !canClipQ && voiceState === "none" && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-speak-note", children: "\u0627\u0644\u0642\u0631\u0627\u0621\u0629 \u0627\u0644\u0635\u0648\u062A\u064A\u0629 \u0645\u0634 \u0645\u062A\u0627\u062D\u0629: \u0645\u0641\u064A\u0634 \u0635\u0648\u062A \u0639\u0631\u0628\u064A \u0645\u062B\u0628\u062A \u0644\u0644\u0645\u062A\u0635\u0641\u062D \u0639\u0644\u0649 \u0627\u0644\u062C\u0647\u0627\u0632 \u062F\u0647\u060C \u0648\u0644\u0633\u0647 \u0645\u0641\u064A\u0634 \u0645\u0642\u0637\u0639 \u0635\u0648\u062A\u064A \u0644\u0644\u0633\u0624\u0627\u0644 \u062F\u0647. \u0639\u0644\u0649 \u0623\u0646\u062F\u0631\u0648\u064A\u062F: \u0627\u0644\u0625\u0639\u062F\u0627\u062F\u0627\u062A \u2190 \u0627\u0644\u0644\u063A\u0629 \u0648\u0627\u0644\u0625\u062F\u062E\u0627\u0644 \u2190 \u062A\u062D\u0648\u064A\u0644 \u0627\u0644\u0646\u0635 \u0644\u0643\u0644\u0627\u0645 \u2190 \u062A\u062B\u0628\u064A\u062A \u0628\u064A\u0627\u0646\u0627\u062A \u0627\u0644\u0635\u0648\u062A \u0627\u0644\u0639\u0631\u0628\u064A." }),
-      !hideVoiceNote && !canVoice && !canClipQ && voiceState === "unsupported" && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-speak-note", children: "\u0627\u0644\u0645\u062A\u0635\u0641\u062D \u062F\u0647 \u0645\u0634 \u0628\u064A\u062F\u0639\u0645 \u0627\u0644\u0642\u0631\u0627\u0621\u0629 \u0627\u0644\u0635\u0648\u062A\u064A\u0629\u060C \u0648\u0644\u0633\u0647 \u0645\u0641\u064A\u0634 \u0645\u0642\u0637\u0639 \u0635\u0648\u062A\u064A \u0644\u0644\u0633\u0624\u0627\u0644 \u062F\u0647." })
+      !hideVoiceNote && !canVoice && !canClipQ && voiceState === "none" && /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-speak-note", children: "\u0627\u0644\u0642\u0631\u0627\u0621\u0629 \u0627\u0644\u0635\u0648\u062A\u064A\u0629 \u0645\u0634 \u0645\u062A\u0627\u062D\u0629: \u0645\u0641\u064A\u0634 \u0635\u0648\u062A \u0639\u0631\u0628\u064A \u0645\u062B\u0628\u062A \u0644\u0644\u0645\u062A\u0635\u0641\u062D \u0639\u0644\u0649 \u0627\u0644\u062C\u0647\u0627\u0632 \u062F\u0647\u060C \u0648\u0644\u0633\u0647 \u0645\u0641\u064A\u0634 \u0645\u0642\u0637\u0639 \u0635\u0648\u062A\u064A \u0644\u0644\u0633\u0624\u0627\u0644 \u062F\u0647. \u0639\u0644\u0649 \u0623\u0646\u062F\u0631\u0648\u064A\u062F: \u0627\u0644\u0625\u0639\u062F\u0627\u062F\u0627\u062A \u2190 \u0627\u0644\u0644\u063A\u0629 \u0648\u0627\u0644\u0625\u062F\u062E\u0627\u0644 \u2190 \u062A\u062D\u0648\u064A\u0644 \u0627\u0644\u0646\u0635 \u0644\u0643\u0644\u0627\u0645 \u2190 \u062A\u062B\u0628\u064A\u062A \u0628\u064A\u0627\u0646\u0627\u062A \u0627\u0644\u0635\u0648\u062A \u0627\u0644\u0639\u0631\u0628\u064A." }),
+      !hideVoiceNote && !canVoice && !canClipQ && voiceState === "unsupported" && /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-speak-note", children: "\u0627\u0644\u0645\u062A\u0635\u0641\u062D \u062F\u0647 \u0645\u0634 \u0628\u064A\u062F\u0639\u0645 \u0627\u0644\u0642\u0631\u0627\u0621\u0629 \u0627\u0644\u0635\u0648\u062A\u064A\u0629\u060C \u0648\u0644\u0633\u0647 \u0645\u0641\u064A\u0634 \u0645\u0642\u0637\u0639 \u0635\u0648\u062A\u064A \u0644\u0644\u0633\u0624\u0627\u0644 \u062F\u0647." })
     ] });
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(import_jsx_runtime28.Fragment, { children: [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Do, { title, fact: `\u0633\u0624\u0627\u0644 ${ar(idx + 1)} \u0645\u0646 ${ar(questions.length)}` }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-progress", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { style: { width: `${Math.round(idx / questions.length * 100)}%` } }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-quizbar", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-chip zk-chip-sm", children: `${ar(score)} \u0635\u062D` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: streak >= 2 ? "zk-chip zk-chip-sm zk-streak is-hot" : "zk-chip zk-chip-sm", children: `\u0645\u062A\u062A\u0627\u0644\u064A\u0629 ${ar(streak)}${streak >= 3 ? " \u{1F525}" : ""}` })
+    return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(import_jsx_runtime29.Fragment, { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Do, { title, fact: `\u0633\u0624\u0627\u0644 ${ar(idx + 1)} \u0645\u0646 ${ar(questions.length)}` }),
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-progress", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { style: { width: `${Math.round(idx / questions.length * 100)}%` } }) }),
+      banner && canResume && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-resume", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: `\u0648\u0642\u0641\u062A \u0639\u0646\u062F \u0633\u0624\u0627\u0644 ${ar(savedRun.i + 1)} \u2014 \u0625\u062C\u0627\u0628\u0627\u062A\u0643 \u0627\u0644\u0644\u064A \u0641\u0627\u062A\u062A \u0645\u062D\u0641\u0648\u0638\u0629.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-resume-actions", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(ne2, { variant: "primary", onClick: () => {
+            setIdx(savedRun.i);
+            setAnswers(savedRun.a.slice(0, savedRun.i));
+            setPicked(null);
+            setBanner(false);
+          }, children: `\u0643\u0645\u0651\u0644 \u0645\u0646 \u0633\u0624\u0627\u0644 ${ar(savedRun.i + 1)}` }),
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(ne2, { variant: "secondary", onClick: () => {
+            setIdx(0);
+            setAnswers([]);
+            setPicked(null);
+            setBanner(false);
+            setResumeMap({ ...resumeMap, [progressKey]: { i: 0, a: [], fp: bankFp } });
+          }, children: "\u0627\u0628\u062F\u0623 \u0645\u0646 \u0627\u0644\u0623\u0648\u0644" })
+        ] })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-q", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-quizbar", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-chip zk-chip-sm", children: `${ar(score)} \u0635\u062D` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: streak >= 2 ? "zk-chip zk-chip-sm zk-streak is-hot" : "zk-chip zk-chip-sm", children: `\u0645\u062A\u062A\u0627\u0644\u064A\u0629 ${ar(streak)}${streak >= 3 ? " \u{1F525}" : ""}` })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-q", children: [
         speakBar,
-        q2.scenario && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("details", { className: "zk-quiz-scenario", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("summary", { children: "\u0645\u0639\u0637\u064A\u0627\u062A \u0627\u0644\u0645\u0633\u0623\u0644\u0629" }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { children: q2.scenario.split("\n").map((line, i) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: line }, i)) })
+        q2.scenario && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("details", { className: "zk-quiz-scenario", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("summary", { children: "\u0645\u0639\u0637\u064A\u0627\u062A \u0627\u0644\u0645\u0633\u0623\u0644\u0629" }),
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { children: q2.scenario.split("\n").map((line, i) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: line }, i)) })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-q-text", children: q2.q }),
-        q2.o.length > 5 && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-options-hint", children: `\u0627\u0644\u0633\u0624\u0627\u0644 \u062F\u0647 \u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A\u0647 ${ar(q2.o.length)} \u2014 \u0627\u0644\u0642\u0627\u0626\u0645\u0629 \u0628\u062A\u062A\u0633\u062D\u0628 \u062C\u0648\u0647 \u0627\u0644\u0635\u0646\u062F\u0648\u0642.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: q2.o.length > 5 ? "zk-options zk-options-long" : "zk-options", children: q2.o.map((option, i) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-q-text", children: q2.q }),
+        q2.o.length > 5 && /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-options-hint", children: `\u0627\u0644\u0633\u0624\u0627\u0644 \u062F\u0647 \u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A\u0647 ${ar(q2.o.length)} \u2014 \u0627\u0644\u0642\u0627\u0626\u0645\u0629 \u0628\u062A\u062A\u0633\u062D\u0628 \u062C\u0648\u0647 \u0627\u0644\u0635\u0646\u062F\u0648\u0642.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: q2.o.length > 5 ? "zk-options zk-options-long" : "zk-options", children: q2.o.map((option, i) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
           "div",
           {
             className: done ? i === q2.a ? "zk-opt zk-opt-right" : i === picked ? "zk-opt zk-opt-wrong" : "zk-opt" : "zk-opt",
-            children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(ne2, { variant: "secondary", disabled: done, onClick: () => {
+            children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(ne2, { variant: "secondary", disabled: done, onClick: () => {
               if (done) return;
               const ok = i === q2.a;
               const line = pickOne(ok ? CHEERS : NUDGES);
               setPicked(i);
               setCheer(line);
+              remember(idx, [...answers, ok]);
               if (voiceState === "ready") say(line);
             }, children: `${LETTERS[i]} \xB7 ${option}` })
           },
           i
         )) }),
-        done && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Ko, { title: right ? "\u0625\u062C\u0627\u0628\u0629 \u0635\u062D" : `\u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0635\u062D: ${LETTERS[q2.a]}`, tone: right ? "note" : "warning", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: q2.w }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Mascot, { inline: true, src: mascot_bouncy_default, name: "\u0628\u0633\u064A\u0637", line: cheer || (right ? "\u0643\u062F\u0647 \u062A\u0645\u0627\u0645\u060C \u0643\u0645\u0651\u0644." : `\u0631\u0627\u062C\u0639 ${LETTERS[q2.a]} \u0642\u0628\u0644 \u0627\u0644\u0644\u064A \u0628\u0639\u062F\u0647.`) })
+        done && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Ko, { title: right ? "\u0625\u062C\u0627\u0628\u0629 \u0635\u062D" : `\u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0635\u062D: ${LETTERS[q2.a]}`, tone: right ? "note" : "warning", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: q2.w }),
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Mascot, { inline: true, who: "basiit", state: right ? "right" : "wrong", name: "\u0628\u0633\u064A\u0637", line: cheer || (right ? "\u0643\u062F\u0647 \u062A\u0645\u0627\u0645\u060C \u0643\u0645\u0651\u0644." : `\u0631\u0627\u062C\u0639 ${LETTERS[q2.a]} \u0642\u0628\u0644 \u0627\u0644\u0644\u064A \u0628\u0639\u062F\u0647.`) })
         ] })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(ne2, { variant: "primary", disabled: !done, onClick: () => {
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(ne2, { variant: "primary", disabled: !done, onClick: () => {
         if (!done) return;
         const next = [...answers, right];
         setAnswers(next);
         setPicked(null);
         setIdx(idx + 1);
+        remember(next.length === questions.length ? 0 : idx + 1, next);
         if (next.length === questions.length) record(next.filter(Boolean).length);
       }, children: done ? "\u0627\u0644\u0633\u0624\u0627\u0644 \u0627\u0644\u0644\u064A \u0628\u0639\u062F\u0647" : "\u0627\u062E\u062A\u0627\u0631 \u0625\u062C\u0627\u0628\u0629" }) })
     ] });
   }
   function MarkReveal({ q: q2, i }) {
     const [open, setOpen] = (0, import_react31.useState)(false);
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-reveal", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-q-text", children: `${i + 1}. ${q2.q}` }),
-      open ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Ko, { title: "\u0639\u0644\u0627\u0645\u0629 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629: (\u221A) \u0635\u062D", tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: q2.w }) }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(ne2, { variant: "ghost", compact: true, onClick: () => setOpen(true), children: "\u0634\u0648\u0641 \u0639\u0644\u0627\u0645\u0629 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629" })
+    return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-reveal", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-q-text", children: `${i + 1}. ${q2.q}` }),
+      open ? /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Ko, { title: "\u0639\u0644\u0627\u0645\u0629 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629: (\u221A) \u0635\u062D", tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: q2.w }) }) : /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(ne2, { variant: "ghost", compact: true, onClick: () => setOpen(true), children: "\u0634\u0648\u0641 \u0639\u0644\u0627\u0645\u0629 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629" })
     ] });
   }
   function TopicList({ label, items }) {
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Fo, { label, heading: true, children: items.map((x2, i) => /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-reveal", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-q-text", children: `${i + 1}. ${x2.t}` }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-role", children: x2.d })
+    return /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Fo, { label, heading: true, children: items.map((x2, i) => /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-reveal", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-q-text", children: `${i + 1}. ${x2.t}` }),
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-role", children: x2.d })
     ] }, i)) });
   }
   function AdvTopicsPage() {
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(import_jsx_runtime28.Fragment, { children: [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/adv/tests", className: "zk-back", children: "\u0627\u062E\u062A\u0628\u0627\u0631\u0627\u062A \u0645\u062D\u0627\u0633\u0628\u0629 \u0625\u062F\u0627\u0631\u064A\u0629 \u0645\u062A\u0642\u062F\u0645\u0629" }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+    return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(import_jsx_runtime29.Fragment, { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/adv/tests", className: "zk-back", children: "\u0627\u062E\u062A\u0628\u0627\u0631\u0627\u062A \u0645\u062D\u0627\u0633\u0628\u0629 \u0625\u062F\u0627\u0631\u064A\u0629 \u0645\u062A\u0642\u062F\u0645\u0629" }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
         Do,
         {
           title: "\u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0646\u0647\u0627\u0626\u064A\u0629 \u2014 \u0627\u0644\u0645\u0648\u0627\u0636\u064A\u0639 \u0627\u0644\u0645\u062A\u0648\u0642\u0639\u0629",
@@ -17768,20 +17891,20 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           intro: "\u0627\u0644\u0645\u0648\u0627\u0636\u064A\u0639 \u0627\u0644\u0644\u064A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0646\u0647\u0627\u0626\u064A\u0629 \u0644\u0644\u0645\u0627\u062F\u0629 \u0628\u062A\u0631\u0643\u0651\u0632 \u0639\u0644\u064A\u0647\u0627\u060C \u0645\u0631\u062A\u0628\u0629 \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629."
         }
       ),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Ko, { title: "\u0642\u0628\u0644 \u0645\u0627 \u062A\u0628\u062F\u0623", tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: `\u062F\u064A \u0645\u0648\u0627\u0636\u064A\u0639 \u0644\u0644\u0645\u0630\u0627\u0643\u0631\u0629\u060C \u0645\u0634 \u0648\u0639\u062F \u0628\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u2014 \u0645\u0641\u064A\u0634 \u062D\u062F \u064A\u0639\u0631\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0642\u0628\u0644 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646. \u0627\u0644\u0639\u0646\u0627\u0648\u064A\u0646 \u0648\u0627\u0644\u0645\u0637\u0627\u0644\u0628 \u0645\u0646\u0642\u0648\u0644\u0629 \u0632\u064A \u0645\u0627 \u0647\u064A \u0645\u0646 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0646\u0647\u0627\u0626\u064A\u0629\u060C \u0648\u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0648\u0627\u0644\u062E\u0637\u0648\u0627\u062A \u0627\u0644\u0643\u0627\u0645\u0644\u0629 \u0645\u0634 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639: \u0627\u0644\u0646\u0635 \u0627\u0644\u0644\u064A \u0641\u064A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0628\u064A\u062A\u0644\u062E\u0628\u0637 \u0641\u064A \u0627\u0644\u0646\u0642\u0644\u060C \u0648\u0623\u064A \u0631\u0642\u0645 \u0645\u0634 \u0645\u062A\u0623\u0643\u062F \u0645\u0646\u0647 \u0631\u0627\u062C\u0639\u0647 \u0641\u064A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0623\u0635\u0644\u064A\u0629.` }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(TopicList, { label: "\u0627\u0644\u0645\u0642\u0627\u0644\u064A\u0627\u0646", items: ADV_ESSAYS }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(TopicList, { label: "\u0627\u0644\u062D\u0627\u0644\u0627\u062A \u0627\u0644\u0639\u0645\u0644\u064A\u0629 \u0627\u0644\u0633\u0628\u0639", items: ADV_CASES }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(TopicList, { label: "\u0627\u0644\u062A\u0645\u0627\u0631\u064A\u0646 \u0627\u0644\u062B\u0644\u0627\u062B\u0629", items: ADV_EXERCISES }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0646\u0638\u0631\u064A\u0629", heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `\u0627\u0644\u0640${ar(ADV_FINAL_TF_Q)} \u0639\u0628\u0627\u0631\u0629 \u0635\u062D/\u063A\u0644\u0637 \u0627\u0644\u0644\u064A \u0641\u064A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629\u060C \u0643\u0644 \u0648\u0627\u062D\u062F\u0629 \u0628\u0639\u0644\u0627\u0645\u062A\u0647\u0627 \u2014 \u0627\u0644\u0642\u0627\u0626\u0645\u0629 \u0643\u0627\u0645\u0644\u0629 \u0641\u064A \u0635\u0641\u062D\u0629 \u0644\u0648\u062D\u062F\u0647\u0627.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/adv/final", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0641\u062A\u062D \u0642\u0627\u0626\u0645\u0629 \u0627\u0644\u0639\u0628\u0627\u0631\u0627\u062A \u2014 ${ar(ADV_FINAL_TF_Q)} \u0639\u0628\u0627\u0631\u0629` }) })
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Ko, { title: "\u0642\u0628\u0644 \u0645\u0627 \u062A\u0628\u062F\u0623", tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: `\u062F\u064A \u0645\u0648\u0627\u0636\u064A\u0639 \u0644\u0644\u0645\u0630\u0627\u0643\u0631\u0629\u060C \u0645\u0634 \u0648\u0639\u062F \u0628\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u2014 \u0645\u0641\u064A\u0634 \u062D\u062F \u064A\u0639\u0631\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0642\u0628\u0644 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646. \u0627\u0644\u0639\u0646\u0627\u0648\u064A\u0646 \u0648\u0627\u0644\u0645\u0637\u0627\u0644\u0628 \u0645\u0646\u0642\u0648\u0644\u0629 \u0632\u064A \u0645\u0627 \u0647\u064A \u0645\u0646 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0646\u0647\u0627\u0626\u064A\u0629\u060C \u0648\u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0648\u0627\u0644\u062E\u0637\u0648\u0627\u062A \u0627\u0644\u0643\u0627\u0645\u0644\u0629 \u0645\u0634 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639: \u0627\u0644\u0646\u0635 \u0627\u0644\u0644\u064A \u0641\u064A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0628\u064A\u062A\u0644\u062E\u0628\u0637 \u0641\u064A \u0627\u0644\u0646\u0642\u0644\u060C \u0648\u0623\u064A \u0631\u0642\u0645 \u0645\u0634 \u0645\u062A\u0623\u0643\u062F \u0645\u0646\u0647 \u0631\u0627\u062C\u0639\u0647 \u0641\u064A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0623\u0635\u0644\u064A\u0629.` }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(TopicList, { label: "\u0627\u0644\u0645\u0642\u0627\u0644\u064A\u0627\u0646", items: ADV_ESSAYS }),
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(TopicList, { label: "\u0627\u0644\u062D\u0627\u0644\u0627\u062A \u0627\u0644\u0639\u0645\u0644\u064A\u0629 \u0627\u0644\u0633\u0628\u0639", items: ADV_CASES }),
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(TopicList, { label: "\u0627\u0644\u062A\u0645\u0627\u0631\u064A\u0646 \u0627\u0644\u062B\u0644\u0627\u062B\u0629", items: ADV_EXERCISES }),
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0646\u0638\u0631\u064A\u0629", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `\u0627\u0644\u0640${ar(ADV_FINAL_TF_Q)} \u0639\u0628\u0627\u0631\u0629 \u0635\u062D/\u063A\u0644\u0637 \u0627\u0644\u0644\u064A \u0641\u064A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629\u060C \u0643\u0644 \u0648\u0627\u062D\u062F\u0629 \u0628\u0639\u0644\u0627\u0645\u062A\u0647\u0627 \u2014 \u0627\u0644\u0642\u0627\u0626\u0645\u0629 \u0643\u0627\u0645\u0644\u0629 \u0641\u064A \u0635\u0641\u062D\u0629 \u0644\u0648\u062D\u062F\u0647\u0627.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/adv/final", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0641\u062A\u062D \u0642\u0627\u0626\u0645\u0629 \u0627\u0644\u0639\u0628\u0627\u0631\u0627\u062A \u2014 ${ar(ADV_FINAL_TF_Q)} \u0639\u0628\u0627\u0631\u0629` }) })
       ] })
     ] });
   }
   function AdvFinalPage() {
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(import_jsx_runtime28.Fragment, { children: [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/adv/tests", className: "zk-back", children: "\u0627\u062E\u062A\u0628\u0627\u0631\u0627\u062A \u0645\u062D\u0627\u0633\u0628\u0629 \u0625\u062F\u0627\u0631\u064A\u0629 \u0645\u062A\u0642\u062F\u0645\u0629" }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+    return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(import_jsx_runtime29.Fragment, { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/adv/tests", className: "zk-back", children: "\u0627\u062E\u062A\u0628\u0627\u0631\u0627\u062A \u0645\u062D\u0627\u0633\u0628\u0629 \u0625\u062F\u0627\u0631\u064A\u0629 \u0645\u062A\u0642\u062F\u0645\u0629" }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
         Do,
         {
           title: "\u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0646\u0647\u0627\u0626\u064A\u0629 \u2014 \u0635\u062D/\u063A\u0644\u0637",
@@ -17789,22 +17912,22 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           intro: "\u0627\u0644\u0639\u0628\u0627\u0631\u0627\u062A \u0627\u0644\u0644\u064A \u0641\u064A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0646\u0647\u0627\u0626\u064A\u0629 \u0644\u0644\u0645\u0627\u062F\u0629\u060C \u0648\u0627\u062D\u062F\u0629 \u0648\u0631\u0627 \u0627\u0644\u062A\u0627\u0646\u064A\u0629."
         }
       ),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `\u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0646\u0647\u0627\u0626\u064A\u0629 \u0644\u0644\u0645\u0627\u062F\u0629 \u0641\u064A\u0647\u0627 ${ar(ADV_FINAL_TF_Q)} \u0639\u0628\u0627\u0631\u0629\u060C \u0648\u0643\u0644 \u0639\u0628\u0627\u0631\u0629 \u0645\u0639\u0644\u0651\u0645\u0629 (\u221A) \u0641\u064A \u0639\u0645\u0648\u062F \u0627\u0644\u0625\u062C\u0627\u0628\u0629. \u0627\u0644\u0639\u0628\u0627\u0631\u0627\u062A \u0645\u0646\u0642\u0648\u0644\u0629 \u0632\u064A \u0645\u0627 \u0647\u064A\u060C \u0648\u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u0627\u0644\u0644\u064A \u0628\u062A\u0638\u0647\u0631 \u062A\u062D\u062A \u0643\u0644 \u0639\u0628\u0627\u0631\u0629 \u0647\u064A \u0639\u0644\u0627\u0645\u0629 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0646\u0641\u0633\u0647\u0627 \u2014 \u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u0648\u0644\u0627 \u062A\u0639\u0644\u064A\u0644 \u0645\u0646 \u0627\u0644\u0645\u0648\u0642\u0639. \u0627\u0644\u0642\u0633\u0645 \u062F\u0647 \u0644\u0644\u062D\u0641\u0638 \u0645\u0634 \u0644\u0644\u062F\u0631\u062C\u0627\u062A: \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0639\u0644\u0651\u0645\u062A \u0643\u0644 \u0627\u0644\u0639\u0628\u0627\u0631\u0627\u062A \u0635\u062D\u060C \u0641\u0645\u0641\u064A\u0634 \u0647\u0646\u0627 \u0635\u062D \u0648\u063A\u0644\u0637 \u062A\u062E\u062A\u0627\u0631 \u0628\u064A\u0646\u0647\u0645.` }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Fo, { label: "\u0627\u0644\u0639\u0628\u0627\u0631\u0627\u062A", heading: true, children: ADV_FINAL_TF.map((q2, i) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(MarkReveal, { q: q2, i }, i)) })
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `\u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0646\u0647\u0627\u0626\u064A\u0629 \u0644\u0644\u0645\u0627\u062F\u0629 \u0641\u064A\u0647\u0627 ${ar(ADV_FINAL_TF_Q)} \u0639\u0628\u0627\u0631\u0629\u060C \u0648\u0643\u0644 \u0639\u0628\u0627\u0631\u0629 \u0645\u0639\u0644\u0651\u0645\u0629 (\u221A) \u0641\u064A \u0639\u0645\u0648\u062F \u0627\u0644\u0625\u062C\u0627\u0628\u0629. \u0627\u0644\u0639\u0628\u0627\u0631\u0627\u062A \u0645\u0646\u0642\u0648\u0644\u0629 \u0632\u064A \u0645\u0627 \u0647\u064A\u060C \u0648\u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u0627\u0644\u0644\u064A \u0628\u062A\u0638\u0647\u0631 \u062A\u062D\u062A \u0643\u0644 \u0639\u0628\u0627\u0631\u0629 \u0647\u064A \u0639\u0644\u0627\u0645\u0629 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0646\u0641\u0633\u0647\u0627 \u2014 \u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u0648\u0644\u0627 \u062A\u0639\u0644\u064A\u0644 \u0645\u0646 \u0627\u0644\u0645\u0648\u0642\u0639. \u0627\u0644\u0642\u0633\u0645 \u062F\u0647 \u0644\u0644\u062D\u0641\u0638 \u0645\u0634 \u0644\u0644\u062F\u0631\u062C\u0627\u062A: \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0639\u0644\u0651\u0645\u062A \u0643\u0644 \u0627\u0644\u0639\u0628\u0627\u0631\u0627\u062A \u0635\u062D\u060C \u0641\u0645\u0641\u064A\u0634 \u0647\u0646\u0627 \u0635\u062D \u0648\u063A\u0644\u0637 \u062A\u062E\u062A\u0627\u0631 \u0628\u064A\u0646\u0647\u0645.` }),
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Fo, { label: "\u0627\u0644\u0639\u0628\u0627\u0631\u0627\u062A", heading: true, children: ADV_FINAL_TF.map((q2, i) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(MarkReveal, { q: q2, i }, i)) })
     ] });
   }
   function EssayReveal({ q: q2, a }) {
     const [open, setOpen] = (0, import_react31.useState)(false);
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-reveal", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-q-text", children: q2 }),
-      open ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Ko, { title: "\u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0646\u0645\u0648\u0630\u062C\u064A\u0629", tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: a }) }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(ne2, { variant: "ghost", compact: true, onClick: () => setOpen(true), children: "\u0634\u0648\u0641 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0646\u0645\u0648\u0630\u062C\u064A\u0629" })
+    return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-reveal", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-q-text", children: q2 }),
+      open ? /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Ko, { title: "\u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0646\u0645\u0648\u0630\u062C\u064A\u0629", tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: a }) }) : /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(ne2, { variant: "ghost", compact: true, onClick: () => setOpen(true), children: "\u0634\u0648\u0641 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0646\u0645\u0648\u0630\u062C\u064A\u0629" })
     ] });
   }
   function EssayRevealBlock({ q: q2, children }) {
     const [open, setOpen] = (0, import_react31.useState)(false);
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-reveal", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-q-text", children: q2 }),
-      open ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Ko, { title: "\u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0646\u0645\u0648\u0630\u062C\u064A\u0629", tone: "note", children }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(ne2, { variant: "ghost", compact: true, onClick: () => setOpen(true), children: "\u0634\u0648\u0641 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0646\u0645\u0648\u0630\u062C\u064A\u0629" })
+    return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-reveal", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-q-text", children: q2 }),
+      open ? /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Ko, { title: "\u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0646\u0645\u0648\u0630\u062C\u064A\u0629", tone: "note", children }) : /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(ne2, { variant: "ghost", compact: true, onClick: () => setOpen(true), children: "\u0634\u0648\u0641 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0646\u0645\u0648\u0630\u062C\u064A\u0629" })
     ] });
   }
   function LecturePage({ subject, n }) {
@@ -17813,12 +17936,12 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const [progress] = yl("study-progress.v1", {});
     const key = lectureProgressKey(subject.id, n);
     const best = progress[key];
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(import_jsx_runtime28.Fragment, { children: [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Link, { to: `/s/${subject.id}`, className: "zk-back", children: [
+    return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(import_jsx_runtime29.Fragment, { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Link, { to: `/s/${subject.id}`, className: "zk-back", children: [
         "\u0643\u0644 \u0645\u062D\u0627\u0636\u0631\u0627\u062A ",
         subject.name
       ] }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
         Do,
         {
           title: `\u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0629 ${n}`,
@@ -17826,11 +17949,11 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           intro: "\u0627\u0644\u0634\u0631\u062D \u0648\u0627\u0644\u0645\u0644\u062E\u0635 \u0645\u0646\u0642\u0648\u0644\u064A\u0646 \u0645\u0646 \u0645\u0644\u0641 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0628\u062A\u0627\u0639 \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0629\u060C \u0648\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0645\u0646 \xAB\u0627\u062E\u062A\u0628\u0631 \u0646\u0641\u0633\u0643\xBB \u0641\u064A \u0646\u0641\u0633 \u0627\u0644\u0645\u0644\u0641."
         }
       ),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-tabs", role: "tablist", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-tabs", role: "tablist", children: [
         { v: "understand", l: "\u0641\u0647\u0645", s: "\u0634\u0631\u062D \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0629" },
         { v: "summary", l: "\u0645\u0644\u062E\u0635", s: "\u0623\u0647\u0645 \u0627\u0644\u0646\u0642\u0627\u0637" },
-        { v: "quiz", l: "\u0627\u062E\u062A\u0628\u0631 \u0646\u0641\u0633\u0643", s: best !== void 0 ? `\u0623\u0641\u0636\u0644 \u0646\u062A\u064A\u062C\u0629 ${best}/${lecture.questions.length}` : `${lecture.questions.length} \u0633\u0624\u0627\u0644` }
-      ].map((t) => /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(
+        { v: "quiz", l: "\u0627\u062E\u062A\u0628\u0631 \u0646\u0641\u0633\u0643", s: best !== void 0 ? `\u0623\u0641\u0636\u0644 \u0646\u062A\u064A\u062C\u0629 ${best}/${lecture.questions.length}` : `${lecture.questions.length} ${lecture.questions.length >= 3 && lecture.questions.length <= 10 ? "\u0623\u0633\u0626\u0644\u0629" : "\u0633\u0624\u0627\u0644"}` }
+      ].map((t) => /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(
         "button",
         {
           role: "tab",
@@ -17838,34 +17961,34 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           className: tab === t.v ? "zk-tab is-on" : "zk-tab",
           onClick: () => setTab(t.v),
           children: [
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("b", { children: t.l }),
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { children: t.s })
+            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("b", { children: t.l }),
+            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { children: t.s })
           ]
         },
         t.v
       )) }),
-      tab === "understand" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(import_jsx_runtime28.Fragment, { children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Mascot, { inline: true, src: mascot_cat_default, name: "\u0632\u0643\u064A", line: "\u0627\u0645\u0634\u064A \u0639\u0644\u0649 \u0627\u0644\u0639\u0646\u0627\u0648\u064A\u0646\u060C \u0648\u0643\u0644 \u0639\u0646\u0648\u0627\u0646 \u0641\u0643\u0631\u0629 \u0644\u0648\u062D\u062F\u0647." }),
-        lecture.sections.map((s, i) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Fo, { label: s.h, heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Body, { items: s.body }) }, i))
+      tab === "understand" && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(import_jsx_runtime29.Fragment, { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Mascot, { inline: true, who: "zaki", name: "\u0632\u0643\u064A", line: "\u0627\u0645\u0634\u064A \u0639\u0644\u0649 \u0627\u0644\u0639\u0646\u0627\u0648\u064A\u0646\u060C \u0648\u0643\u0644 \u0639\u0646\u0648\u0627\u0646 \u0641\u0643\u0631\u0629 \u0644\u0648\u062D\u062F\u0647." }),
+        lecture.sections.map((s, i) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Fo, { label: s.h, heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Body, { items: s.body }) }, i))
       ] }),
-      tab === "summary" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(import_jsx_runtime28.Fragment, { children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Mascot, { inline: true, src: mascot_cat_default, name: "\u0632\u0643\u064A", line: "\u062F\u0647 \u0645\u0644\u062E\u0635 \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0629 \u0645\u0646 \u0622\u062E\u0631 \u0635\u0641\u062D\u0627\u062A \u0645\u0644\u0641 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629." }),
-        lecture.summary.map((s, i) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Fo, { label: s.h, heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Body, { items: s.body }) }, i))
+      tab === "summary" && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(import_jsx_runtime29.Fragment, { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Mascot, { inline: true, who: "zaki", name: "\u0632\u0643\u064A", line: "\u062F\u0647 \u0645\u0644\u062E\u0635 \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0629 \u0645\u0646 \u0622\u062E\u0631 \u0635\u0641\u062D\u0627\u062A \u0645\u0644\u0641 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629." }),
+        lecture.summary.map((s, i) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Fo, { label: s.h, heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Body, { items: s.body }) }, i))
       ] }),
-      tab === "quiz" && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(import_jsx_runtime28.Fragment, { children: lecture.questions.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(import_jsx_runtime28.Fragment, { children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Mascot, { inline: true, src: mascot_bouncy_default, name: "\u0628\u0633\u064A\u0637", line: `${lecture.questions.length} \u0623\u0633\u0626\u0644\u0629 \u0639\u0644\u0649 \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0629\u060C \u0648\u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0628\u062A\u0638\u0647\u0631 \u0628\u0639\u062F \u0645\u0627 \u062A\u062E\u062A\u0627\u0631.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: `/s/${subject.id}/l/${n}/quiz`, className: "file-button is-compact", "data-variant": "primary", children: "\u0627\u0628\u062F\u0623 \u0627\u0644\u0627\u062E\u062A\u0628\u0627\u0631" }) })
-      ] }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Ko, { title: "\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0629 \u062F\u064A \u0644\u0633\u0647 \u0645\u0634 \u062C\u0627\u0647\u0632\u0629", tone: "warning", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: "\u0627\u0644\u0645\u0644\u0641 \u0627\u0644\u0644\u064A \u0639\u0646\u062F\u0646\u0627 \u0644\u0644\u0645\u062D\u0627\u0636\u0631\u0629 \u062F\u064A \u0641\u064A\u0647 \u0634\u0631\u062D \u0648\u0645\u0644\u062E\u0635\u060C \u0628\u0633 \u0645\u0641\u064A\u0647\u0648\u0634 \u0635\u0641\u062D\u0629 \xAB\u0627\u062E\u062A\u0628\u0631 \u0646\u0641\u0633\u0643\xBB. \u0645\u0634 \u0647\u0646\u0623\u0644\u0641 \u0623\u0633\u0626\u0644\u0629 \u0645\u0646 \u0639\u0646\u062F\u0646\u0627." }) }) })
+      tab === "quiz" && /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(import_jsx_runtime29.Fragment, { children: lecture.questions.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(import_jsx_runtime29.Fragment, { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Mascot, { inline: true, who: "basiit", name: "\u0628\u0633\u064A\u0637", line: `${lecture.questions.length} \u0623\u0633\u0626\u0644\u0629 \u0639\u0644\u0649 \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0629\u060C \u0648\u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0628\u062A\u0638\u0647\u0631 \u0628\u0639\u062F \u0645\u0627 \u062A\u062E\u062A\u0627\u0631.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: `/s/${subject.id}/l/${n}/quiz`, className: "file-button is-compact", "data-variant": "primary", children: "\u0627\u0628\u062F\u0623 \u0627\u0644\u0627\u062E\u062A\u0628\u0627\u0631" }) })
+      ] }) : /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Ko, { title: "\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0629 \u062F\u064A \u0644\u0633\u0647 \u0645\u0634 \u062C\u0627\u0647\u0632\u0629", tone: "warning", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: "\u0627\u0644\u0645\u0644\u0641 \u0627\u0644\u0644\u064A \u0639\u0646\u062F\u0646\u0627 \u0644\u0644\u0645\u062D\u0627\u0636\u0631\u0629 \u062F\u064A \u0641\u064A\u0647 \u0634\u0631\u062D \u0648\u0645\u0644\u062E\u0635\u060C \u0628\u0633 \u0645\u0641\u064A\u0647\u0648\u0634 \u0635\u0641\u062D\u0629 \xAB\u0627\u062E\u062A\u0628\u0631 \u0646\u0641\u0633\u0643\xBB. \u0645\u0634 \u0647\u0646\u0623\u0644\u0641 \u0623\u0633\u0626\u0644\u0629 \u0645\u0646 \u0639\u0646\u062F\u0646\u0627." }) }) })
     ] });
   }
   function PlatformPage({ subject, n, kind }) {
     const item = (kind === "p" ? subject.platform : subject.sessions).find((p) => p.n === n);
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(import_jsx_runtime28.Fragment, { children: [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Link, { to: `/s/${subject.id}`, className: "zk-back", children: [
+    return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(import_jsx_runtime29.Fragment, { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Link, { to: `/s/${subject.id}`, className: "zk-back", children: [
         "\u0643\u0644 \u0645\u062D\u0627\u0636\u0631\u0627\u062A ",
         subject.name
       ] }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
         Do,
         {
           title: item.title,
@@ -17873,63 +17996,63 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           intro: "\u0627\u0644\u0645\u062D\u062A\u0648\u0649 \u062F\u0647 \u0645\u0646\u0642\u0648\u0644 \u0645\u0646 \u0645\u0644\u0641 \u0627\u0644\u062F\u0643\u062A\u0648\u0631 \u0632\u064A \u0645\u0627 \u0647\u0648\u060C \u0645\u0646 \u063A\u064A\u0631 \u0623\u064A \u0632\u064A\u0627\u062F\u0629 \u0645\u0646 \u0639\u0646\u062F\u0646\u0627."
         }
       ),
-      item.ocr && item.sections.length > 0 && !item.thin && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Ko, { title: "\u0627\u0644\u0646\u0635 \u062F\u0647 \u0645\u0642\u0631\u0648\u0621 \u0622\u0644\u064A\u064B\u0627 \u0645\u0646 \u0645\u0644\u0641 \u0645\u0635\u0648\u0651\u0631", tone: "warning", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: item.numdrop ? "\u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0641\u064A \u0627\u0644\u0645\u0644\u0641 \u062F\u0647 \u0645\u062A\u0633\u062C\u0644\u0629 \u0622\u0644\u064A\u064B\u0627 \u0648\u0645\u0634 \u0645\u0636\u0645\u0648\u0646\u0629\u060C \u0641\u0643\u0644 \u0633\u0637\u0631 \u0641\u064A\u0647 \u0631\u0642\u0645 \u0627\u062A\u0634\u0627\u0644 \u0645\u0646 \u0627\u0644\u0635\u0641\u062D\u0629 \u062F\u064A. \u0627\u0644\u0644\u064A \u0641\u0627\u0636\u0644 \u0645\u062A\u0646\u0642\u0644 \u0632\u064A \u0645\u0627 \u0647\u0648. \u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0648\u0627\u0644\u0645\u0633\u0627\u0626\u0644 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u062F\u0643\u062A\u0648\u0631 \u0627\u0644\u0644\u064A \u0645\u0639\u0627\u0643\u060C \u0645\u0634 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639." : "\u0631\u0627\u062C\u0639 \u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0645\u0646 \u0627\u0644\u0623\u0635\u0644 \u0642\u0628\u0644 \u0645\u0627 \u062A\u0639\u062A\u0645\u062F \u0639\u0644\u064A\u0647\u0627." }) }),
-      item.sections.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Ko, { title: "\u0646\u0635 \u0627\u0644\u0645\u0644\u0641 \u062F\u0647 \u0645\u0634 \u0645\u062A\u0646\u0642\u0644", tone: "warning", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: item.ocr ? "\u0627\u0644\u0645\u0644\u0641 \u062F\u0647 \u0635\u0641\u062D\u0627\u062A\u0647 \u0635\u0648\u0631\u060C \u0648\u0627\u0644\u0646\u0635 \u0627\u0644\u0644\u064A \u0627\u062A\u0642\u0631\u0623 \u0645\u0646\u0647 \u0622\u0644\u064A\u064B\u0627 \u0641\u064A\u0647 \u0623\u0631\u0642\u0627\u0645 \u063A\u0644\u0637 (\u0646\u0633\u0628 \u0648\u0645\u0633\u0627\u0626\u0644)\u060C \u0641\u0645\u0634 \u0647\u0646\u062D\u0637 \u0623\u0631\u0642\u0627\u0645 \u0645\u0634 \u0645\u0636\u0645\u0648\u0646\u0629 \u0639\u0644\u0649 \u0627\u0644\u0635\u0641\u062D\u0629. \u0627\u0644\u0634\u0631\u062D \u0627\u0644\u0645\u0643\u062A\u0648\u0628 \u0645\u0634 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639\u060C \u0648\u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0648\u0627\u0644\u0645\u0633\u0627\u0626\u0644 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u062F\u0643\u062A\u0648\u0631 \u0627\u0644\u0644\u064A \u0645\u0639\u0627\u0643. \u0627\u0644\u0645\u0648\u0636\u0648\u0639 \u0645\u062A\u063A\u0637\u064A \u0641\u064A \u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0644\u0644\u0645\u0627\u062F\u0629 \u062F\u064A." : "\u0645\u0644\u0641 \u0627\u0644\u062F\u0643\u062A\u0648\u0631 \u062F\u0647 \u0646\u0635\u0647 \u0641\u064A \u0627\u0644\u0623\u0635\u0644 \u0645\u0634 \u0633\u0644\u064A\u0645 (\u062D\u0631\u0648\u0641 \u0645\u062A\u0644\u062E\u0628\u0637\u0629 \u0623\u0648 \u0627\u0644\u0635\u0641\u062D\u0627\u062A \u0635\u0648\u0631)\u060C \u0641\u0645\u0634 \u0647\u0646\u062D\u0637 \u0646\u0635 \u0646\u0627\u0642\u0635 \u0623\u0648 \u063A\u0644\u0637. \u0627\u0644\u0645\u062D\u062A\u0648\u0649 \u0645\u0648\u062C\u0648\u062F \u0641\u064A \u0627\u0644\u0645\u0644\u0641 \u0627\u0644\u0623\u0635\u0644\u064A \u0646\u0641\u0633\u0647\u060C \u0648\u0627\u0644\u0645\u0644\u062E\u0635\u0627\u062A \u0648\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0645\u0648\u062C\u0648\u062F\u0629 \u0641\u064A \u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629." }) }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(import_jsx_runtime28.Fragment, { children: [
-        item.thin && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Ko, { title: "\u0627\u0644\u0634\u0631\u062D \u0627\u0644\u0645\u0643\u062A\u0648\u0628 \u0644\u0644\u0645\u0648\u0636\u0648\u0639 \u062F\u0647 \u0645\u0634 \u0643\u0627\u0645\u0644 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639", tone: "warning", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: "\u0646\u0635 \u0627\u0644\u0645\u0644\u0641 \u0627\u0644\u0623\u0635\u0644\u064A \u0645\u0642\u0631\u0648\u0621 \u0622\u0644\u064A\u064B\u0627 \u0648\u0623\u0631\u0642\u0627\u0645\u0647 \u0645\u0634 \u0645\u0636\u0645\u0648\u0646\u0629\u060C \u0641\u0627\u062A\u0634\u0627\u0644 \u0645\u0646\u0647 \u0643\u0644 \u0633\u0637\u0631 \u0641\u064A\u0647 \u0631\u0642\u0645\u060C \u0648\u0627\u0644\u0644\u064A \u0641\u0627\u0636\u0644 \u0645\u0634 \u0643\u0641\u0627\u064A\u0629 \u0625\u0646\u0647 \u064A\u0634\u0631\u062D \u0627\u0644\u0645\u0648\u0636\u0648\u0639 \u0644\u0648\u062D\u062F\u0647. \u0631\u0627\u062C\u0639 \u0627\u0644\u0634\u0631\u062D \u0627\u0644\u0643\u0627\u0645\u0644 \u0645\u0646 \u0645\u0644\u0641 \u0627\u0644\u062F\u0643\u062A\u0648\u0631 \u0627\u0644\u0644\u064A \u0645\u0639\u0627\u0643. \u0627\u0644\u0645\u0648\u0636\u0648\u0639 \u0645\u062A\u063A\u0637\u064A \u0641\u064A \u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0644\u0644\u0645\u0627\u062F\u0629 \u062F\u064A." }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Mascot, { inline: true, src: mascot_cat_default, name: "\u0632\u0643\u064A", line: "\u062F\u0647 \u0634\u0631\u062D \u0627\u0644\u062F\u0643\u062A\u0648\u0631 \u0646\u0641\u0633\u0647\u060C \u0627\u0645\u0634\u064A \u0639\u0644\u0649 \u0627\u0644\u0639\u0646\u0627\u0648\u064A\u0646." }),
-        item.sections.map((s, i) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Fo, { label: s.h, heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Body, { items: s.body }) }, i))
+      item.ocr && item.sections.length > 0 && !item.thin && /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Ko, { title: "\u0627\u0644\u0646\u0635 \u062F\u0647 \u0645\u0642\u0631\u0648\u0621 \u0622\u0644\u064A\u064B\u0627 \u0645\u0646 \u0645\u0644\u0641 \u0645\u0635\u0648\u0651\u0631", tone: "warning", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: item.numdrop ? "\u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0641\u064A \u0627\u0644\u0645\u0644\u0641 \u062F\u0647 \u0645\u062A\u0633\u062C\u0644\u0629 \u0622\u0644\u064A\u064B\u0627 \u0648\u0645\u0634 \u0645\u0636\u0645\u0648\u0646\u0629\u060C \u0641\u0643\u0644 \u0633\u0637\u0631 \u0641\u064A\u0647 \u0631\u0642\u0645 \u0627\u062A\u0634\u0627\u0644 \u0645\u0646 \u0627\u0644\u0635\u0641\u062D\u0629 \u062F\u064A. \u0627\u0644\u0644\u064A \u0641\u0627\u0636\u0644 \u0645\u062A\u0646\u0642\u0644 \u0632\u064A \u0645\u0627 \u0647\u0648. \u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0648\u0627\u0644\u0645\u0633\u0627\u0626\u0644 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u062F\u0643\u062A\u0648\u0631 \u0627\u0644\u0644\u064A \u0645\u0639\u0627\u0643\u060C \u0645\u0634 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639." : "\u0631\u0627\u062C\u0639 \u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0645\u0646 \u0627\u0644\u0623\u0635\u0644 \u0642\u0628\u0644 \u0645\u0627 \u062A\u0639\u062A\u0645\u062F \u0639\u0644\u064A\u0647\u0627." }) }),
+      item.sections.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Ko, { title: "\u0646\u0635 \u0627\u0644\u0645\u0644\u0641 \u062F\u0647 \u0645\u0634 \u0645\u062A\u0646\u0642\u0644", tone: "warning", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: item.ocr ? "\u0627\u0644\u0645\u0644\u0641 \u062F\u0647 \u0635\u0641\u062D\u0627\u062A\u0647 \u0635\u0648\u0631\u060C \u0648\u0627\u0644\u0646\u0635 \u0627\u0644\u0644\u064A \u0627\u062A\u0642\u0631\u0623 \u0645\u0646\u0647 \u0622\u0644\u064A\u064B\u0627 \u0641\u064A\u0647 \u0623\u0631\u0642\u0627\u0645 \u063A\u0644\u0637 (\u0646\u0633\u0628 \u0648\u0645\u0633\u0627\u0626\u0644)\u060C \u0641\u0645\u0634 \u0647\u0646\u062D\u0637 \u0623\u0631\u0642\u0627\u0645 \u0645\u0634 \u0645\u0636\u0645\u0648\u0646\u0629 \u0639\u0644\u0649 \u0627\u0644\u0635\u0641\u062D\u0629. \u0627\u0644\u0634\u0631\u062D \u0627\u0644\u0645\u0643\u062A\u0648\u0628 \u0645\u0634 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639\u060C \u0648\u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0648\u0627\u0644\u0645\u0633\u0627\u0626\u0644 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u062F\u0643\u062A\u0648\u0631 \u0627\u0644\u0644\u064A \u0645\u0639\u0627\u0643. \u0627\u0644\u0645\u0648\u0636\u0648\u0639 \u0645\u062A\u063A\u0637\u064A \u0641\u064A \u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0644\u0644\u0645\u0627\u062F\u0629 \u062F\u064A." : "\u0645\u0644\u0641 \u0627\u0644\u062F\u0643\u062A\u0648\u0631 \u062F\u0647 \u0646\u0635\u0647 \u0641\u064A \u0627\u0644\u0623\u0635\u0644 \u0645\u0634 \u0633\u0644\u064A\u0645 (\u062D\u0631\u0648\u0641 \u0645\u062A\u0644\u062E\u0628\u0637\u0629 \u0623\u0648 \u0627\u0644\u0635\u0641\u062D\u0627\u062A \u0635\u0648\u0631)\u060C \u0641\u0645\u0634 \u0647\u0646\u062D\u0637 \u0646\u0635 \u0646\u0627\u0642\u0635 \u0623\u0648 \u063A\u0644\u0637. \u0627\u0644\u0645\u062D\u062A\u0648\u0649 \u0645\u0648\u062C\u0648\u062F \u0641\u064A \u0627\u0644\u0645\u0644\u0641 \u0627\u0644\u0623\u0635\u0644\u064A \u0646\u0641\u0633\u0647\u060C \u0648\u0627\u0644\u0645\u0644\u062E\u0635\u0627\u062A \u0648\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0645\u0648\u062C\u0648\u062F\u0629 \u0641\u064A \u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629." }) }) : /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(import_jsx_runtime29.Fragment, { children: [
+        item.thin && /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Ko, { title: "\u0627\u0644\u0634\u0631\u062D \u0627\u0644\u0645\u0643\u062A\u0648\u0628 \u0644\u0644\u0645\u0648\u0636\u0648\u0639 \u062F\u0647 \u0645\u0634 \u0643\u0627\u0645\u0644 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639", tone: "warning", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: "\u0646\u0635 \u0627\u0644\u0645\u0644\u0641 \u0627\u0644\u0623\u0635\u0644\u064A \u0645\u0642\u0631\u0648\u0621 \u0622\u0644\u064A\u064B\u0627 \u0648\u0623\u0631\u0642\u0627\u0645\u0647 \u0645\u0634 \u0645\u0636\u0645\u0648\u0646\u0629\u060C \u0641\u0627\u062A\u0634\u0627\u0644 \u0645\u0646\u0647 \u0643\u0644 \u0633\u0637\u0631 \u0641\u064A\u0647 \u0631\u0642\u0645\u060C \u0648\u0627\u0644\u0644\u064A \u0641\u0627\u0636\u0644 \u0645\u0634 \u0643\u0641\u0627\u064A\u0629 \u0625\u0646\u0647 \u064A\u0634\u0631\u062D \u0627\u0644\u0645\u0648\u0636\u0648\u0639 \u0644\u0648\u062D\u062F\u0647. \u0631\u0627\u062C\u0639 \u0627\u0644\u0634\u0631\u062D \u0627\u0644\u0643\u0627\u0645\u0644 \u0645\u0646 \u0645\u0644\u0641 \u0627\u0644\u062F\u0643\u062A\u0648\u0631 \u0627\u0644\u0644\u064A \u0645\u0639\u0627\u0643. \u0627\u0644\u0645\u0648\u0636\u0648\u0639 \u0645\u062A\u063A\u0637\u064A \u0641\u064A \u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0644\u0644\u0645\u0627\u062F\u0629 \u062F\u064A." }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Mascot, { inline: true, who: "zaki", name: "\u0632\u0643\u064A", line: "\u062F\u0647 \u0634\u0631\u062D \u0627\u0644\u062F\u0643\u062A\u0648\u0631 \u0646\u0641\u0633\u0647\u060C \u0627\u0645\u0634\u064A \u0639\u0644\u0649 \u0627\u0644\u0639\u0646\u0627\u0648\u064A\u0646." }),
+        item.sections.map((s, i) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Fo, { label: s.h, heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Body, { items: s.body }) }, i))
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Ko, { title: "\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0646\u0635\u0629", tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: "\u0645\u0644\u0641 \u0627\u0644\u062F\u0643\u062A\u0648\u0631 \u062F\u0647 \u0645\u0634 \u0628\u064A\u0639\u0644\u0651\u0645 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0635\u062D \u0639\u0644\u0649 \u0623\u0633\u0626\u0644\u062A\u0647\u060C \u0641\u0645\u0641\u064A\u0634 \u0647\u0646\u0627 \u0627\u062E\u062A\u0628\u0631 \u0646\u0641\u0633\u0643 \u2014 \u0645\u0634 \u0647\u0646\u062D\u0637 \u0625\u062C\u0627\u0628\u0629 \u0645\u0646 \u0639\u0646\u062F\u0646\u0627. \u0627\u062E\u062A\u0628\u0631 \u0646\u0641\u0633\u0643 \u0645\u0646 \u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629." }) })
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Ko, { title: "\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0646\u0635\u0629", tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: "\u0645\u0644\u0641 \u0627\u0644\u062F\u0643\u062A\u0648\u0631 \u062F\u0647 \u0645\u0634 \u0628\u064A\u0639\u0644\u0651\u0645 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0635\u062D \u0639\u0644\u0649 \u0623\u0633\u0626\u0644\u062A\u0647\u060C \u0641\u0645\u0641\u064A\u0634 \u0647\u0646\u0627 \u0627\u062E\u062A\u0628\u0631 \u0646\u0641\u0633\u0643 \u2014 \u0645\u0634 \u0647\u0646\u062D\u0637 \u0625\u062C\u0627\u0628\u0629 \u0645\u0646 \u0639\u0646\u062F\u0646\u0627. \u0627\u062E\u062A\u0628\u0631 \u0646\u0641\u0633\u0643 \u0645\u0646 \u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629." }) })
     ] });
   }
   function SubjectPage({ subject }) {
     const [progress] = yl("study-progress.v1", {});
     const withQ = subject.lectures.filter((l2) => l2.questions.length > 0).length;
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(import_jsx_runtime28.Fragment, { children: [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/", className: "zk-back", children: "\u0643\u0644 \u0627\u0644\u0645\u0648\u0627\u062F" }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-subject-hero", style: { background: `linear-gradient(135deg, ${metaOf(subject.id).c1}, ${metaOf(subject.id).c2})` }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-hero-icon", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(SubjIcon, { id: subject.id }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("h1", { children: subject.name }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: `${subject.lectures.length} \u0645\u062D\u0627\u0636\u0631\u0629 \xB7 ${subject.lectures.reduce((n, l2) => n + l2.questions.length, 0) + subject.bank.length + (subject.id === "aud" ? CHAPTER_Q + EXTRA_Q : 0) + (subject.id === "comp" ? COMP_PLATFORM_QUIZ.length : 0)} \u0633\u0624\u0627\u0644${subject.platform.length ? ` \xB7 ${subject.platform.length} \u0645\u0644\u0641 \u0645\u0646\u0635\u0629` : ""}` })
+    return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(import_jsx_runtime29.Fragment, { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/", className: "zk-back", children: "\u0643\u0644 \u0627\u0644\u0645\u0648\u0627\u062F" }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-subject-hero", style: { background: `linear-gradient(135deg, ${metaOf(subject.id).c1}, ${metaOf(subject.id).c2})` }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-hero-icon", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(SubjIcon, { id: subject.id }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("h1", { children: subject.name }),
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: `${subject.lectures.length} \u0645\u062D\u0627\u0636\u0631\u0629 \xB7 ${subject.lectures.reduce((n, l2) => n + l2.questions.length, 0) + subject.bank.length + (subject.id === "aud" ? CHAPTER_Q + EXTRA_Q : 0) + (subject.id === "comp" ? COMP_PLATFORM_QUIZ.length : 0)} \u0633\u0624\u0627\u0644${subject.platform.length ? ` \xB7 ${subject.platform.length} \u0645\u0644\u0641 \u0645\u0646\u0635\u0629` : ""}` })
         ] })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-progressbar", "aria-label": "\u062A\u0642\u062F\u0645\u0643 \u0641\u064A \u0627\u0644\u0645\u0627\u062F\u0629", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { style: { width: `${subjectProgress(subject.id, progress, quizGroupCount(subject)).pct}%` } }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-progress-note", children: `\u062E\u0644\u0635\u062A ${ar(subjectProgress(subject.id, progress, quizGroupCount(subject)).done)} \u0645\u0646 ${ar(subjectProgress(subject.id, progress, quizGroupCount(subject)).total)} \u0627\u062E\u062A\u0628\u0627\u0631 \u0641\u064A \u0627\u0644\u0645\u0627\u062F\u0629 \u062F\u064A.` }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Fo, { label: "\u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0627\u062A", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("ol", { className: "zk-list", children: subject.lectures.map((l2) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("li", { children: /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Link, { to: `/s/${subject.id}/l/${l2.n}`, className: "zk-card", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-num", children: l2.n }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "zk-card-body", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-card-title", children: l2.title }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-card-meta", children: l2.questions.length > 0 ? `\u0641\u0647\u0645 \xB7 \u0645\u0644\u062E\u0635 \xB7 ${ar(l2.questions.length)} \u0623\u0633\u0626\u0644\u0629` : "\u0641\u0647\u0645 \xB7 \u0645\u0644\u062E\u0635 \xB7 \u0628\u062F\u0648\u0646 \u0623\u0633\u0626\u0644\u0629" })
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-progressbar", "aria-label": "\u062A\u0642\u062F\u0645\u0643 \u0641\u064A \u0627\u0644\u0645\u0627\u062F\u0629", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { style: { width: `${subjectProgress(subject.id, progress, quizGroupCount(subject)).pct}%` } }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-progress-note", children: `\u062E\u0644\u0635\u062A ${ar(subjectProgress(subject.id, progress, quizGroupCount(subject)).done)} \u0645\u0646 ${ar(subjectProgress(subject.id, progress, quizGroupCount(subject)).total)} \u0627\u062E\u062A\u0628\u0627\u0631 \u0641\u064A \u0627\u0644\u0645\u0627\u062F\u0629 \u062F\u064A.` }),
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Fo, { label: "\u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0627\u062A", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("ol", { className: "zk-list", children: subject.lectures.map((l2) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("li", { children: /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Link, { to: `/s/${subject.id}/l/${l2.n}`, className: "zk-card", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-num", children: l2.n }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("span", { className: "zk-card-body", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-card-title", children: l2.title }),
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-card-meta", children: l2.questions.length > 0 ? `\u0641\u0647\u0645 \xB7 \u0645\u0644\u062E\u0635 \xB7 ${ar(l2.questions.length)} \u0623\u0633\u0626\u0644\u0629` : "\u0641\u0647\u0645 \xB7 \u0645\u0644\u062E\u0635 \xB7 \u0628\u062F\u0648\u0646 \u0623\u0633\u0626\u0644\u0629" })
         ] }),
-        progress[lectureProgressKey(subject.id, l2.n)] !== void 0 && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-score", children: `${progress[lectureProgressKey(subject.id, l2.n)]}/${l2.questions.length}` })
+        progress[lectureProgressKey(subject.id, l2.n)] !== void 0 && /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-score", children: `${progress[lectureProgressKey(subject.id, l2.n)]}/${l2.questions.length}` })
       ] }) }, l2.n)) }) }),
-      subject.platform.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0627\u0644\u0645\u0646\u0635\u0629 \u2014 \u0645\u0644\u0641\u0627\u062A \u0627\u0644\u062F\u0643\u062A\u0648\u0631", heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `${subject.platform.length} \u0645\u0644\u0641 \u0645\u0646 \u0645\u062D\u062A\u0648\u0649 \u0627\u0644\u0645\u0646\u0635\u0629\u060C \u0645\u0646\u0642\u0648\u0644 \u0632\u064A \u0645\u0627 \u0646\u0632\u0644.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("ol", { className: "zk-list", children: subject.platform.map((p) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("li", { children: /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Link, { to: `/s/${subject.id}/p/${p.n}`, className: "zk-card", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-num", children: p.n }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "zk-card-body", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-card-title", children: p.title }),
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-card-meta", children: [p.note, p.ocr ? "\u0646\u0635 \u0645\u0642\u0631\u0648\u0621 \u0622\u0644\u064A\u064B\u0627" : "", p.sections.length ? `${p.sections.length} \u0642\u0633\u0645` : "\u0646\u0635 \u0645\u0634 \u0645\u062A\u0646\u0642\u0644"].filter(Boolean).join(" \xB7 ") })
+      subject.platform.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0627\u0644\u0645\u0646\u0635\u0629 \u2014 \u0645\u0644\u0641\u0627\u062A \u0627\u0644\u062F\u0643\u062A\u0648\u0631", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `${subject.platform.length} \u0645\u0644\u0641 \u0645\u0646 \u0645\u062D\u062A\u0648\u0649 \u0627\u0644\u0645\u0646\u0635\u0629\u060C \u0645\u0646\u0642\u0648\u0644 \u0632\u064A \u0645\u0627 \u0646\u0632\u0644.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("ol", { className: "zk-list", children: subject.platform.map((p) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("li", { children: /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Link, { to: `/s/${subject.id}/p/${p.n}`, className: "zk-card", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-num", children: p.n }),
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("span", { className: "zk-card-body", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-card-title", children: p.title }),
+            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-card-meta", children: [p.note, p.ocr ? "\u0646\u0635 \u0645\u0642\u0631\u0648\u0621 \u0622\u0644\u064A\u064B\u0627" : "", p.sections.length ? `${p.sections.length} \u0642\u0633\u0645` : "\u0646\u0635 \u0645\u0634 \u0645\u062A\u0646\u0642\u0644"].filter(Boolean).join(" \xB7 ") })
           ] })
         ] }) }, p.n)) })
       ] }),
-      subject.sessions.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0645\u0644\u0641\u0627\u062A \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0627\u062A \u2014 \u062C1/\u062C2", heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `${ar(subject.sessions.length)} \u0645\u0644\u0641 \u0645\u0646 \u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0645\u0633\u062C\u0651\u0644\u0629\u060C \u0645\u0646\u0642\u0648\u0644 \u0632\u064A \u0645\u0627 \u0647\u0648.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("ol", { className: "zk-list", children: subject.sessions.map((p) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("li", { children: /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Link, { to: `/s/${subject.id}/x/${p.n}`, className: "zk-card", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-num", children: p.n }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "zk-card-body", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-card-title", children: p.title }),
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-card-meta", children: [p.note, p.sections.length ? `${p.sections.length} \u0642\u0633\u0645` : "\u0646\u0635 \u0645\u0634 \u0645\u062A\u0646\u0642\u0644"].filter(Boolean).join(" \xB7 ") })
+      subject.sessions.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0645\u0644\u0641\u0627\u062A \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0627\u062A \u2014 \u062C1/\u062C2", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `${ar(subject.sessions.length)} \u0645\u0644\u0641 \u0645\u0646 \u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0645\u0633\u062C\u0651\u0644\u0629\u060C \u0645\u0646\u0642\u0648\u0644 \u0632\u064A \u0645\u0627 \u0647\u0648.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("ol", { className: "zk-list", children: subject.sessions.map((p) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("li", { children: /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Link, { to: `/s/${subject.id}/x/${p.n}`, className: "zk-card", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-num", children: p.n }),
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("span", { className: "zk-card-body", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-card-title", children: p.title }),
+            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-card-meta", children: [p.note, p.sections.length ? `${p.sections.length} \u0642\u0633\u0645` : "\u0646\u0635 \u0645\u0634 \u0645\u062A\u0646\u0642\u0644"].filter(Boolean).join(" \xB7 ") })
           ] })
         ] }) }, p.n)) }),
-        subject.sessionsSkipped > 0 && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Ko, { title: "\u0641\u064A\u0647 \u0645\u0644\u0641\u0627\u062A \u0645\u0634 \u0645\u062A\u0646\u0642\u0644\u0629", tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: `${subject.sessionsSkipped} \u0645\u0644\u0641 \u062A\u0627\u0646\u064A \u0641\u064A \u0646\u0641\u0633 \u0627\u0644\u0645\u062C\u0644\u062F\u0627\u062A \u0623\u063A\u0644\u0628\u0647\u0645 \u0635\u0648\u0631 \u0623\u0648 \u0633\u0643\u0627\u0646\u0631\u060C \u0648\u0645\u0634 \u0645\u062A\u0646\u0642\u0644 \u0646\u0635\u0647\u0645 \u0644\u0644\u0645\u0648\u0642\u0639.` }) })
+        subject.sessionsSkipped > 0 && /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Ko, { title: "\u0641\u064A\u0647 \u0645\u0644\u0641\u0627\u062A \u0645\u0634 \u0645\u062A\u0646\u0642\u0644\u0629", tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: `${subject.sessionsSkipped} \u0645\u0644\u0641 \u062A\u0627\u0646\u064A \u0641\u064A \u0646\u0641\u0633 \u0627\u0644\u0645\u062C\u0644\u062F\u0627\u062A \u0623\u063A\u0644\u0628\u0647\u0645 \u0635\u0648\u0631 \u0623\u0648 \u0633\u0643\u0627\u0646\u0631\u060C \u0648\u0645\u0634 \u0645\u062A\u0646\u0642\u0644 \u0646\u0635\u0647\u0645 \u0644\u0644\u0645\u0648\u0642\u0639.` }) })
       ] }),
-      hasTestsPage(subject) && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0627\u0644\u0627\u062E\u062A\u0628\u0627\u0631\u0627\u062A", heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0627\u062F\u0629 \u0643\u0644\u0647\u0627 \u0641\u064A \u0635\u0641\u062D\u0629 \u0644\u0648\u062D\u062F\u0647\u0627: ${ar(testsCount(subject))} \u0633\u0624\u0627\u0644${subject.id === "comp" ? " \u0645\u0646 \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0648\u0628\u0646\u0643 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0648\u0627\u0644\u0643\u0648\u064A\u0632." : " \u2014 \u0628\u0646\u0643 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0628\u062C\u0632\u0626\u064A\u0647\u060C \u0648\u0627\u0644\u0643\u0648\u064A\u0632\u0627\u062A\u060C \u0648\u0648\u0631\u0642\u0629 \u0627\u0644\u0646\u0645\u0648\u0630\u062C A \u0643\u0627\u0645\u0644\u0629\u060C \u0648\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u0645\u0627\u062F\u0629."} \u0627\u0644\u0635\u0641\u062D\u0629 \u062F\u064A \u0641\u0636\u0644\u062A \u0644\u0644\u0634\u0631\u062D \u0648\u0627\u0644\u0645\u0644\u062E\u0635\u0627\u062A.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: `/s/${subject.id}/tests`, className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0641\u062A\u062D \u0635\u0641\u062D\u0629 \u0627\u0644\u0627\u062E\u062A\u0628\u0627\u0631\u0627\u062A \u2014 ${ar(testsCount(subject))} \u0633\u0624\u0627\u0644` }) })
+      hasTestsPage(subject) && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0627\u0644\u0627\u062E\u062A\u0628\u0627\u0631\u0627\u062A", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0627\u062F\u0629 \u0643\u0644\u0647\u0627 \u0641\u064A \u0635\u0641\u062D\u0629 \u0644\u0648\u062D\u062F\u0647\u0627: ${ar(testsCount(subject))} \u0633\u0624\u0627\u0644${subject.id === "comp" ? " \u0645\u0646 \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0648\u0628\u0646\u0643 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0648\u0627\u0644\u0643\u0648\u064A\u0632." : " \u2014 \u0628\u0646\u0643 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0628\u062C\u0632\u0626\u064A\u0647\u060C \u0648\u0627\u0644\u0643\u0648\u064A\u0632\u0627\u062A\u060C \u0648\u0648\u0631\u0642\u0629 \u0627\u0644\u0646\u0645\u0648\u0630\u062C A \u0643\u0627\u0645\u0644\u0629\u060C \u0648\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u0645\u0627\u062F\u0629."} \u0627\u0644\u0635\u0641\u062D\u0629 \u062F\u064A \u0641\u0636\u0644\u062A \u0644\u0644\u0634\u0631\u062D \u0648\u0627\u0644\u0645\u0644\u062E\u0635\u0627\u062A.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: `/s/${subject.id}/tests`, className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0641\u062A\u062D \u0635\u0641\u062D\u0629 \u0627\u0644\u0627\u062E\u062A\u0628\u0627\u0631\u0627\u062A \u2014 ${ar(testsCount(subject))} \u0633\u0624\u0627\u0644` }) })
       ] }),
-      withQ < subject.lectures.length && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Ko, { title: "\u0627\u0644\u0644\u064A \u0644\u0633\u0647 \u0646\u0627\u0642\u0635", tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: `${subject.lectures.length - withQ} \u0645\u062D\u0627\u0636\u0631\u0629 \u0641\u064A \u0627\u0644\u0645\u0627\u062F\u0629 \u062F\u064A \u0645\u0644\u0641\u0647\u0627 \u0645\u0641\u064A\u0647\u0648\u0634 \u0635\u0641\u062D\u0629 \xAB\u0627\u062E\u062A\u0628\u0631 \u0646\u0641\u0633\u0643\xBB\u060C \u0641\u0645\u0641\u064A\u0634 \u0639\u0644\u064A\u0647\u0627 \u0623\u0633\u0626\u0644\u0629 \u0647\u0646\u0627. \u0627\u0644\u0634\u0631\u062D \u0648\u0627\u0644\u0645\u0644\u062E\u0635 \u0645\u0648\u062C\u0648\u062F\u064A\u0646.` }) })
+      withQ < subject.lectures.length && /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Ko, { title: "\u0627\u0644\u0644\u064A \u0644\u0633\u0647 \u0646\u0627\u0642\u0635", tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: `${subject.lectures.length - withQ} \u0645\u062D\u0627\u0636\u0631\u0629 \u0641\u064A \u0627\u0644\u0645\u0627\u062F\u0629 \u062F\u064A \u0645\u0644\u0641\u0647\u0627 \u0645\u0641\u064A\u0647\u0648\u0634 \u0635\u0641\u062D\u0629 \xAB\u0627\u062E\u062A\u0628\u0631 \u0646\u0641\u0633\u0643\xBB\u060C \u0641\u0645\u0641\u064A\u0634 \u0639\u0644\u064A\u0647\u0627 \u0623\u0633\u0626\u0644\u0629 \u0647\u0646\u0627. \u0627\u0644\u0634\u0631\u062D \u0648\u0627\u0644\u0645\u0644\u062E\u0635 \u0645\u0648\u062C\u0648\u062F\u064A\u0646.` }) })
     ] });
   }
   function testsCount(s) {
@@ -17945,143 +18068,143 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     return s.bank.length > 0 || s.id === "aud" || s.id === "adv" || s.id === "iss";
   }
   function TestsPage({ subject }) {
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(import_jsx_runtime28.Fragment, { children: [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: `/s/${subject.id}`, className: "zk-back", children: subject.name }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-subject-hero", style: { background: `linear-gradient(135deg, ${metaOf(subject.id).c1}, ${metaOf(subject.id).c2})` }, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-hero-icon", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(SubjIcon, { id: subject.id }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("h1", { children: `\u0627\u062E\u062A\u0628\u0627\u0631\u0627\u062A ${subject.name}` }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: `${ar(testsCount(subject))} \u0633\u0624\u0627\u0644 \u2014 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0628\u062A\u0638\u0647\u0631 \u062C\u0648\u0647 \u0627\u0644\u062D\u0644 \u0628\u0633\u060C \u0633\u0624\u0627\u0644 \u0641\u064A \u0627\u0644\u0645\u0631\u0629. \u0627\u0644\u0635\u0641\u062D\u0629 \u062F\u064A \u0628\u062A\u0642\u0648\u0644\u0643 \u0643\u0644 \u0642\u0633\u0645 \u0641\u064A\u0647 \u0643\u0627\u0645 \u0633\u0624\u0627\u0644 \u0648\u062A\u0628\u062F\u0623\u0647.` })
+    return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(import_jsx_runtime29.Fragment, { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: `/s/${subject.id}`, className: "zk-back", children: subject.name }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-subject-hero", style: { background: `linear-gradient(135deg, ${metaOf(subject.id).c1}, ${metaOf(subject.id).c2})` }, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-hero-icon", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(SubjIcon, { id: subject.id }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("h1", { children: `\u0627\u062E\u062A\u0628\u0627\u0631\u0627\u062A ${subject.name}` }),
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: `${ar(testsCount(subject))} \u0633\u0624\u0627\u0644 \u2014 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0628\u062A\u0638\u0647\u0631 \u062C\u0648\u0647 \u0627\u0644\u062D\u0644 \u0628\u0633\u060C \u0633\u0624\u0627\u0644 \u0641\u064A \u0627\u0644\u0645\u0631\u0629. \u0627\u0644\u0635\u0641\u062D\u0629 \u062F\u064A \u0628\u062A\u0642\u0648\u0644\u0643 \u0643\u0644 \u0642\u0633\u0645 \u0641\u064A\u0647 \u0643\u0627\u0645 \u0633\u0624\u0627\u0644 \u0648\u062A\u0628\u062F\u0623\u0647.` })
         ] })
       ] }),
-      subject.id === "comp" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0643\u0648\u064A\u0632 \u0645\u062D\u0627\u0633\u0628\u0629 \u0627\u0644\u0634\u0631\u0643\u0627\u062A", heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `${ar(COMP_PLATFORM_QUIZ.length)} \u0623\u0633\u0626\u0644\u0629 \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F. \u0627\u0644\u0625\u062C\u0627\u0628\u0627\u062A \u0645\u0646 \u0645\u0641\u062A\u0627\u062D \u0627\u0644\u0643\u0648\u064A\u0632\u060C \u0648\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0643\u0627\u062A\u0628 \u062A\u0639\u0644\u064A\u0644\u0647\u0627.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/comp/platform-quiz", className: "file-button is-compact", "data-variant": "primary", children: "\u0627\u0628\u062F\u0623 \u062D\u0644 \u0627\u0644\u0643\u0648\u064A\u0632" }) })
+      subject.id === "comp" && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0643\u0648\u064A\u0632 \u0645\u062D\u0627\u0633\u0628\u0629 \u0627\u0644\u0634\u0631\u0643\u0627\u062A", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `${ar(COMP_PLATFORM_QUIZ.length)} \u0623\u0633\u0626\u0644\u0629 \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F. \u0627\u0644\u0625\u062C\u0627\u0628\u0627\u062A \u0645\u0646 \u0645\u0641\u062A\u0627\u062D \u0627\u0644\u0643\u0648\u064A\u0632\u060C \u0648\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0643\u0627\u062A\u0628 \u062A\u0639\u0644\u064A\u0644\u0647\u0627.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/comp/platform-quiz", className: "file-button is-compact", "data-variant": "primary", children: "\u0627\u0628\u062F\u0623 \u062D\u0644 \u0627\u0644\u0643\u0648\u064A\u0632" }) })
       ] }),
-      subject.id === "iss" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: `\u062F\u0644\u064A\u0644 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u0623\u0648\u0644 \u2014 ${ar(ISS_BANK1_Q)} \u0633\u0624\u0627\u0644`, heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `\u062F\u0644\u064A\u0644 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0631\u0633\u0645\u064A \u0644\u0644\u062C\u0632\u0621 \u0627\u0644\u0623\u0648\u0644 \u0645\u0646 \u0645\u0646\u0635\u0629 \u062C\u0627\u0645\u0639\u0629 \u062F\u0645\u0646\u0647\u0648\u0631: ${ar(ISS_BANK1_MCQ.length)} \u0633\u0624\u0627\u0644 \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F \u0648${ar(ISS_BANK1_TF.length)} \u0639\u0628\u0627\u0631\u0629 \u0635\u062D/\u062E\u0637\u0623. \u0627\u0644\u0646\u0635 \u0648\u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0645\u0646\u0642\u0648\u0644\u064A\u0646 \u0645\u0646 \u0627\u0644\u0645\u0644\u0641\u060C \u0648\u0643\u0644 \u0639\u0628\u0627\u0631\u0629 \u062E\u0627\u0637\u0626\u0629 \u062C\u0646\u0628\u0647\u0627 \u0627\u0644\u062A\u0635\u062D\u064A\u062D \u0627\u0644\u0644\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641. \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0644\u064A \u0645\u0641\u062A\u0627\u062D\u0647\u0627 \u0645\u0634 \u0648\u0627\u0636\u062D \u0641\u064A \u0627\u0644\u0645\u0644\u0641 \u0627\u062A\u0634\u0627\u0644\u062A\u060C \u0648\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0644\u064A \u062F\u062E\u0644\u062A \u0627\u062A\u0623\u0643\u062F \u0645\u0641\u062A\u0627\u062D\u0647\u0627 \u0645\u0646 \u0645\u0635\u062F\u0631\u064A\u0646.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-actions", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/iss/bank1/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631 \u2014 ${ar(ISS_BANK1_MCQ.length)} \u0633\u0624\u0627\u0644` }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/iss/bank1tf/quiz", className: "file-button is-compact", children: `\u0627\u0628\u062F\u0623 \u0627\u0644\u0635\u062D \u0648\u0627\u0644\u062E\u0637\u0623 \u2014 ${ar(ISS_BANK1_TF.length)} \u0639\u0628\u0627\u0631\u0629` })
+      subject.id === "iss" && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: `\u062F\u0644\u064A\u0644 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u0623\u0648\u0644 \u2014 ${ar(ISS_BANK1_Q)} \u0633\u0624\u0627\u0644`, heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `\u062F\u0644\u064A\u0644 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0631\u0633\u0645\u064A \u0644\u0644\u062C\u0632\u0621 \u0627\u0644\u0623\u0648\u0644 \u0645\u0646 \u0645\u0646\u0635\u0629 \u062C\u0627\u0645\u0639\u0629 \u062F\u0645\u0646\u0647\u0648\u0631: ${ar(ISS_BANK1_MCQ.length)} \u0633\u0624\u0627\u0644 \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F \u0648${ar(ISS_BANK1_TF.length)} \u0639\u0628\u0627\u0631\u0629 \u0635\u062D/\u062E\u0637\u0623. \u0627\u0644\u0646\u0635 \u0648\u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0645\u0646\u0642\u0648\u0644\u064A\u0646 \u0645\u0646 \u0627\u0644\u0645\u0644\u0641\u060C \u0648\u0643\u0644 \u0639\u0628\u0627\u0631\u0629 \u062E\u0627\u0637\u0626\u0629 \u062C\u0646\u0628\u0647\u0627 \u0627\u0644\u062A\u0635\u062D\u064A\u062D \u0627\u0644\u0644\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641. \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0644\u064A \u0645\u0641\u062A\u0627\u062D\u0647\u0627 \u0645\u0634 \u0648\u0627\u0636\u062D \u0641\u064A \u0627\u0644\u0645\u0644\u0641 \u0627\u062A\u0634\u0627\u0644\u062A\u060C \u0648\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0644\u064A \u062F\u062E\u0644\u062A \u0627\u062A\u0623\u0643\u062F \u0645\u0641\u062A\u0627\u062D\u0647\u0627 \u0645\u0646 \u0645\u0635\u062F\u0631\u064A\u0646.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-actions", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/iss/bank1/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631 \u2014 ${ar(ISS_BANK1_MCQ.length)} \u0633\u0624\u0627\u0644` }),
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/iss/bank1tf/quiz", className: "file-button is-compact", children: `\u0627\u0628\u062F\u0623 \u0627\u0644\u0635\u062D \u0648\u0627\u0644\u062E\u0637\u0623 \u2014 ${ar(ISS_BANK1_TF.length)} \u0639\u0628\u0627\u0631\u0629` })
         ] })
       ] }),
-      subject.id === "iss" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: `\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u2014 ${ar(ISS_MOCK_Q)} \u0633\u0624\u0627\u0644 \u0645\u062D\u0644\u0648\u0644`, heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u0639\u0644\u0649 \u0645\u0648\u0636\u0648\u0639\u0627\u062A \u0627\u0644\u0645\u0642\u0631\u0631 \u0643\u0644\u0647\u0627: ${ar(ISS_MOCK_Q)} \u0633\u0624\u0627\u0644 \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F \u0641\u064A \u0666\u0660 \u062F\u0642\u064A\u0642\u0629\u060C \u0648\u0627\u0644\u0625\u062C\u0627\u0628\u0627\u062A \u0648\u0623\u0633\u0628\u0627\u0628\u0647\u0627 \u0641\u064A \u0622\u062E\u0631 \u0627\u0644\u0645\u0644\u0641. \u0643\u0644 \u0633\u0624\u0627\u0644 \u0647\u0646\u0627 \u0628\u064A\u0627\u062E\u062F \u0625\u062C\u0627\u0628\u0629 \u0648\u062A\u0634\u0648\u0641 \u0635\u062D/\u063A\u0644\u0637\u060C \u0648\u0628\u0639\u062F\u0647\u0627 \u0633\u0628\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0632\u064A \u0645\u0627 \u0647\u0648 \u0645\u0643\u062A\u0648\u0628 \u0641\u064A \u0627\u0644\u0645\u0644\u0641. \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u062F\u064A \u0645\u0634 \u0645\u062D\u0633\u0648\u0628\u0629 \u0641\u064A \u0627\u0644\u0640${ar(ISS_BANK1_MCQ.length + ISS_BANK1_TF.length)} \u0633\u0624\u0627\u0644 \u0627\u0644\u0645\u062A\u062D\u0642\u0642 \u0645\u0646\u0647\u0645 \u0641\u0648\u0642\u060C \u0648\u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0645\u0646 \u063A\u064A\u0631 \u0635\u0648\u062A \u2014 \u0632\u064A \u0648\u0631\u0642\u0629 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/iss/mock/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u062A\u062C\u0631\u064A\u0628\u064A \u2014 ${ar(ISS_MOCK_Q)} \u0633\u0624\u0627\u0644` }) })
+      subject.id === "iss" && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: `\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u2014 ${ar(ISS_MOCK_Q)} \u0633\u0624\u0627\u0644 \u0645\u062D\u0644\u0648\u0644`, heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u0639\u0644\u0649 \u0645\u0648\u0636\u0648\u0639\u0627\u062A \u0627\u0644\u0645\u0642\u0631\u0631 \u0643\u0644\u0647\u0627: ${ar(ISS_MOCK_Q)} \u0633\u0624\u0627\u0644 \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F \u0641\u064A \u0666\u0660 \u062F\u0642\u064A\u0642\u0629\u060C \u0648\u0627\u0644\u0625\u062C\u0627\u0628\u0627\u062A \u0648\u0623\u0633\u0628\u0627\u0628\u0647\u0627 \u0641\u064A \u0622\u062E\u0631 \u0627\u0644\u0645\u0644\u0641. \u0643\u0644 \u0633\u0624\u0627\u0644 \u0647\u0646\u0627 \u0628\u064A\u0627\u062E\u062F \u0625\u062C\u0627\u0628\u0629 \u0648\u062A\u0634\u0648\u0641 \u0635\u062D/\u063A\u0644\u0637\u060C \u0648\u0628\u0639\u062F\u0647\u0627 \u0633\u0628\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0632\u064A \u0645\u0627 \u0647\u0648 \u0645\u0643\u062A\u0648\u0628 \u0641\u064A \u0627\u0644\u0645\u0644\u0641. \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u062F\u064A \u0645\u0634 \u0645\u062D\u0633\u0648\u0628\u0629 \u0641\u064A \u0627\u0644\u0640${ar(ISS_BANK1_MCQ.length + ISS_BANK1_TF.length)} \u0633\u0624\u0627\u0644 \u0627\u0644\u0645\u062A\u062D\u0642\u0642 \u0645\u0646\u0647\u0645 \u0641\u0648\u0642\u060C \u0648\u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0645\u0646 \u063A\u064A\u0631 \u0635\u0648\u062A \u2014 \u0632\u064A \u0648\u0631\u0642\u0629 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/iss/mock/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u062A\u062C\u0631\u064A\u0628\u064A \u2014 ${ar(ISS_MOCK_Q)} \u0633\u0624\u0627\u0644` }) })
       ] }),
-      subject.id === "iss" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0627\u062E\u062A\u0628\u0627\u0631 \u0634\u0627\u0645\u0644 \u0639\u0644\u0649 \u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u062B\u0627\u0646\u064A (\u0662\u0660 \u0633\u0624\u0627\u0644)", heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `\u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 \u0648\u0625\u062C\u0627\u0628\u0627\u062A \u0639\u0644\u0649 \u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u062B\u0627\u0646\u064A (\u062F. \u0637\u0627\u0631\u0642 \u0641\u0627\u064A\u062F): ${ar(ISS_BANK2_Q)} \u0633\u0624\u0627\u0644 \u2014 \u0623\u0631\u0628\u0639\u0629 \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F \u0628\u062E\u0645\u0633\u0629 \u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0648\u0633\u062A\u0627\u0634\u0631 \u0635\u062D/\u062E\u0637\u0623. \u0643\u0644 \u0633\u0624\u0627\u0644 \u0641\u064A \u0627\u0644\u0645\u0644\u0641 \u062C\u0646\u0628\u0647 \xAB\u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0635\u062D\u064A\u062D\u0629\xBB \u0648\xAB\u0627\u0644\u062A\u0648\u0636\u064A\u062D\xBB\u060C \u0648\u0627\u0644\u062A\u0648\u0636\u064A\u062D \u0627\u0644\u0644\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641 \u0647\u0648 \u0627\u0644\u0644\u064A \u0628\u064A\u0638\u0647\u0631 \u0628\u0639\u062F \u0645\u0627 \u062A\u062C\u0627\u0648\u0628.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/iss/bank2/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u0627\u0644\u0627\u062E\u062A\u0628\u0627\u0631 \u0627\u0644\u0634\u0627\u0645\u0644 \u2014 ${ar(ISS_BANK2_Q)} \u0633\u0624\u0627\u0644` }) })
+      subject.id === "iss" && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0627\u062E\u062A\u0628\u0627\u0631 \u0634\u0627\u0645\u0644 \u0639\u0644\u0649 \u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u062B\u0627\u0646\u064A (\u0662\u0660 \u0633\u0624\u0627\u0644)", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `\u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 \u0648\u0625\u062C\u0627\u0628\u0627\u062A \u0639\u0644\u0649 \u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u062B\u0627\u0646\u064A (\u062F. \u0637\u0627\u0631\u0642 \u0641\u0627\u064A\u062F): ${ar(ISS_BANK2_Q)} \u0633\u0624\u0627\u0644 \u2014 \u0623\u0631\u0628\u0639\u0629 \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F \u0628\u062E\u0645\u0633\u0629 \u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0648\u0633\u062A\u0627\u0634\u0631 \u0635\u062D/\u062E\u0637\u0623. \u0643\u0644 \u0633\u0624\u0627\u0644 \u0641\u064A \u0627\u0644\u0645\u0644\u0641 \u062C\u0646\u0628\u0647 \xAB\u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0635\u062D\u064A\u062D\u0629\xBB \u0648\xAB\u0627\u0644\u062A\u0648\u0636\u064A\u062D\xBB\u060C \u0648\u0627\u0644\u062A\u0648\u0636\u064A\u062D \u0627\u0644\u0644\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641 \u0647\u0648 \u0627\u0644\u0644\u064A \u0628\u064A\u0638\u0647\u0631 \u0628\u0639\u062F \u0645\u0627 \u062A\u062C\u0627\u0648\u0628.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/iss/bank2/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u0627\u0644\u0627\u062E\u062A\u0628\u0627\u0631 \u0627\u0644\u0634\u0627\u0645\u0644 \u2014 ${ar(ISS_BANK2_Q)} \u0633\u0624\u0627\u0644` }) })
       ] }),
-      subject.id === "comp" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: `\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u2014 ${ar(COMP_MOCK_Q)} \u0633\u0624\u0627\u0644 \u0645\u062D\u0644\u0648\u0644`, heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u0639\u0644\u0649 \u0645\u062D\u0627\u0633\u0628\u0629 \u0627\u0644\u0634\u0631\u0643\u0627\u062A: ${ar(COMP_MOCK_Q)} \u0633\u0624\u0627\u0644 \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F \u0641\u064A \u0666\u0660 \u062F\u0642\u064A\u0642\u0629\u060C \u0648\u0627\u0644\u0625\u062C\u0627\u0628\u0627\u062A \u0648\u0623\u0633\u0628\u0627\u0628\u0647\u0627 \u0641\u064A \u0622\u062E\u0631 \u0627\u0644\u0645\u0644\u0641. \u0643\u0644 \u0633\u0624\u0627\u0644 \u0647\u0646\u0627 \u0628\u064A\u0627\u062E\u062F \u0625\u062C\u0627\u0628\u0629 \u0648\u062A\u0634\u0648\u0641 \u0635\u062D/\u063A\u0644\u0637\u060C \u0648\u0628\u0639\u062F\u0647\u0627 \u0633\u0628\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0632\u064A \u0645\u0627 \u0647\u0648 \u0645\u0643\u062A\u0648\u0628 \u0641\u064A \u0627\u0644\u0645\u0644\u0641 \u2014 \u0648\u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0643\u0644\u0647\u0627 \u0645\u0646\u0642\u0648\u0644\u0629 \u0645\u0646 \u0627\u0644\u0645\u0644\u0641\u060C \u0645\u0641\u064A\u0634 \u062D\u0633\u0627\u0628 \u0645\u0646 \u0639\u0646\u062F\u0646\u0627.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/comp/mock/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u062A\u062C\u0631\u064A\u0628\u064A \u2014 ${ar(COMP_MOCK_Q)} \u0633\u0624\u0627\u0644` }) })
+      subject.id === "comp" && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: `\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u2014 ${ar(COMP_MOCK_Q)} \u0633\u0624\u0627\u0644 \u0645\u062D\u0644\u0648\u0644`, heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u0639\u0644\u0649 \u0645\u062D\u0627\u0633\u0628\u0629 \u0627\u0644\u0634\u0631\u0643\u0627\u062A: ${ar(COMP_MOCK_Q)} \u0633\u0624\u0627\u0644 \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F \u0641\u064A \u0666\u0660 \u062F\u0642\u064A\u0642\u0629\u060C \u0648\u0627\u0644\u0625\u062C\u0627\u0628\u0627\u062A \u0648\u0623\u0633\u0628\u0627\u0628\u0647\u0627 \u0641\u064A \u0622\u062E\u0631 \u0627\u0644\u0645\u0644\u0641. \u0643\u0644 \u0633\u0624\u0627\u0644 \u0647\u0646\u0627 \u0628\u064A\u0627\u062E\u062F \u0625\u062C\u0627\u0628\u0629 \u0648\u062A\u0634\u0648\u0641 \u0635\u062D/\u063A\u0644\u0637\u060C \u0648\u0628\u0639\u062F\u0647\u0627 \u0633\u0628\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0632\u064A \u0645\u0627 \u0647\u0648 \u0645\u0643\u062A\u0648\u0628 \u0641\u064A \u0627\u0644\u0645\u0644\u0641 \u2014 \u0648\u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0643\u0644\u0647\u0627 \u0645\u0646\u0642\u0648\u0644\u0629 \u0645\u0646 \u0627\u0644\u0645\u0644\u0641\u060C \u0645\u0641\u064A\u0634 \u062D\u0633\u0627\u0628 \u0645\u0646 \u0639\u0646\u062F\u0646\u0627.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/comp/mock/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u062A\u062C\u0631\u064A\u0628\u064A \u2014 ${ar(COMP_MOCK_Q)} \u0633\u0624\u0627\u0644` }) })
       ] }),
-      subject.id === "adv" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: `\u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0646\u0647\u0627\u0626\u064A\u0629 \u2014 ${ar(ADV_TOPICS_COUNT)} \u0645\u0648\u0636\u0648\u0639 \u0645\u062A\u0648\u0642\u0639`, heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `\u0627\u0644\u0645\u0648\u0627\u0636\u064A\u0639 \u0627\u0644\u0644\u064A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0646\u0647\u0627\u0626\u064A\u0629 \u0628\u062A\u0631\u0643\u0651\u0632 \u0639\u0644\u064A\u0647\u0627: \u0627\u0644\u0645\u0642\u0627\u0644\u064A\u0627\u0646\u060C \u0648\u0627\u0644\u062D\u0627\u0644\u0627\u062A \u0627\u0644\u0639\u0645\u0644\u064A\u0629 \u0627\u0644\u0633\u0628\u0639\u060C \u0648\u0627\u0644\u062A\u0645\u0627\u0631\u064A\u0646 \u0627\u0644\u062B\u0644\u0627\u062B\u0629. \u0627\u0644\u0639\u0646\u0627\u0648\u064A\u0646 \u0648\u0627\u0644\u0645\u0637\u0627\u0644\u0628 \u0645\u0646\u0642\u0648\u0644\u0629 \u0632\u064A \u0645\u0627 \u0647\u064A\u060C \u0648\u062F\u064A \u0645\u0648\u0627\u0636\u064A\u0639 \u0644\u0644\u0645\u0630\u0627\u0643\u0631\u0629 \u0645\u0634 \u0648\u0639\u062F \u0628\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u2014 \u0645\u0641\u064A\u0634 \u0623\u0631\u0642\u0627\u0645 \u0648\u0644\u0627 \u062E\u0637\u0648\u0627\u062A \u062D\u0644 \u0643\u0627\u0645\u0644\u0629 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/adv/topics", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0641\u062A\u062D \u0627\u0644\u0645\u0648\u0627\u0636\u064A\u0639 \u0627\u0644\u0645\u062A\u0648\u0642\u0639\u0629 \u2014 ${ar(ADV_TOPICS_COUNT)} \u0645\u0648\u0636\u0648\u0639` }) })
+      subject.id === "adv" && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: `\u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0646\u0647\u0627\u0626\u064A\u0629 \u2014 ${ar(ADV_TOPICS_COUNT)} \u0645\u0648\u0636\u0648\u0639 \u0645\u062A\u0648\u0642\u0639`, heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `\u0627\u0644\u0645\u0648\u0627\u0636\u064A\u0639 \u0627\u0644\u0644\u064A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0646\u0647\u0627\u0626\u064A\u0629 \u0628\u062A\u0631\u0643\u0651\u0632 \u0639\u0644\u064A\u0647\u0627: \u0627\u0644\u0645\u0642\u0627\u0644\u064A\u0627\u0646\u060C \u0648\u0627\u0644\u062D\u0627\u0644\u0627\u062A \u0627\u0644\u0639\u0645\u0644\u064A\u0629 \u0627\u0644\u0633\u0628\u0639\u060C \u0648\u0627\u0644\u062A\u0645\u0627\u0631\u064A\u0646 \u0627\u0644\u062B\u0644\u0627\u062B\u0629. \u0627\u0644\u0639\u0646\u0627\u0648\u064A\u0646 \u0648\u0627\u0644\u0645\u0637\u0627\u0644\u0628 \u0645\u0646\u0642\u0648\u0644\u0629 \u0632\u064A \u0645\u0627 \u0647\u064A\u060C \u0648\u062F\u064A \u0645\u0648\u0627\u0636\u064A\u0639 \u0644\u0644\u0645\u0630\u0627\u0643\u0631\u0629 \u0645\u0634 \u0648\u0639\u062F \u0628\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u2014 \u0645\u0641\u064A\u0634 \u0623\u0631\u0642\u0627\u0645 \u0648\u0644\u0627 \u062E\u0637\u0648\u0627\u062A \u062D\u0644 \u0643\u0627\u0645\u0644\u0629 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/adv/topics", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0641\u062A\u062D \u0627\u0644\u0645\u0648\u0627\u0636\u064A\u0639 \u0627\u0644\u0645\u062A\u0648\u0642\u0639\u0629 \u2014 ${ar(ADV_TOPICS_COUNT)} \u0645\u0648\u0636\u0648\u0639` }) })
       ] }),
-      subject.id === "adv" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: `\u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0646\u0647\u0627\u0626\u064A\u0629 \u2014 ${ar(ADV_FINAL_TF_Q)} \u0639\u0628\u0627\u0631\u0629 \u0635\u062D/\u063A\u0644\u0637`, heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `\u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0646\u0647\u0627\u0626\u064A\u0629 \u0644\u0644\u0645\u0627\u062F\u0629 \u0641\u064A\u0647\u0627 ${ar(ADV_FINAL_TF_Q)} \u0639\u0628\u0627\u0631\u0629\u060C \u0648\u0643\u0644 \u0639\u0628\u0627\u0631\u0629 \u0645\u0639\u0644\u0651\u0645\u0629 (\u221A) \u0641\u064A \u0639\u0645\u0648\u062F \u0627\u0644\u0625\u062C\u0627\u0628\u0629. \u0627\u0644\u0639\u0628\u0627\u0631\u0627\u062A \u0645\u0646\u0642\u0648\u0644\u0629 \u0632\u064A \u0645\u0627 \u0647\u064A\u060C \u0648\u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u0627\u0644\u0644\u064A \u0628\u062A\u0638\u0647\u0631 \u062A\u062D\u062A \u0643\u0644 \u0639\u0628\u0627\u0631\u0629 \u0647\u064A \u0639\u0644\u0627\u0645\u0629 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0646\u0641\u0633\u0647\u0627 \u2014 \u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u0648\u0644\u0627 \u062A\u0639\u0644\u064A\u0644 \u0645\u0646 \u0627\u0644\u0645\u0648\u0642\u0639. \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0639\u0644\u0651\u0645\u062A \u0643\u0644 \u0627\u0644\u0639\u0628\u0627\u0631\u0627\u062A \u0635\u062D\u060C \u0641\u0627\u0644\u0642\u0633\u0645 \u062F\u0647 \u0644\u0644\u062D\u0641\u0638 \u0645\u0634 \u0644\u0644\u062F\u0631\u062C\u0627\u062A.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/adv/final", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0641\u062A\u062D \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u2014 ${ar(ADV_FINAL_TF_Q)} \u0639\u0628\u0627\u0631\u0629` }) })
+      subject.id === "adv" && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: `\u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0646\u0647\u0627\u0626\u064A\u0629 \u2014 ${ar(ADV_FINAL_TF_Q)} \u0639\u0628\u0627\u0631\u0629 \u0635\u062D/\u063A\u0644\u0637`, heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `\u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0646\u0647\u0627\u0626\u064A\u0629 \u0644\u0644\u0645\u0627\u062F\u0629 \u0641\u064A\u0647\u0627 ${ar(ADV_FINAL_TF_Q)} \u0639\u0628\u0627\u0631\u0629\u060C \u0648\u0643\u0644 \u0639\u0628\u0627\u0631\u0629 \u0645\u0639\u0644\u0651\u0645\u0629 (\u221A) \u0641\u064A \u0639\u0645\u0648\u062F \u0627\u0644\u0625\u062C\u0627\u0628\u0629. \u0627\u0644\u0639\u0628\u0627\u0631\u0627\u062A \u0645\u0646\u0642\u0648\u0644\u0629 \u0632\u064A \u0645\u0627 \u0647\u064A\u060C \u0648\u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u0627\u0644\u0644\u064A \u0628\u062A\u0638\u0647\u0631 \u062A\u062D\u062A \u0643\u0644 \u0639\u0628\u0627\u0631\u0629 \u0647\u064A \u0639\u0644\u0627\u0645\u0629 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0646\u0641\u0633\u0647\u0627 \u2014 \u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u0648\u0644\u0627 \u062A\u0639\u0644\u064A\u0644 \u0645\u0646 \u0627\u0644\u0645\u0648\u0642\u0639. \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0639\u0644\u0651\u0645\u062A \u0643\u0644 \u0627\u0644\u0639\u0628\u0627\u0631\u0627\u062A \u0635\u062D\u060C \u0641\u0627\u0644\u0642\u0633\u0645 \u062F\u0647 \u0644\u0644\u062D\u0641\u0638 \u0645\u0634 \u0644\u0644\u062F\u0631\u062C\u0627\u062A.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/adv/final", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0641\u062A\u062D \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u2014 ${ar(ADV_FINAL_TF_Q)} \u0639\u0628\u0627\u0631\u0629` }) })
       ] }),
-      subject.id === "adv" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u2014 \u0663\u0660 \u0633\u0624\u0627\u0644 \u0645\u062D\u0644\u0648\u0644", heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u0639\u0644\u0649 \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0645\u0646 \u0661 \u0625\u0644\u0649 \u0661\u0660\u060C ${ar(ADV_MOCK_Q)} \u0633\u0624\u0627\u0644 \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F \u0641\u064A \u0666\u0660 \u062F\u0642\u064A\u0642\u0629\u060C \u0648\u0627\u0644\u0625\u062C\u0627\u0628\u0627\u062A \u0648\u0623\u0633\u0628\u0627\u0628\u0647\u0627 \u0641\u064A \u0622\u062E\u0631 \u0627\u0644\u0645\u0644\u0641. \u0643\u0644 \u0633\u0624\u0627\u0644 \u0647\u0646\u0627 \u0628\u064A\u0627\u062E\u062F \u0625\u062C\u0627\u0628\u0629 \u0648\u062A\u0634\u0648\u0641 \u0635\u062D/\u063A\u0644\u0637\u060C \u0648\u0628\u0639\u062F\u0647\u0627 \u0633\u0628\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0632\u064A \u0645\u0627 \u0647\u0648 \u0645\u0643\u062A\u0648\u0628 \u0641\u064A \u0627\u0644\u0645\u0644\u0641 \u2014 \u0648\u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0643\u0644\u0647\u0627 \u0645\u0646\u0642\u0648\u0644\u0629 \u0645\u0646 \u0627\u0644\u0645\u0644\u0641\u060C \u0645\u0641\u064A\u0634 \u062D\u0633\u0627\u0628 \u0645\u0646 \u0639\u0646\u062F\u0646\u0627.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/adv/mock/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u062A\u062C\u0631\u064A\u0628\u064A \u2014 ${ar(ADV_MOCK_Q)} \u0633\u0624\u0627\u0644` }) })
+      subject.id === "adv" && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u2014 \u0663\u0660 \u0633\u0624\u0627\u0644 \u0645\u062D\u0644\u0648\u0644", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u0639\u0644\u0649 \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0645\u0646 \u0661 \u0625\u0644\u0649 \u0661\u0660\u060C ${ar(ADV_MOCK_Q)} \u0633\u0624\u0627\u0644 \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F \u0641\u064A \u0666\u0660 \u062F\u0642\u064A\u0642\u0629\u060C \u0648\u0627\u0644\u0625\u062C\u0627\u0628\u0627\u062A \u0648\u0623\u0633\u0628\u0627\u0628\u0647\u0627 \u0641\u064A \u0622\u062E\u0631 \u0627\u0644\u0645\u0644\u0641. \u0643\u0644 \u0633\u0624\u0627\u0644 \u0647\u0646\u0627 \u0628\u064A\u0627\u062E\u062F \u0625\u062C\u0627\u0628\u0629 \u0648\u062A\u0634\u0648\u0641 \u0635\u062D/\u063A\u0644\u0637\u060C \u0648\u0628\u0639\u062F\u0647\u0627 \u0633\u0628\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0632\u064A \u0645\u0627 \u0647\u0648 \u0645\u0643\u062A\u0648\u0628 \u0641\u064A \u0627\u0644\u0645\u0644\u0641 \u2014 \u0648\u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0643\u0644\u0647\u0627 \u0645\u0646\u0642\u0648\u0644\u0629 \u0645\u0646 \u0627\u0644\u0645\u0644\u0641\u060C \u0645\u0641\u064A\u0634 \u062D\u0633\u0627\u0628 \u0645\u0646 \u0639\u0646\u062F\u0646\u0627.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/adv/mock/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u062A\u062C\u0631\u064A\u0628\u064A \u2014 ${ar(ADV_MOCK_Q)} \u0633\u0624\u0627\u0644` }) })
       ] }),
-      subject.id === "aud" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0627\u0644\u0643\u0648\u064A\u0632\u0627\u062A \u2014 \u062D\u0644", heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `${ar(QUIZ_Q)} \u0633\u0624\u0627\u0644 \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F \u0645\u0646 \xAB\u0627\u0644\u0643\u0648\u064A\u0632 \u0627\u0644\u062A\u0627\u0646\u064A\xBB \u0641\u064A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 (DMU SmartLearn)\u060C \u0645\u0646\u0642\u0648\u0644\u064A\u0646 \u0645\u0646 \u0635\u0648\u0631 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0646\u0641\u0633\u0647\u0627: \u0633\u0624\u0627\u0644 \u0641\u064A \u0643\u0644 \u0635\u0641\u062D\u0629 \u0648\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A\u0647 \u0627\u0644\u0623\u0631\u0628\u0639\u0629. \u0627\u0644\u062E\u064A\u0627\u0631 \u0627\u0644\u0644\u064A \u0643\u0627\u0646 \u0645\u062A\u0639\u0644\u0651\u0645 \u0641\u064A \u0627\u0644\u0635\u0648\u0631\u0629 \u0647\u0648 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0635\u062D\u060C \u0644\u0623\u0646 \u062F\u0631\u062C\u0629 \u0627\u0644\u0643\u0648\u064A\u0632 \u0641\u064A \u0622\u062E\u0631 \u0627\u0644\u0645\u0644\u0641 6.50 \u0645\u0646 6.50 \u2014 \u0645\u0641\u064A\u0634 \u0625\u062C\u0627\u0628\u0629 \u0645\u0646 \u0639\u0646\u062F\u0646\u0627.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/aud/quiz2/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u062D\u0644 \u0627\u0644\u0643\u0648\u064A\u0632 \u2014 ${ar(QUIZ_Q)} \u0633\u0624\u0627\u0644` }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0643\u0648\u064A\u0632 \u0631\u0642\u0645 \u0661 \u2014 \u0627\u0644\u0627\u062E\u062A\u0628\u0627\u0631 \u0627\u0644\u0642\u0635\u064A\u0631 \u0627\u0644\u0623\u0648\u0644", heading: true, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `\u0645\u0644\u0641 \xAB\u0643\u0648\u064A\u0632 \u0631\u0642\u0645 \u0661\xBB \u0661\u0667 \u0635\u0648\u0631\u0629 \u0634\u0627\u0634\u0629 \u0645\u0646 \u0627\u0644\u0645\u0646\u0635\u0629\u060C \u0635\u0648\u0631\u0629 \u0644\u0643\u0644 \u0633\u0624\u0627\u0644\u060C \u0648\u0645\u062A\u0631\u062A\u0628\u064A\u0646 \u0641\u064A \u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0628\u0627\u0644\u062A\u0631\u062A\u064A\u0628. \u0631\u062A\u0651\u0628\u0646\u0627 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0639\u0644\u0649 \u0631\u0642\u0645 \u0627\u0644\u0635\u0641\u062D\u0629 \u0641\u064A \u0631\u0627\u0628\u0637 \u0627\u0644\u0645\u0646\u0635\u0629 (\u0635\u0641\u062D\u0629 N = \u0633\u0624\u0627\u0644 N+1\u060C \u0648\u0627\u062A\u0623\u0643\u062F \u0639\u0644\u0649 \u0639\u0634\u0631 \u0635\u0648\u0631 \u0638\u0627\u0647\u0631 \u0641\u064A\u0647\u0627 \u0627\u0644\u0631\u0627\u0628\u0637)\u060C \u0648\u0627\u0644\u062E\u064A\u0627\u0631 \u0627\u0644\u0645\u0639\u0644\u0651\u0645 \u0628\u0646\u0642\u0637\u0629 \u0632\u0631\u0642\u0627\u0621 \u0641\u064A \u0627\u0644\u0635\u0648\u0631\u0629 \u0647\u0648 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0635\u062D. \u0623\u0631\u0628\u0639 \u0635\u0648\u0631 \u0645\u0642\u0635\u0648\u0635\u0629 \u0645\u0646 \u0627\u0644\u062C\u0646\u0628 \u0641\u0645\u0634 \u0638\u0627\u0647\u0631 \u0641\u064A\u0647\u0627 \u0631\u0642\u0645 \u0627\u0644\u0633\u0624\u0627\u0644\u060C \u0641\u062D\u0637\u0646\u0627\u0647\u0645 \u0641\u064A \u0622\u062E\u0631 \u0627\u0644\u0642\u0633\u0645 \u0645\u0646 \u063A\u064A\u0631 \u0631\u0642\u0645 \u0628\u062F\u0644 \u0645\u0627 \u0646\u062E\u0645\u0651\u0646 \u0645\u0643\u0627\u0646\u0647\u0645. \u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0643\u0627\u062A\u0628 \u062A\u0639\u0644\u064A\u0644 \u0644\u0623\u064A \u0625\u062C\u0627\u0628\u0629\u060C \u0641\u0627\u0644\u062A\u0635\u062D\u064A\u062D \u0628\u064A\u0642\u0648\u0644 \u0643\u062F\u0647 \u0628\u062F\u0644 \u0645\u0627 \u064A\u062E\u062A\u0631\u0639 \u0633\u0628\u0628.` }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/aud/quiz1/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u062D\u0644 \u0643\u0648\u064A\u0632 \u0631\u0642\u0645 \u0661 \u2014 ${ar(QUIZ1_Q)} \u0633\u0624\u0627\u0644` }) }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Ko, { title: "\u0627\u0644\u0644\u064A \u0645\u0634 \u0641\u064A \u0627\u0644\u0642\u0633\u0645 \u062F\u0647", tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: `\u0627\u0644\u0645\u0644\u0641 \u0661\u0667 \u0635\u0648\u0631\u0629\u060C \u0648\u0627\u0644\u0644\u064A \u0647\u0646\u0627 ${ar(QUIZ1_Q)} \u0633\u0624\u0627\u0644. \u0627\u0644\u0646\u0627\u0642\u0635: \u0633\u0624\u0627\u0644 \u0661 \u0645\u0634 \u0645\u0648\u062C\u0648\u062F \u0641\u064A \u0627\u0644\u0635\u0648\u0631 \u062E\u0627\u0644\u0635 (\u0623\u0648\u0644 \u0635\u0648\u0631\u0629 \u0641\u064A\u0647\u0627 \u0633\u0624\u0627\u0644 \u0662)\u061B \u0633\u0624\u0627\u0644 \u0666 \u0646\u0635 \u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631 (\u0623) \u0645\u0642\u0635\u0648\u0635 \u0645\u0646 \u0627\u0644\u0635\u0648\u0631\u0629 \u0641\u0645\u0634 \u064A\u0646\u0641\u0639 \u064A\u062A\u0639\u0631\u0636 \u0628\u0623\u0631\u0628\u0639 \u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A\u061B \u0648\u0633\u0624\u0627\u0644 \u0627\u0644\u062A\u0648\u0635\u064A\u0644 (\u0627\u0644\u0645\u062E\u0627\u0637\u0631 \u0627\u0644\u062E\u0645\u0633\u0629) \u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A\u0647 \u0642\u0648\u0627\u0626\u0645 \u0645\u0646\u0633\u062F\u0644\u0629 \u0648\u0633\u064A\u0646\u0627\u0631\u064A\u0648\u0647\u0627\u062A\u0647 \u0637\u0648\u064A\u0644\u0629\u060C \u0645\u0634 \u0645\u062A\u0646\u0642\u0644 \u0645\u0646 \u0627\u0644\u0635\u0648\u0631\u0629 \u0628\u062F\u0642\u0629 \u0643\u0641\u0627\u064A\u0629.` }) })
+      subject.id === "aud" && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0627\u0644\u0643\u0648\u064A\u0632\u0627\u062A \u2014 \u062D\u0644", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `${ar(QUIZ_Q)} \u0633\u0624\u0627\u0644 \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F \u0645\u0646 \xAB\u0627\u0644\u0643\u0648\u064A\u0632 \u0627\u0644\u062A\u0627\u0646\u064A\xBB \u0641\u064A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 (DMU SmartLearn)\u060C \u0645\u0646\u0642\u0648\u0644\u064A\u0646 \u0645\u0646 \u0635\u0648\u0631 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0646\u0641\u0633\u0647\u0627: \u0633\u0624\u0627\u0644 \u0641\u064A \u0643\u0644 \u0635\u0641\u062D\u0629 \u0648\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A\u0647 \u0627\u0644\u0623\u0631\u0628\u0639\u0629. \u0627\u0644\u062E\u064A\u0627\u0631 \u0627\u0644\u0644\u064A \u0643\u0627\u0646 \u0645\u062A\u0639\u0644\u0651\u0645 \u0641\u064A \u0627\u0644\u0635\u0648\u0631\u0629 \u0647\u0648 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0635\u062D\u060C \u0644\u0623\u0646 \u062F\u0631\u062C\u0629 \u0627\u0644\u0643\u0648\u064A\u0632 \u0641\u064A \u0622\u062E\u0631 \u0627\u0644\u0645\u0644\u0641 6.50 \u0645\u0646 6.50 \u2014 \u0645\u0641\u064A\u0634 \u0625\u062C\u0627\u0628\u0629 \u0645\u0646 \u0639\u0646\u062F\u0646\u0627.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/aud/quiz2/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u062D\u0644 \u0627\u0644\u0643\u0648\u064A\u0632 \u2014 ${ar(QUIZ_Q)} \u0633\u0624\u0627\u0644` }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0643\u0648\u064A\u0632 \u0631\u0642\u0645 \u0661 \u2014 \u0627\u0644\u0627\u062E\u062A\u0628\u0627\u0631 \u0627\u0644\u0642\u0635\u064A\u0631 \u0627\u0644\u0623\u0648\u0644", heading: true, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `\u0645\u0644\u0641 \xAB\u0643\u0648\u064A\u0632 \u0631\u0642\u0645 \u0661\xBB \u0661\u0667 \u0635\u0648\u0631\u0629 \u0634\u0627\u0634\u0629 \u0645\u0646 \u0627\u0644\u0645\u0646\u0635\u0629\u060C \u0635\u0648\u0631\u0629 \u0644\u0643\u0644 \u0633\u0624\u0627\u0644\u060C \u0648\u0645\u062A\u0631\u062A\u0628\u064A\u0646 \u0641\u064A \u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0628\u0627\u0644\u062A\u0631\u062A\u064A\u0628. \u0631\u062A\u0651\u0628\u0646\u0627 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0639\u0644\u0649 \u0631\u0642\u0645 \u0627\u0644\u0635\u0641\u062D\u0629 \u0641\u064A \u0631\u0627\u0628\u0637 \u0627\u0644\u0645\u0646\u0635\u0629 (\u0635\u0641\u062D\u0629 N = \u0633\u0624\u0627\u0644 N+1\u060C \u0648\u0627\u062A\u0623\u0643\u062F \u0639\u0644\u0649 \u0639\u0634\u0631 \u0635\u0648\u0631 \u0638\u0627\u0647\u0631 \u0641\u064A\u0647\u0627 \u0627\u0644\u0631\u0627\u0628\u0637)\u060C \u0648\u0627\u0644\u062E\u064A\u0627\u0631 \u0627\u0644\u0645\u0639\u0644\u0651\u0645 \u0628\u0646\u0642\u0637\u0629 \u0632\u0631\u0642\u0627\u0621 \u0641\u064A \u0627\u0644\u0635\u0648\u0631\u0629 \u0647\u0648 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0635\u062D. \u0623\u0631\u0628\u0639 \u0635\u0648\u0631 \u0645\u0642\u0635\u0648\u0635\u0629 \u0645\u0646 \u0627\u0644\u062C\u0646\u0628 \u0641\u0645\u0634 \u0638\u0627\u0647\u0631 \u0641\u064A\u0647\u0627 \u0631\u0642\u0645 \u0627\u0644\u0633\u0624\u0627\u0644\u060C \u0641\u062D\u0637\u0646\u0627\u0647\u0645 \u0641\u064A \u0622\u062E\u0631 \u0627\u0644\u0642\u0633\u0645 \u0645\u0646 \u063A\u064A\u0631 \u0631\u0642\u0645 \u0628\u062F\u0644 \u0645\u0627 \u0646\u062E\u0645\u0651\u0646 \u0645\u0643\u0627\u0646\u0647\u0645. \u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0643\u0627\u062A\u0628 \u062A\u0639\u0644\u064A\u0644 \u0644\u0623\u064A \u0625\u062C\u0627\u0628\u0629\u060C \u0641\u0627\u0644\u062A\u0635\u062D\u064A\u062D \u0628\u064A\u0642\u0648\u0644 \u0643\u062F\u0647 \u0628\u062F\u0644 \u0645\u0627 \u064A\u062E\u062A\u0631\u0639 \u0633\u0628\u0628.` }),
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/aud/quiz1/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u062D\u0644 \u0643\u0648\u064A\u0632 \u0631\u0642\u0645 \u0661 \u2014 ${ar(QUIZ1_Q)} \u0633\u0624\u0627\u0644` }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Ko, { title: "\u0627\u0644\u0644\u064A \u0645\u0634 \u0641\u064A \u0627\u0644\u0642\u0633\u0645 \u062F\u0647", tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: `\u0627\u0644\u0645\u0644\u0641 \u0661\u0667 \u0635\u0648\u0631\u0629\u060C \u0648\u0627\u0644\u0644\u064A \u0647\u0646\u0627 ${ar(QUIZ1_Q)} \u0633\u0624\u0627\u0644. \u0627\u0644\u0646\u0627\u0642\u0635: \u0633\u0624\u0627\u0644 \u0661 \u0645\u0634 \u0645\u0648\u062C\u0648\u062F \u0641\u064A \u0627\u0644\u0635\u0648\u0631 \u062E\u0627\u0644\u0635 (\u0623\u0648\u0644 \u0635\u0648\u0631\u0629 \u0641\u064A\u0647\u0627 \u0633\u0624\u0627\u0644 \u0662)\u061B \u0633\u0624\u0627\u0644 \u0666 \u0646\u0635 \u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631 (\u0623) \u0645\u0642\u0635\u0648\u0635 \u0645\u0646 \u0627\u0644\u0635\u0648\u0631\u0629 \u0641\u0645\u0634 \u064A\u0646\u0641\u0639 \u064A\u062A\u0639\u0631\u0636 \u0628\u0623\u0631\u0628\u0639 \u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A\u061B \u0648\u0633\u0624\u0627\u0644 \u0627\u0644\u062A\u0648\u0635\u064A\u0644 (\u0627\u0644\u0645\u062E\u0627\u0637\u0631 \u0627\u0644\u062E\u0645\u0633\u0629) \u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A\u0647 \u0642\u0648\u0627\u0626\u0645 \u0645\u0646\u0633\u062F\u0644\u0629 \u0648\u0633\u064A\u0646\u0627\u0631\u064A\u0648\u0647\u0627\u062A\u0647 \u0637\u0648\u064A\u0644\u0629\u060C \u0645\u0634 \u0645\u062A\u0646\u0642\u0644 \u0645\u0646 \u0627\u0644\u0635\u0648\u0631\u0629 \u0628\u062F\u0642\u0629 \u0643\u0641\u0627\u064A\u0629.` }) })
         ] })
       ] }),
-      subject.id === "aud" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u2014 \u0662\u0660\u0662\u0665/\u0662\u0660\u0662\u0666 (\u062D\u0644)", heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `\u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0644\u0644\u0639\u0627\u0645 \u0627\u0644\u062C\u0627\u0645\u0639\u064A \u0662\u0660\u0662\u0665/\u0662\u0660\u0662\u0666: \u062E\u0645\u0633\u0629 \u0623\u0633\u0626\u0644\u0629 \u2014 \u0645\u0635\u0637\u0644\u062D \u0639\u0644\u0645\u064A\u060C \u0648\u0635\u062D/\u062E\u0637\u0623\u060C \u0648\u062B\u0644\u0627\u062B\u0629 \u0623\u0633\u0626\u0644\u0629 \u062A\u0648\u0635\u064A\u0644 \u2014 \u0648\u0625\u062C\u0627\u0628\u0627\u062A\u0647 \u0641\u064A \u0622\u062E\u0631 \u0627\u0644\u0645\u0644\u0641. \u0627\u0644\u0644\u064A \u0647\u0646\u0627 \u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u0623\u0648\u0644 (\u062F\u0648\u0631\u0629 \u0627\u0644\u0625\u064A\u0631\u0627\u062F\u0627\u062A \u0648\u0627\u0644\u0645\u062A\u062D\u0635\u0644\u0627\u062A): ${ar(BANK_TERMS.length)} \u0645\u0635\u0637\u0644\u062D \u0648${ar(BANK_TF.length)} \u0639\u0628\u0627\u0631\u0629 \u0635\u062D/\u062E\u0637\u0623 \u0648${ar(BANK_MATCH.length)} \u0628\u0646\u062F \u062A\u0648\u0635\u064A\u0644 \u2014 ${ar(BANK_Q)} \u0628\u0646\u062F\u060C \u0648\u0643\u0644\u0647\u0645 \u0641\u064A \u0648\u0636\u0639 \u0627\u0644\u062D\u0644: \u0628\u0646\u062F \u0641\u064A \u0643\u0644 \u0635\u0641\u062D\u0629\u060C \u062A\u062E\u062A\u0627\u0631\u060C \u062A\u0639\u0631\u0641 \u0635\u062D \u0648\u0644\u0627 \u063A\u0644\u0637\u060C \u0648\u062A\u0634\u0648\u0641 \u062A\u0635\u062D\u064A\u062D \u0627\u0644\u0645\u0641\u062A\u0627\u062D.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/aud/bank/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u062D\u0644 \u0628\u0646\u0643 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u2014 ${ar(BANK_Q)} \u0633\u0624\u0627\u0644` }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u062B\u0627\u0646\u064A \u2014 \u062A\u0642\u062F\u064A\u0631 \u0645\u0631\u0627\u0642\u0628 \u0627\u0644\u062D\u0633\u0627\u0628\u0627\u062A", heading: true, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `\u0627\u0644\u0633\u0624\u0627\u0644 \u0627\u0644\u0623\u0648\u0644 \u0641\u064A \u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u062B\u0627\u0646\u064A \u0645\u0646 \u0646\u0641\u0633 \u0627\u0644\u0645\u0644\u0641: ${ar(BANK2_Q)} \u0639\u0628\u0627\u0631\u0629 \u0635\u062D/\u062E\u0637\u0623 \u0639\u0644\u0649 \u062A\u0642\u0631\u064A\u0631 \u0645\u0631\u0627\u0642\u0628 \u0627\u0644\u062D\u0633\u0627\u0628\u0627\u062A\u060C \u0645\u0646 \u0635\u0641\u062D\u0629 \u0661\u0663 \u0644\u0635\u0641\u062D\u0629 \u0662\u0660. \u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0643\u0627\u062A\u0628 \u062C\u062F\u0648\u0644 \u0625\u062C\u0627\u0628\u0627\u062A \u0645\u0646\u0641\u0635\u0644 \u0644\u0644\u062C\u0632\u0621 \u062F\u0647 \u2014 \u0627\u0644\u0639\u0644\u0627\u0645\u0629 (\u2713) \u0623\u0648 (X) \u0645\u0643\u062A\u0648\u0628\u0629 \u062C\u0646\u0628 \u0627\u0644\u0639\u0628\u0627\u0631\u0629 \u0646\u0641\u0633\u0647\u0627\u060C \u0648\u062F\u0647 \u0627\u0644\u0644\u064A \u0628\u0646\u064A\u062A \u0639\u0644\u064A\u0647 \u0627\u0644\u0645\u0641\u062A\u0627\u062D\u060C \u0648\u0639\u0628\u0627\u0631\u0629 \u0641\u064A \u0643\u0644 \u0635\u0641\u062D\u0629. \u0627\u0644\u0639\u0628\u0627\u0631\u0627\u062A \u0627\u0644\u063A\u0644\u0637 \u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0643\u0627\u062A\u0628 \u062A\u0635\u062D\u064A\u062D\u0647\u0627\u060C \u0641\u0627\u0644\u062A\u0635\u062D\u064A\u062D \u0628\u064A\u0642\u0648\u0644 \u0643\u062F\u0647 \u0635\u0631\u064A\u062D \u0628\u062F\u0644 \u0645\u0627 \u064A\u062E\u062A\u0631\u0639 \u062A\u0639\u0644\u064A\u0644.` }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/aud/bank2/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u062D\u0644 \u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u062B\u0627\u0646\u064A \u2014 ${ar(BANK2_Q)} \u0633\u0624\u0627\u0644` }) })
+      subject.id === "aud" && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u2014 \u0662\u0660\u0662\u0665/\u0662\u0660\u0662\u0666 (\u062D\u0644)", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `\u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0644\u0644\u0639\u0627\u0645 \u0627\u0644\u062C\u0627\u0645\u0639\u064A \u0662\u0660\u0662\u0665/\u0662\u0660\u0662\u0666: \u062E\u0645\u0633\u0629 \u0623\u0633\u0626\u0644\u0629 \u2014 \u0645\u0635\u0637\u0644\u062D \u0639\u0644\u0645\u064A\u060C \u0648\u0635\u062D/\u062E\u0637\u0623\u060C \u0648\u062B\u0644\u0627\u062B\u0629 \u0623\u0633\u0626\u0644\u0629 \u062A\u0648\u0635\u064A\u0644 \u2014 \u0648\u0625\u062C\u0627\u0628\u0627\u062A\u0647 \u0641\u064A \u0622\u062E\u0631 \u0627\u0644\u0645\u0644\u0641. \u0627\u0644\u0644\u064A \u0647\u0646\u0627 \u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u0623\u0648\u0644 (\u062F\u0648\u0631\u0629 \u0627\u0644\u0625\u064A\u0631\u0627\u062F\u0627\u062A \u0648\u0627\u0644\u0645\u062A\u062D\u0635\u0644\u0627\u062A): ${ar(BANK_TERMS.length)} \u0645\u0635\u0637\u0644\u062D \u0648${ar(BANK_TF.length)} \u0639\u0628\u0627\u0631\u0629 \u0635\u062D/\u062E\u0637\u0623 \u0648${ar(BANK_MATCH.length)} \u0628\u0646\u062F \u062A\u0648\u0635\u064A\u0644 \u2014 ${ar(BANK_Q)} \u0628\u0646\u062F\u060C \u0648\u0643\u0644\u0647\u0645 \u0641\u064A \u0648\u0636\u0639 \u0627\u0644\u062D\u0644: \u0628\u0646\u062F \u0641\u064A \u0643\u0644 \u0635\u0641\u062D\u0629\u060C \u062A\u062E\u062A\u0627\u0631\u060C \u062A\u0639\u0631\u0641 \u0635\u062D \u0648\u0644\u0627 \u063A\u0644\u0637\u060C \u0648\u062A\u0634\u0648\u0641 \u062A\u0635\u062D\u064A\u062D \u0627\u0644\u0645\u0641\u062A\u0627\u062D.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/aud/bank/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u062D\u0644 \u0628\u0646\u0643 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u2014 ${ar(BANK_Q)} \u0633\u0624\u0627\u0644` }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u062B\u0627\u0646\u064A \u2014 \u062A\u0642\u062F\u064A\u0631 \u0645\u0631\u0627\u0642\u0628 \u0627\u0644\u062D\u0633\u0627\u0628\u0627\u062A", heading: true, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `\u0627\u0644\u0633\u0624\u0627\u0644 \u0627\u0644\u0623\u0648\u0644 \u0641\u064A \u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u062B\u0627\u0646\u064A \u0645\u0646 \u0646\u0641\u0633 \u0627\u0644\u0645\u0644\u0641: ${ar(BANK2_Q)} \u0639\u0628\u0627\u0631\u0629 \u0635\u062D/\u062E\u0637\u0623 \u0639\u0644\u0649 \u062A\u0642\u0631\u064A\u0631 \u0645\u0631\u0627\u0642\u0628 \u0627\u0644\u062D\u0633\u0627\u0628\u0627\u062A\u060C \u0645\u0646 \u0635\u0641\u062D\u0629 \u0661\u0663 \u0644\u0635\u0641\u062D\u0629 \u0662\u0660. \u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0643\u0627\u062A\u0628 \u062C\u062F\u0648\u0644 \u0625\u062C\u0627\u0628\u0627\u062A \u0645\u0646\u0641\u0635\u0644 \u0644\u0644\u062C\u0632\u0621 \u062F\u0647 \u2014 \u0627\u0644\u0639\u0644\u0627\u0645\u0629 (\u2713) \u0623\u0648 (X) \u0645\u0643\u062A\u0648\u0628\u0629 \u062C\u0646\u0628 \u0627\u0644\u0639\u0628\u0627\u0631\u0629 \u0646\u0641\u0633\u0647\u0627\u060C \u0648\u062F\u0647 \u0627\u0644\u0644\u064A \u0628\u0646\u064A\u062A \u0639\u0644\u064A\u0647 \u0627\u0644\u0645\u0641\u062A\u0627\u062D\u060C \u0648\u0639\u0628\u0627\u0631\u0629 \u0641\u064A \u0643\u0644 \u0635\u0641\u062D\u0629. \u0627\u0644\u0639\u0628\u0627\u0631\u0627\u062A \u0627\u0644\u063A\u0644\u0637 \u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0643\u0627\u062A\u0628 \u062A\u0635\u062D\u064A\u062D\u0647\u0627\u060C \u0641\u0627\u0644\u062A\u0635\u062D\u064A\u062D \u0628\u064A\u0642\u0648\u0644 \u0643\u062F\u0647 \u0635\u0631\u064A\u062D \u0628\u062F\u0644 \u0645\u0627 \u064A\u062E\u062A\u0631\u0639 \u062A\u0639\u0644\u064A\u0644.` }),
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/aud/bank2/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u062D\u0644 \u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u062B\u0627\u0646\u064A \u2014 ${ar(BANK2_Q)} \u0633\u0624\u0627\u0644` }) })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0643\u0648\u064A\u0632 \u062C\u0632\u0621 \u0662 \u0631\u0642\u0645 \u0661 \u2014 \u062A\u0642\u0631\u064A\u0631 \u0645\u0631\u0627\u0642\u0628 \u0627\u0644\u062D\u0633\u0627\u0628\u0627\u062A (\u0635\u062D/\u062E\u0637\u0623)", heading: true, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `\u0646\u0645\u0648\u0630\u062C \u0625\u062C\u0627\u0628\u0629 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 (\u0635\u062D \u0648\u062E\u0637\u0623) \u0639\u0644\u0649 \u062A\u0642\u0631\u064A\u0631 \u0645\u0631\u0627\u0642\u0628 \u0627\u0644\u062D\u0633\u0627\u0628\u0627\u062A \u0648\u0645\u0639\u0627\u064A\u064A\u0631 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629\u060C \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0645\u0646 \u0661 \u0625\u0644\u0649 \u0661\u0666. \u0627\u0644\u0645\u0644\u0641 \u0641\u064A\u0647 \u0639\u0645\u0648\u062F \xAB\u0627\u0644\u062A\u0639\u0644\u064A\u0644 \u0627\u0644\u0645\u062E\u062A\u0635\u0631\xBB \u062C\u0646\u0628 \u0643\u0644 \u0625\u062C\u0627\u0628\u0629\u060C \u0648\u0627\u0644\u062A\u0639\u0644\u064A\u0644 \u062F\u0647 \u0647\u0648 \u0627\u0644\u0644\u064A \u0628\u064A\u0638\u0647\u0631 \u0628\u0639\u062F \u0645\u0627 \u062A\u062E\u062A\u0627\u0631 \u2014 \u0645\u0634 \u062A\u0639\u0644\u064A\u0644 \u0645\u0646 \u0639\u0646\u062F\u0646\u0627. \u0627\u0644\u0633\u0624\u0627\u0644 \u0663 \u0641\u064A \u0627\u0644\u0645\u0644\u0641 \u0633\u0624\u0627\u0644 \u062A\u0648\u0635\u064A\u0644 \xAB\u062A\u0645 \u062D\u0644\u0647 \u0645\u0633\u0628\u0642\u064B\u0627 \u0641\u064A \u0627\u0644\u0635\u0648\u0631\u0629 \u0627\u0644\u0633\u0627\u0628\u0642\u0629\xBB \u0648\u0645\u0641\u064A\u0634 \u0644\u0647 \u0635\u0648\u0631\u0629 \u0639\u0646\u062F\u0646\u0627\u060C \u0641\u0627\u0644\u0644\u064A \u0647\u0646\u0627 ${ar(QUIZ2B_Q)} \u0639\u0628\u0627\u0631\u0629.` }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/aud/quiz2b/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u062D\u0644 \u0643\u0648\u064A\u0632 \u062C\u0632\u0621 \u0662 \u2014 ${ar(QUIZ2B_Q)} \u0639\u0628\u0627\u0631\u0629` }) })
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0643\u0648\u064A\u0632 \u062C\u0632\u0621 \u0662 \u0631\u0642\u0645 \u0661 \u2014 \u062A\u0642\u0631\u064A\u0631 \u0645\u0631\u0627\u0642\u0628 \u0627\u0644\u062D\u0633\u0627\u0628\u0627\u062A (\u0635\u062D/\u062E\u0637\u0623)", heading: true, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `\u0646\u0645\u0648\u0630\u062C \u0625\u062C\u0627\u0628\u0629 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 (\u0635\u062D \u0648\u062E\u0637\u0623) \u0639\u0644\u0649 \u062A\u0642\u0631\u064A\u0631 \u0645\u0631\u0627\u0642\u0628 \u0627\u0644\u062D\u0633\u0627\u0628\u0627\u062A \u0648\u0645\u0639\u0627\u064A\u064A\u0631 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629\u060C \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0645\u0646 \u0661 \u0625\u0644\u0649 \u0661\u0666. \u0627\u0644\u0645\u0644\u0641 \u0641\u064A\u0647 \u0639\u0645\u0648\u062F \xAB\u0627\u0644\u062A\u0639\u0644\u064A\u0644 \u0627\u0644\u0645\u062E\u062A\u0635\u0631\xBB \u062C\u0646\u0628 \u0643\u0644 \u0625\u062C\u0627\u0628\u0629\u060C \u0648\u0627\u0644\u062A\u0639\u0644\u064A\u0644 \u062F\u0647 \u0647\u0648 \u0627\u0644\u0644\u064A \u0628\u064A\u0638\u0647\u0631 \u0628\u0639\u062F \u0645\u0627 \u062A\u062E\u062A\u0627\u0631 \u2014 \u0645\u0634 \u062A\u0639\u0644\u064A\u0644 \u0645\u0646 \u0639\u0646\u062F\u0646\u0627. \u0627\u0644\u0633\u0624\u0627\u0644 \u0663 \u0641\u064A \u0627\u0644\u0645\u0644\u0641 \u0633\u0624\u0627\u0644 \u062A\u0648\u0635\u064A\u0644 \xAB\u062A\u0645 \u062D\u0644\u0647 \u0645\u0633\u0628\u0642\u064B\u0627 \u0641\u064A \u0627\u0644\u0635\u0648\u0631\u0629 \u0627\u0644\u0633\u0627\u0628\u0642\u0629\xBB \u0648\u0645\u0641\u064A\u0634 \u0644\u0647 \u0635\u0648\u0631\u0629 \u0639\u0646\u062F\u0646\u0627\u060C \u0641\u0627\u0644\u0644\u064A \u0647\u0646\u0627 ${ar(QUIZ2B_Q)} \u0639\u0628\u0627\u0631\u0629.` }),
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/aud/quiz2b/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u062D\u0644 \u0643\u0648\u064A\u0632 \u062C\u0632\u0621 \u0662 \u2014 ${ar(QUIZ2B_Q)} \u0639\u0628\u0627\u0631\u0629` }) })
         ] })
       ] }),
-      subject.id === "aud" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u2014 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u062E\u0627\u0631\u062C\u064A\u0629", heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `${ar(AUD_MOCK.length)} \u0633\u0624\u0627\u0644 \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F \u0639\u0644\u0649 \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0627\u0644\u0639\u0634\u0631\u060C \u0645\u0646\u0642\u0648\u0644\u064A\u0646 \u0645\u0646 \u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u0645\u062D\u0644\u0648\u0644 (AME). \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0628\u062A\u0638\u0647\u0631 \u0628\u0639\u062F \u0645\u0627 \u062A\u062E\u062A\u0627\u0631\u060C \u0648\u0641\u064A \u0622\u062E\u0631 \u0627\u0644\u0635\u0641\u062D\u0629 \u0633\u0624\u0627\u0644\u0627\u0646 \u0645\u0642\u0627\u0644\u064A\u0627\u0646 \u0628\u0625\u062C\u0627\u0628\u062A\u0647\u0645\u0627 \u0627\u0644\u0646\u0645\u0648\u0630\u062C\u064A\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/aud/mock/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u062A\u062C\u0631\u064A\u0628\u064A \u2014 ${ar(AUD_MOCK.length)} \u0633\u0624\u0627\u0644` }) })
+      subject.id === "aud" && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u2014 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u062E\u0627\u0631\u062C\u064A\u0629", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `${ar(AUD_MOCK.length)} \u0633\u0624\u0627\u0644 \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F \u0639\u0644\u0649 \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0627\u0644\u0639\u0634\u0631\u060C \u0645\u0646\u0642\u0648\u0644\u064A\u0646 \u0645\u0646 \u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u0645\u062D\u0644\u0648\u0644 (AME). \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0628\u062A\u0638\u0647\u0631 \u0628\u0639\u062F \u0645\u0627 \u062A\u062E\u062A\u0627\u0631\u060C \u0648\u0641\u064A \u0622\u062E\u0631 \u0627\u0644\u0635\u0641\u062D\u0629 \u0633\u0624\u0627\u0644\u0627\u0646 \u0645\u0642\u0627\u0644\u064A\u0627\u0646 \u0628\u0625\u062C\u0627\u0628\u062A\u0647\u0645\u0627 \u0627\u0644\u0646\u0645\u0648\u0630\u062C\u064A\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/aud/mock/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u062A\u062C\u0631\u064A\u0628\u064A \u2014 ${ar(AUD_MOCK.length)} \u0633\u0624\u0627\u0644` }) })
       ] }),
-      subject.id === "aud" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u2014 \u0627\u0644\u0646\u0645\u0648\u0630\u062C A (\u0667\u0665 \u062F\u0631\u062C\u0629\u060C \u0633\u0627\u0639\u062A\u0627\u0646)", heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `\u0648\u0631\u0642\u0629 \u0627\u0645\u062A\u062D\u0627\u0646 \u0645\u0627\u062F\u0629 \u0645\u0631\u0627\u062C\u0639\u0629 (\u0661) \u2014 \u0627\u0644\u0646\u0645\u0648\u0630\u062C A\u060C \u062C\u0627\u0645\u0639\u0629 \u062F\u0645\u0646\u0647\u0648\u0631\u060C \u0643\u0644\u064A\u0629 \u0627\u0644\u062A\u062C\u0627\u0631\u0629\u060C \u0627\u0644\u0641\u0631\u0642\u0629 \u0627\u0644\u0631\u0627\u0628\u0639\u0629\u060C \u0627\u0644\u0641\u0635\u0644 \u0627\u0644\u0623\u0648\u0644 \u0662\u0660\u0662\u0665/\u0662\u0660\u0662\u0666 (\u062A\u0627\u0631\u064A\u062E \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0665/\u0661/\u0662\u0660\u0662\u0666). \u0627\u0644\u0648\u0631\u0642\u0629 \u0643\u0644\u0647\u0627 \u0667\u0665 \u062F\u0631\u062C\u0629 \u0641\u064A \u0633\u0627\u0639\u062A\u064A\u0646\u060C \u0648\u062F\u064A \u0647\u064A\u0643\u0644\u0647\u0627 \u0643\u0627\u0645\u0644:` }),
-        PAPER_INFO.parts.map((p, i) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-role", children: `${p.n} \u2014 ${p.kind} \u2014 ${ar(p.count)} ${p.kind === "\u0645\u0642\u0627\u0644\u064A" ? "\u0623\u0633\u0626\u0644\u0629" : "\u0633\u0624\u0627\u0644"} \u2014 ${ar(p.marks)} \u062F\u0631\u062C\u0629` }, i)),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `\u0627\u0644\u0644\u064A \u062A\u062D\u062A: ${ar(MODEL_A_Q)} \u0633\u0624\u0627\u0644 \u0645\u0648\u0636\u0648\u0639\u064A (${ar(MODEL_A_MCQ.length)} \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F + ${ar(MODEL_A_TF.length)} \u0635\u062D/\u062E\u0637\u0623 + ${ar(MODEL_A_MATCH.length)} \u062A\u0648\u0635\u064A\u0644 = \u0665\u0665 \u062F\u0631\u062C\u0629) \u0641\u064A \u0648\u0636\u0639 \u062D\u0644\u060C \u0648\u0625\u062C\u0627\u0628\u0627\u062A \u0627\u0644\u0633\u0624\u0627\u0644 \u0627\u0644\u0631\u0627\u0628\u0639 \u0627\u0644\u0645\u0642\u0627\u0644\u064A (\u0662\u0660 \u062F\u0631\u062C\u0629) \u0628\u0628\u0637\u0627\u0642\u0627\u062A \u0643\u0634\u0641. \u0646\u0635 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0645\u0646 \u0648\u0631\u0642\u0629 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u060C \u0648\u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0648\u0627\u0644\u062A\u0639\u0644\u064A\u0644 \u0645\u0646 \u0646\u0645\u0648\u0630\u062C \u0627\u0644\u0625\u062C\u0627\u0628\u0629\u060C \u0648\u0645\u0641\u064A\u0634 \u062D\u0627\u062C\u0629 \u0645\u0646 \u0639\u0646\u062F\u0646\u0627.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/aud/model-a/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u062D\u0644 \u0648\u0631\u0642\u0629 \u0627\u0644\u0646\u0645\u0648\u0630\u062C A \u2014 ${ar(MODEL_A_Q)} \u0633\u0624\u0627\u0644` }) })
+      subject.id === "aud" && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u2014 \u0627\u0644\u0646\u0645\u0648\u0630\u062C A (\u0667\u0665 \u062F\u0631\u062C\u0629\u060C \u0633\u0627\u0639\u062A\u0627\u0646)", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `\u0648\u0631\u0642\u0629 \u0627\u0645\u062A\u062D\u0627\u0646 \u0645\u0627\u062F\u0629 \u0645\u0631\u0627\u062C\u0639\u0629 (\u0661) \u2014 \u0627\u0644\u0646\u0645\u0648\u0630\u062C A\u060C \u062C\u0627\u0645\u0639\u0629 \u062F\u0645\u0646\u0647\u0648\u0631\u060C \u0643\u0644\u064A\u0629 \u0627\u0644\u062A\u062C\u0627\u0631\u0629\u060C \u0627\u0644\u0641\u0631\u0642\u0629 \u0627\u0644\u0631\u0627\u0628\u0639\u0629\u060C \u0627\u0644\u0641\u0635\u0644 \u0627\u0644\u0623\u0648\u0644 \u0662\u0660\u0662\u0665/\u0662\u0660\u0662\u0666 (\u062A\u0627\u0631\u064A\u062E \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0665/\u0661/\u0662\u0660\u0662\u0666). \u0627\u0644\u0648\u0631\u0642\u0629 \u0643\u0644\u0647\u0627 \u0667\u0665 \u062F\u0631\u062C\u0629 \u0641\u064A \u0633\u0627\u0639\u062A\u064A\u0646\u060C \u0648\u062F\u064A \u0647\u064A\u0643\u0644\u0647\u0627 \u0643\u0627\u0645\u0644:` }),
+        PAPER_INFO.parts.map((p, i) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-role", children: `${p.n} \u2014 ${p.kind} \u2014 ${ar(p.count)} ${p.kind === "\u0645\u0642\u0627\u0644\u064A" ? "\u0623\u0633\u0626\u0644\u0629" : "\u0633\u0624\u0627\u0644"} \u2014 ${ar(p.marks)} \u062F\u0631\u062C\u0629` }, i)),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `\u0627\u0644\u0644\u064A \u062A\u062D\u062A: ${ar(MODEL_A_Q)} \u0633\u0624\u0627\u0644 \u0645\u0648\u0636\u0648\u0639\u064A (${ar(MODEL_A_MCQ.length)} \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F + ${ar(MODEL_A_TF.length)} \u0635\u062D/\u062E\u0637\u0623 + ${ar(MODEL_A_MATCH.length)} \u062A\u0648\u0635\u064A\u0644 = \u0665\u0665 \u062F\u0631\u062C\u0629) \u0641\u064A \u0648\u0636\u0639 \u062D\u0644\u060C \u0648\u0625\u062C\u0627\u0628\u0627\u062A \u0627\u0644\u0633\u0624\u0627\u0644 \u0627\u0644\u0631\u0627\u0628\u0639 \u0627\u0644\u0645\u0642\u0627\u0644\u064A (\u0662\u0660 \u062F\u0631\u062C\u0629) \u0628\u0628\u0637\u0627\u0642\u0627\u062A \u0643\u0634\u0641. \u0646\u0635 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0645\u0646 \u0648\u0631\u0642\u0629 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u060C \u0648\u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0648\u0627\u0644\u062A\u0639\u0644\u064A\u0644 \u0645\u0646 \u0646\u0645\u0648\u0630\u062C \u0627\u0644\u0625\u062C\u0627\u0628\u0629\u060C \u0648\u0645\u0641\u064A\u0634 \u062D\u0627\u062C\u0629 \u0645\u0646 \u0639\u0646\u062F\u0646\u0627.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/aud/model-a/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u062D\u0644 \u0648\u0631\u0642\u0629 \u0627\u0644\u0646\u0645\u0648\u0630\u062C A \u2014 ${ar(MODEL_A_Q)} \u0633\u0624\u0627\u0644` }) })
       ] }),
-      subject.id === "aud" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0641\u0635\u0648\u0644 \u2014 \u062F/ \u0646\u0639\u0645\u0629 \u0645\u0634\u0627\u0628\u0637", heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `${ar(CHAPTER_Q)} \u0633\u0624\u0627\u0644 \u0639\u0644\u0649 \u0627\u0644\u0641\u0635\u0648\u0644 \u0661 \u0648\u0662 \u0648\u0663\u060C \u0645\u0646\u0642\u0648\u0644\u064A\u0646 \u0645\u0646 \u0645\u0644\u0641\u0627\u062A \u0625\u062C\u0627\u0628\u0627\u062A \u0627\u0644\u0641\u0635\u0648\u0644 \u0646\u0641\u0633\u0647\u0627. \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0635\u062D \u0641\u064A \u0627\u0644\u0645\u0644\u0641 \u062F\u0647 \u0645\u062A\u0639\u0644\u0645\u0629 \u0628\u062E\u0637 \u062A\u062D\u062A \u0627\u0644\u062E\u064A\u0627\u0631\u060C \u0641\u0647\u064A \u0627\u0644\u0644\u064A \u0628\u0646\u0639\u062A\u0645\u062F \u0639\u0644\u064A\u0647\u0627 \u2014 \u0645\u0641\u064A\u0634 \u0625\u062C\u0627\u0628\u0629 \u0645\u0646 \u0639\u0646\u062F\u0646\u0627.` }),
-        AUD_CHAPTERS.map((c, ci2) => /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(_o, { sub: true, children: `${c.name} \u2014 ${ar(c.questions.length)} \u0633\u0624\u0627\u0644` }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: `/s/aud/ch/${ci2}/quiz`, className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u062E\u062A\u0628\u0631 \u0646\u0641\u0633\u0643 \u2014 ${c.name}` }) })
+      subject.id === "aud" && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0641\u0635\u0648\u0644 \u2014 \u062F/ \u0646\u0639\u0645\u0629 \u0645\u0634\u0627\u0628\u0637", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `${ar(CHAPTER_Q)} \u0633\u0624\u0627\u0644 \u0639\u0644\u0649 \u0627\u0644\u0641\u0635\u0648\u0644 \u0661 \u0648\u0662 \u0648\u0663\u060C \u0645\u0646\u0642\u0648\u0644\u064A\u0646 \u0645\u0646 \u0645\u0644\u0641\u0627\u062A \u0625\u062C\u0627\u0628\u0627\u062A \u0627\u0644\u0641\u0635\u0648\u0644 \u0646\u0641\u0633\u0647\u0627. \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0635\u062D \u0641\u064A \u0627\u0644\u0645\u0644\u0641 \u062F\u0647 \u0645\u062A\u0639\u0644\u0645\u0629 \u0628\u062E\u0637 \u062A\u062D\u062A \u0627\u0644\u062E\u064A\u0627\u0631\u060C \u0641\u0647\u064A \u0627\u0644\u0644\u064A \u0628\u0646\u0639\u062A\u0645\u062F \u0639\u0644\u064A\u0647\u0627 \u2014 \u0645\u0641\u064A\u0634 \u0625\u062C\u0627\u0628\u0629 \u0645\u0646 \u0639\u0646\u062F\u0646\u0627.` }),
+        AUD_CHAPTERS.map((c, ci2) => /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(_o, { sub: true, children: `${c.name} \u2014 ${ar(c.questions.length)} \u0633\u0624\u0627\u0644` }),
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: `/s/aud/ch/${ci2}/quiz`, className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u062E\u062A\u0628\u0631 \u0646\u0641\u0633\u0643 \u2014 ${c.name}` }) })
         ] }, ci2)),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Ko, { title: "\u0641\u0635\u0644 \u0631\u0627\u0628\u0639\u061F", tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: "\u0645\u0644\u0641 \u0625\u062C\u0627\u0628\u0627\u062A \u0627\u0644\u0641\u0635\u0644 \u0627\u0644\u0631\u0627\u0628\u0639 \u0645\u0634 \u0645\u0639\u0644\u0651\u0645 \u0641\u064A\u0647 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0635\u062D \u0628\u0637\u0631\u064A\u0642\u0629 \u0646\u0642\u062F\u0631 \u0646\u0642\u0631\u0627\u0647\u0627\u060C \u0641\u0645\u0641\u064A\u0634 \u0623\u0633\u0626\u0644\u0629 \u0645\u0646\u0647 \u0647\u0646\u0627. \u0645\u0634 \u0647\u0646\u062E\u062A\u0627\u0631 \u0625\u062C\u0627\u0628\u0629 \u0628\u0627\u0644\u062A\u062E\u0645\u064A\u0646." }) })
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Ko, { title: "\u0641\u0635\u0644 \u0631\u0627\u0628\u0639\u061F", tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: "\u0645\u0644\u0641 \u0625\u062C\u0627\u0628\u0627\u062A \u0627\u0644\u0641\u0635\u0644 \u0627\u0644\u0631\u0627\u0628\u0639 \u0645\u0634 \u0645\u0639\u0644\u0651\u0645 \u0641\u064A\u0647 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0635\u062D \u0628\u0637\u0631\u064A\u0642\u0629 \u0646\u0642\u062F\u0631 \u0646\u0642\u0631\u0627\u0647\u0627\u060C \u0641\u0645\u0641\u064A\u0634 \u0623\u0633\u0626\u0644\u0629 \u0645\u0646\u0647 \u0647\u0646\u0627. \u0645\u0634 \u0647\u0646\u062E\u062A\u0627\u0631 \u0625\u062C\u0627\u0628\u0629 \u0628\u0627\u0644\u062A\u062E\u0645\u064A\u0646." }) })
       ] }),
-      subject.id === "aud" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0623\u0633\u0626\u0644\u0629 \u0645\u0646 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0634\u0627\u0645\u0644\u0629", heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `${ar(EXTRA_Q)} \u0633\u0624\u0627\u0644 \u0641\u064A \xAB\u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0634\u0627\u0645\u0644\u0629\xBB \u0645\u0634 \u0645\u0648\u062C\u0648\u062F\u064A\u0646 \u0641\u064A \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0641\u0635\u0648\u0644\u060C \u0645\u0646\u0642\u0648\u0644\u064A\u0646 \u0645\u0646 \u0635\u0641\u062D\u0629 \xAB\u0627\u062E\u062A\u0628\u0631 \u0646\u0641\u0633\u0643\xBB \u0648\u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0645\u0646 \u0645\u0641\u062A\u0627\u062D\u0647\u0627 \u0641\u064A \u0622\u062E\u0631 \u0627\u0644\u0645\u0644\u0641.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/aud/extra/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u062D\u0644 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0634\u0627\u0645\u0644\u0629 \u2014 ${ar(EXTRA_Q)} \u0633\u0624\u0627\u0644` }) })
+      subject.id === "aud" && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0623\u0633\u0626\u0644\u0629 \u0645\u0646 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0634\u0627\u0645\u0644\u0629", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `${ar(EXTRA_Q)} \u0633\u0624\u0627\u0644 \u0641\u064A \xAB\u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0634\u0627\u0645\u0644\u0629\xBB \u0645\u0634 \u0645\u0648\u062C\u0648\u062F\u064A\u0646 \u0641\u064A \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0641\u0635\u0648\u0644\u060C \u0645\u0646\u0642\u0648\u0644\u064A\u0646 \u0645\u0646 \u0635\u0641\u062D\u0629 \xAB\u0627\u062E\u062A\u0628\u0631 \u0646\u0641\u0633\u0643\xBB \u0648\u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0645\u0646 \u0645\u0641\u062A\u0627\u062D\u0647\u0627 \u0641\u064A \u0622\u062E\u0631 \u0627\u0644\u0645\u0644\u0641.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/aud/extra/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u062D\u0644 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0634\u0627\u0645\u0644\u0629 \u2014 ${ar(EXTRA_Q)} \u0633\u0624\u0627\u0644` }) })
       ] }),
-      subject.id === "mkt" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A", heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `${ar(MOCK_MKT.length)} \u0633\u0624\u0627\u0644 \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F \u0639\u0644\u0649 \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0661\u2013\u0668 \u0648\u0627\u0644\u0639\u0645\u0644\u064A\u0627\u062A \u0648\u0635\u0646\u0627\u062F\u064A\u0642 \u0627\u0644\u0627\u0633\u062A\u062B\u0645\u0627\u0631\u060C \u0628\u0632\u0645\u0646 \u0666\u0660 \u062F\u0642\u064A\u0642\u0629 \u0632\u064A \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646. \u0627\u0644\u0625\u062C\u0627\u0628\u0627\u062A \u0648\u0623\u0633\u0628\u0627\u0628\u0647\u0627 \u0645\u0646 \u0622\u062E\u0631 \u0627\u0644\u0645\u0644\u0641 \u0632\u064A \u0645\u0627 \u0647\u064A. \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u062F\u0647 \u0645\u0634 \u0645\u062D\u0633\u0648\u0628 \u0641\u064A \u0627\u0644\u0640${ar(subject.bank.length + subject.lectures.reduce((n, l2) => n + l2.questions.length, 0))} \u0633\u0624\u0627\u0644 \u0627\u0644\u0645\u062A\u062D\u0642\u0642 \u0645\u0646\u0647\u0645 \u0641\u0648\u0642\u060C \u0648\u0643\u062A\u064A\u0631 \u0645\u0646 \u0623\u0633\u0626\u0644\u062A\u0647 \u0623\u0635\u0644\u0647\u0627 \u0641\u064A \u0627\u0644\u0628\u0646\u0643 \u0623\u0635\u0644\u0627\u064B.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/mkt/mock/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u062A\u062C\u0631\u064A\u0628\u064A \u2014 ${ar(MOCK_MKT.length)} \u0633\u0624\u0627\u0644` }) })
+      subject.id === "mkt" && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `${ar(MOCK_MKT.length)} \u0633\u0624\u0627\u0644 \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F \u0639\u0644\u0649 \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0661\u2013\u0668 \u0648\u0627\u0644\u0639\u0645\u0644\u064A\u0627\u062A \u0648\u0635\u0646\u0627\u062F\u064A\u0642 \u0627\u0644\u0627\u0633\u062A\u062B\u0645\u0627\u0631\u060C \u0628\u0632\u0645\u0646 \u0666\u0660 \u062F\u0642\u064A\u0642\u0629 \u0632\u064A \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646. \u0627\u0644\u0625\u062C\u0627\u0628\u0627\u062A \u0648\u0623\u0633\u0628\u0627\u0628\u0647\u0627 \u0645\u0646 \u0622\u062E\u0631 \u0627\u0644\u0645\u0644\u0641 \u0632\u064A \u0645\u0627 \u0647\u064A. \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u062F\u0647 \u0645\u0634 \u0645\u062D\u0633\u0648\u0628 \u0641\u064A \u0627\u0644\u0640${ar(subject.bank.length + subject.lectures.reduce((n, l2) => n + l2.questions.length, 0))} \u0633\u0624\u0627\u0644 \u0627\u0644\u0645\u062A\u062D\u0642\u0642 \u0645\u0646\u0647\u0645 \u0641\u0648\u0642\u060C \u0648\u0643\u062A\u064A\u0631 \u0645\u0646 \u0623\u0633\u0626\u0644\u062A\u0647 \u0623\u0635\u0644\u0647\u0627 \u0641\u064A \u0627\u0644\u0628\u0646\u0643 \u0623\u0635\u0644\u0627\u064B.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/mkt/mock/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0628\u062F\u0623 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u062A\u062C\u0631\u064A\u0628\u064A \u2014 ${ar(MOCK_MKT.length)} \u0633\u0624\u0627\u0644` }) })
       ] }),
-      SHOW_SEC3 && subject.id === "mkt" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0633\u0643\u0634\u0646 \u0663 \u2014 \u0627\u0644\u0628\u0646\u0648\u0643 \u0627\u0644\u0625\u0633\u0644\u0627\u0645\u064A\u0629 (\u0645\u062D\u0644\u0648\u0644)", heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `${ar(SEC3_MCQ.length + SEC3_TF.length)} \u0633\u0624\u0627\u0644 \u0645\u0646 \u0633\u0643\u0634\u0646 \u0627\u0644\u0628\u0646\u0648\u0643 \u0627\u0644\u0625\u0633\u0644\u0627\u0645\u064A\u0629 \u0627\u0644\u0645\u062D\u0644\u0648\u0644: ${ar(SEC3_MCQ.length)} \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F \u0648${ar(SEC3_TF.length)} \u0635\u062D \u0648\u062E\u0637\u0623. \u0627\u0644\u0625\u062C\u0627\u0628\u0627\u062A \u0645\u0646 \u062A\u0639\u0644\u064A\u0645 \u0627\u0644\u0645\u0644\u0641 \u0646\u0641\u0633\u0647\u060C \u0648\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u062F\u064A \u0645\u0634 \u0645\u062D\u0633\u0648\u0628\u0629 \u0641\u064A \u0627\u0644\u0640${ar(subject.bank.length + subject.lectures.reduce((n, l2) => n + l2.questions.length, 0))} \u0633\u0624\u0627\u0644 \u0627\u0644\u0645\u062A\u062D\u0642\u0642 \u0645\u0646\u0647\u0645 \u0641\u0648\u0642.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-actions", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/mkt/sec3/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F \u2014 ${ar(SEC3_MCQ.length)} \u0633\u0624\u0627\u0644` }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/mkt/sec3tf/quiz", className: "file-button is-compact", "data-variant": "secondary", children: `\u0635\u062D \u0648\u062E\u0637\u0623 \u2014 ${ar(SEC3_TF.length)} \u0633\u0624\u0627\u0644` })
+      SHOW_SEC3 && subject.id === "mkt" && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0633\u0643\u0634\u0646 \u0663 \u2014 \u0627\u0644\u0628\u0646\u0648\u0643 \u0627\u0644\u0625\u0633\u0644\u0627\u0645\u064A\u0629 (\u0645\u062D\u0644\u0648\u0644)", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `${ar(SEC3_MCQ.length + SEC3_TF.length)} \u0633\u0624\u0627\u0644 \u0645\u0646 \u0633\u0643\u0634\u0646 \u0627\u0644\u0628\u0646\u0648\u0643 \u0627\u0644\u0625\u0633\u0644\u0627\u0645\u064A\u0629 \u0627\u0644\u0645\u062D\u0644\u0648\u0644: ${ar(SEC3_MCQ.length)} \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F \u0648${ar(SEC3_TF.length)} \u0635\u062D \u0648\u062E\u0637\u0623. \u0627\u0644\u0625\u062C\u0627\u0628\u0627\u062A \u0645\u0646 \u062A\u0639\u0644\u064A\u0645 \u0627\u0644\u0645\u0644\u0641 \u0646\u0641\u0633\u0647\u060C \u0648\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u062F\u064A \u0645\u0634 \u0645\u062D\u0633\u0648\u0628\u0629 \u0641\u064A \u0627\u0644\u0640${ar(subject.bank.length + subject.lectures.reduce((n, l2) => n + l2.questions.length, 0))} \u0633\u0624\u0627\u0644 \u0627\u0644\u0645\u062A\u062D\u0642\u0642 \u0645\u0646\u0647\u0645 \u0641\u0648\u0642.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-actions", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/mkt/sec3/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F \u2014 ${ar(SEC3_MCQ.length)} \u0633\u0624\u0627\u0644` }),
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/mkt/sec3tf/quiz", className: "file-button is-compact", "data-variant": "secondary", children: `\u0635\u062D \u0648\u062E\u0637\u0623 \u2014 ${ar(SEC3_TF.length)} \u0633\u0624\u0627\u0644` })
         ] })
       ] }),
-      subject.id === "mkt" && MKT_REVIEW_Q.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0623\u0633\u0626\u0644\u0629 \u0645\u0646 \u0645\u0644\u0641\u0627\u062A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629", heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `${ar(MKT_REVIEW_Q.length)} \u0633\u0624\u0627\u0644 \u0645\u0646\u0642\u0648\u0644\u064A\u0646 \u0645\u0646 \u0645\u0644\u0641\u0627\u062A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629\u060C \u0648\u0645\u0641\u064A\u0634 \u0645\u0631\u0627\u062C\u0639\u0629 \u0639\u0644\u0649 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u062A\u0647\u0645. \u062F\u0648\u0644 \u0645\u0634 \u062F\u0627\u062E\u0644\u064A\u0646 \u0641\u064A \u0627\u0644\u0640${ar(subject.bank.length + subject.lectures.reduce((n, l2) => n + l2.questions.length, 0))} \u0633\u0624\u0627\u0644 \u0627\u0644\u0645\u062A\u062D\u0642\u0642 \u0645\u0646\u0647\u0645.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: "/s/mkt/review/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0641\u062A\u062D \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u2014 ${ar(MKT_REVIEW_Q.length)} \u0633\u0624\u0627\u0644` }) })
+      subject.id === "mkt" && MKT_REVIEW_Q.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0623\u0633\u0626\u0644\u0629 \u0645\u0646 \u0645\u0644\u0641\u0627\u062A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `${ar(MKT_REVIEW_Q.length)} \u0633\u0624\u0627\u0644 \u0645\u0646\u0642\u0648\u0644\u064A\u0646 \u0645\u0646 \u0645\u0644\u0641\u0627\u062A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629\u060C \u0648\u0645\u0641\u064A\u0634 \u0645\u0631\u0627\u062C\u0639\u0629 \u0639\u0644\u0649 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u062A\u0647\u0645. \u062F\u0648\u0644 \u0645\u0634 \u062F\u0627\u062E\u0644\u064A\u0646 \u0641\u064A \u0627\u0644\u0640${ar(subject.bank.length + subject.lectures.reduce((n, l2) => n + l2.questions.length, 0))} \u0633\u0624\u0627\u0644 \u0627\u0644\u0645\u062A\u062D\u0642\u0642 \u0645\u0646\u0647\u0645.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: "/s/mkt/review/quiz", className: "file-button is-compact", "data-variant": "primary", children: `\u0627\u0641\u062A\u062D \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u2014 ${ar(MKT_REVIEW_Q.length)} \u0633\u0624\u0627\u0644` }) })
       ] }),
-      subject.id === "comp" && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Fo, { label: "\u0627\u062E\u062A\u0628\u0627\u0631\u0627\u062A \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0627\u062A", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("ol", { className: "zk-list", children: subject.lectures.filter((l2) => l2.questions.length).map((l2) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("li", { children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: `/s/${subject.id}/l/${l2.n}/quiz`, className: "zk-card", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "zk-card-body", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-card-title", children: l2.title }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-card-meta", children: `\u0645\u062D\u0627\u0636\u0631\u0629 ${ar(l2.n)} \xB7 ${ar(l2.questions.length)} \u0623\u0633\u0626\u0644\u0629` })
+      subject.id === "comp" && /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Fo, { label: "\u0627\u062E\u062A\u0628\u0627\u0631\u0627\u062A \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0627\u062A", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("ol", { className: "zk-list", children: subject.lectures.filter((l2) => l2.questions.length).map((l2) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("li", { children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: `/s/${subject.id}/l/${l2.n}/quiz`, className: "zk-card", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("span", { className: "zk-card-body", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-card-title", children: l2.title }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-card-meta", children: `\u0645\u062D\u0627\u0636\u0631\u0629 ${ar(l2.n)} \xB7 ${ar(l2.questions.length)} \u0623\u0633\u0626\u0644\u0629` })
       ] }) }) }, l2.n)) }) }),
-      subject.id === "mkt" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0627\u0644\u0645\u0642\u0627\u0644\u064A \u2014 \u0625\u062C\u0627\u0628\u0627\u062A \u0646\u0645\u0648\u0630\u062C\u064A\u0629 \u0645\u062E\u0641\u064A\u0629", heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0642\u0627\u0644\u064A\u0629 \u0627\u0644\u062B\u0644\u0627\u062B\u0629 \u0641\u064A \u0645\u0643\u0627\u0646 \u0644\u0648\u062D\u062F\u0647\u0627\u060C \u0645\u0646\u0642\u0648\u0644\u0629 \u0645\u0646 \u0645\u0644\u0641 \xAB\u0627\u0644\u0645\u0642\u0627\u0644\u064A\xBB \u0632\u064A \u0645\u0627 \u0647\u064A. \u0627\u0642\u0631\u0623 \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0643\u062A\u0628 \u0625\u062C\u0627\u0628\u062A\u0643 \u0627\u0644\u0623\u0648\u0644\u060C \u0648\u0628\u0639\u062F\u064A\u0646 \u0627\u0641\u062A\u062D \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0646\u0645\u0648\u0630\u062C\u064A\u0629 \u2014 \u0645\u0634 \u0638\u0627\u0647\u0631\u0629 \u0642\u0628\u0644 \u0645\u0627 \u062A\u062F\u0648\u0633.` }),
-        MKT_ESSAYS.map((e2, i) => /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(EssayRevealBlock, { q: `${ar(i + 1)}. ${e2.q}`, children: [
-          e2.intro && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: e2.intro }),
-          e2.rows && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Vo, { children: e2.rows.map((r, j) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Ho, { name: r.n, detail: r.d }, j)) }),
-          e2.blocks?.map((b, j) => /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { children: [
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(_o, { sub: true, children: b.h }),
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: b.p })
+      subject.id === "mkt" && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0627\u0644\u0645\u0642\u0627\u0644\u064A \u2014 \u0625\u062C\u0627\u0628\u0627\u062A \u0646\u0645\u0648\u0630\u062C\u064A\u0629 \u0645\u062E\u0641\u064A\u0629", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0642\u0627\u0644\u064A\u0629 \u0627\u0644\u062B\u0644\u0627\u062B\u0629 \u0641\u064A \u0645\u0643\u0627\u0646 \u0644\u0648\u062D\u062F\u0647\u0627\u060C \u0645\u0646\u0642\u0648\u0644\u0629 \u0645\u0646 \u0645\u0644\u0641 \xAB\u0627\u0644\u0645\u0642\u0627\u0644\u064A\xBB \u0632\u064A \u0645\u0627 \u0647\u064A. \u0627\u0642\u0631\u0623 \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0643\u062A\u0628 \u0625\u062C\u0627\u0628\u062A\u0643 \u0627\u0644\u0623\u0648\u0644\u060C \u0648\u0628\u0639\u062F\u064A\u0646 \u0627\u0641\u062A\u062D \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0646\u0645\u0648\u0630\u062C\u064A\u0629 \u2014 \u0645\u0634 \u0638\u0627\u0647\u0631\u0629 \u0642\u0628\u0644 \u0645\u0627 \u062A\u062F\u0648\u0633.` }),
+        MKT_ESSAYS.map((e2, i) => /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(EssayRevealBlock, { q: `${ar(i + 1)}. ${e2.q}`, children: [
+          e2.intro && /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: e2.intro }),
+          e2.rows && /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Vo, { children: e2.rows.map((r, j) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Ho, { name: r.n, detail: r.d }, j)) }),
+          e2.blocks?.map((b, j) => /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { children: [
+            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(_o, { sub: true, children: b.h }),
+            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: b.p })
           ] }, j)),
-          e2.lists?.map((l2, j) => /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { children: [
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(_o, { sub: true, children: l2.h }),
-            l2.p && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: l2.p }),
-            l2.items.map((x2, k3) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: `\u2022 ${x2}` }, k3))
+          e2.lists?.map((l2, j) => /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { children: [
+            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(_o, { sub: true, children: l2.h }),
+            l2.p && /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: l2.p }),
+            l2.items.map((x2, k3) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: `\u2022 ${x2}` }, k3))
           ] }, j))
         ] }, i))
       ] }),
-      subject.bank.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0628\u0646\u0643 \u0627\u0644\u0623\u0633\u0626\u0644\u0629", heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `${ar(subject.bank.length)} \u0633\u0624\u0627\u0644 \u0639\u0644\u0649 \u0627\u0644\u0645\u0627\u062F\u0629 \u0643\u0644\u0647\u0627\u060C \u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0628\u062A\u0627\u0639\u0647\u0627.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: `/s/${subject.id}/bank`, className: "file-button is-compact", "data-variant": "primary", children: "\u0627\u0641\u062A\u062D \u0628\u0646\u0643 \u0627\u0644\u0623\u0633\u0626\u0644\u0629" }) })
+      subject.bank.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0628\u0646\u0643 \u0627\u0644\u0623\u0633\u0626\u0644\u0629", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `${ar(subject.bank.length)} \u0633\u0624\u0627\u0644 \u0639\u0644\u0649 \u0627\u0644\u0645\u0627\u062F\u0629 \u0643\u0644\u0647\u0627\u060C \u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0628\u062A\u0627\u0639\u0647\u0627.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-actions", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: `/s/${subject.id}/bank`, className: "file-button is-compact", "data-variant": "primary", children: "\u0627\u0641\u062A\u062D \u0628\u0646\u0643 \u0627\u0644\u0623\u0633\u0626\u0644\u0629" }) })
       ] }),
-      subject.id === "aud" && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0627\u0644\u0645\u0642\u0627\u0644\u064A \u2014 \u0625\u062C\u0627\u0628\u0627\u062A \u0646\u0645\u0648\u0630\u062C\u064A\u0629 \u0645\u062E\u0641\u064A\u0629", heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: `\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0642\u0627\u0644\u064A\u0629 \u0641\u064A \u0645\u0643\u0627\u0646 \u0644\u0648\u062D\u062F\u0647\u0627\u060C \u0645\u0634 \u0645\u062F\u0645\u0648\u062C\u0629 \u0645\u0639 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F. \u0627\u0642\u0631\u0623 \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u062D\u0627\u0648\u0644 \u062A\u0643\u062A\u0628 \u0625\u062C\u0627\u0628\u062A\u0643 \u0627\u0644\u0623\u0648\u0644\u060C \u0648\u0628\u0639\u062F\u064A\u0646 \u0627\u0641\u062A\u062D \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0646\u0645\u0648\u0630\u062C\u064A\u0629 \u2014 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0645\u0634 \u0638\u0627\u0647\u0631\u0629 \u0642\u0628\u0644 \u0645\u0627 \u062A\u062F\u0648\u0633.` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(_o, { sub: true, children: "\u0627\u0644\u0646\u0645\u0648\u0630\u062C A \u2014 \u0627\u0644\u0633\u0624\u0627\u0644 \u0627\u0644\u0631\u0627\u0628\u0639 (\u0662\u0660 \u062F\u0631\u062C\u0629)" }),
-        MODEL_A_ESSAYS.map((e2, i) => /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(_o, { sub: true, children: e2.t }),
-          e2.parts.map((x2, j) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(EssayReveal, { q: x2.q, a: x2.a }, j))
+      subject.id === "aud" && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0627\u0644\u0645\u0642\u0627\u0644\u064A \u2014 \u0625\u062C\u0627\u0628\u0627\u062A \u0646\u0645\u0648\u0630\u062C\u064A\u0629 \u0645\u062E\u0641\u064A\u0629", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: `\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0642\u0627\u0644\u064A\u0629 \u0641\u064A \u0645\u0643\u0627\u0646 \u0644\u0648\u062D\u062F\u0647\u0627\u060C \u0645\u0634 \u0645\u062F\u0645\u0648\u062C\u0629 \u0645\u0639 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F. \u0627\u0642\u0631\u0623 \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u062D\u0627\u0648\u0644 \u062A\u0643\u062A\u0628 \u0625\u062C\u0627\u0628\u062A\u0643 \u0627\u0644\u0623\u0648\u0644\u060C \u0648\u0628\u0639\u062F\u064A\u0646 \u0627\u0641\u062A\u062D \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0646\u0645\u0648\u0630\u062C\u064A\u0629 \u2014 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0645\u0634 \u0638\u0627\u0647\u0631\u0629 \u0642\u0628\u0644 \u0645\u0627 \u062A\u062F\u0648\u0633.` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(_o, { sub: true, children: "\u0627\u0644\u0646\u0645\u0648\u0630\u062C A \u2014 \u0627\u0644\u0633\u0624\u0627\u0644 \u0627\u0644\u0631\u0627\u0628\u0639 (\u0662\u0660 \u062F\u0631\u062C\u0629)" }),
+        MODEL_A_ESSAYS.map((e2, i) => /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(_o, { sub: true, children: e2.t }),
+          e2.parts.map((x2, j) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(EssayReveal, { q: x2.q, a: x2.a }, j))
         ] }, i)),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(_o, { sub: true, children: `\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u2014 ${ar(AUD_ESSAYS.length)} \u0633\u0624\u0627\u0644 \u0645\u0642\u0627\u0644\u064A` }),
-        AUD_ESSAYS.map((e2, i) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(EssayReveal, { q: `${ar(AUD_MOCK.length + i + 1)}. ${e2.q}`, a: e2.note }, i))
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(_o, { sub: true, children: `\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u2014 ${ar(AUD_ESSAYS.length)} \u0633\u0624\u0627\u0644 \u0645\u0642\u0627\u0644\u064A` }),
+        AUD_ESSAYS.map((e2, i) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(EssayReveal, { q: `${ar(AUD_MOCK.length + i + 1)}. ${e2.q}`, a: e2.note }, i))
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Link, { to: `/s/${subject.id}`, className: "zk-back", children: "\u0631\u062C\u0648\u0639 \u0644\u0635\u0641\u062D\u0629 \u0627\u0644\u0645\u0627\u062F\u0629 \u2014 \u0627\u0644\u0634\u0631\u062D \u0648\u0627\u0644\u0645\u0644\u062E\u0635\u0627\u062A" }) })
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-backrow", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Link, { to: `/s/${subject.id}`, className: "zk-back", children: "\u0631\u062C\u0648\u0639 \u0644\u0635\u0641\u062D\u0629 \u0627\u0644\u0645\u0627\u062F\u0629 \u2014 \u0627\u0644\u0634\u0631\u062D \u0648\u0627\u0644\u0645\u0644\u062E\u0635\u0627\u062A" }) })
     ] });
   }
   function Home() {
@@ -18091,73 +18214,73 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const remaining = remainingSubjects();
     const shown = visibleSubjects();
     const paused = focusPaused();
-    if (paused) return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(import_jsx_runtime28.Fragment, { children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Do, { title: focusComplete() ? "\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062A\u0631\u0645 \u062E\u0644\u0635\u062A" : "\u0627\u0644\u0645\u0627\u062F\u0629 \u0627\u0644\u062C\u0627\u064A\u0629 \u0647\u062A\u0638\u0647\u0631 \u0642\u0631\u064A\u0628", intro: focusComplete() ? "\u0645\u0641\u064A\u0634 \u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u0627\u0646\u064A \u0641\u064A \u062C\u062F\u0648\u0644 \u0627\u0644\u062A\u0631\u0645." : "\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u0645\u0627\u062F\u0629 \u0627\u0644\u0644\u064A \u0641\u0627\u062A\u062A \u062E\u0644\u0635. \u0627\u0631\u062C\u0639 \u0647\u0646\u0627 \u0639\u0634\u0627\u0646 \u062A\u0641\u062A\u062D \u0645\u0627\u062F\u0629 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u062C\u0627\u064A \u0644\u0645\u0627 \u062A\u062A\u0627\u062D." }) });
+    if (paused) return /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(import_jsx_runtime29.Fragment, { children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Do, { title: focusComplete() ? "\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u062A\u0631\u0645 \u062E\u0644\u0635\u062A" : "\u0627\u0644\u0645\u0627\u062F\u0629 \u0627\u0644\u062C\u0627\u064A\u0629 \u0647\u062A\u0638\u0647\u0631 \u0642\u0631\u064A\u0628", intro: focusComplete() ? "\u0645\u0641\u064A\u0634 \u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u0627\u0646\u064A \u0641\u064A \u062C\u062F\u0648\u0644 \u0627\u0644\u062A\u0631\u0645." : "\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u0645\u0627\u062F\u0629 \u0627\u0644\u0644\u064A \u0641\u0627\u062A\u062A \u062E\u0644\u0635. \u0627\u0631\u062C\u0639 \u0647\u0646\u0627 \u0639\u0634\u0627\u0646 \u062A\u0641\u062A\u062D \u0645\u0627\u062F\u0629 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u062C\u0627\u064A \u0644\u0645\u0627 \u062A\u062A\u0627\u062D." }) });
     const daysLeft = focus ? focus.days === 0 ? "\u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629" : focus.days === 1 ? "\u0641\u0627\u0636\u0644 \u064A\u0648\u0645 \u0648\u0627\u062D\u062F" : focus.days === 2 ? "\u0641\u0627\u0636\u0644 \u064A\u0648\u0645\u064A\u0646" : `\u0641\u0627\u0636\u0644 ${ar(focus.days)} \u0623\u064A\u0627\u0645` : "";
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(import_jsx_runtime28.Fragment, { children: [
-      focus && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-focus", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-focus-tag", children: "\u0648\u0636\u0639 \u0627\u0644\u062A\u0631\u0643\u064A\u0632" }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-focus-main", children: `${daysLeft} \u0639\u0644\u0649 \u0627\u0645\u062A\u062D\u0627\u0646 ${focus.exam.s}` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-focus-sub", children: `${focus.exam.d} \u2014 ${focusSubject ? focusSubject.name : ""}` }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-focus-note", children: "\u0627\u0644\u0645\u0648\u0642\u0639 \u0641\u0627\u0636\u0644 \u0641\u064A\u0647 \u0627\u0644\u0645\u0627\u062F\u0629 \u062F\u064A \u0628\u0633 \u0644\u062D\u062F \u0645\u0627 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u064A\u0639\u062F\u0651\u064A." })
+    return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(import_jsx_runtime29.Fragment, { children: [
+      focus && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-focus", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-focus-tag", children: "\u0648\u0636\u0639 \u0627\u0644\u062A\u0631\u0643\u064A\u0632" }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-focus-main", children: `${daysLeft} \u0639\u0644\u0649 \u0627\u0645\u062A\u062D\u0627\u0646 ${focus.exam.s}` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-focus-sub", children: `${focus.exam.d} \u2014 ${focusSubject ? focusSubject.name : ""}` }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-focus-note", children: "\u0627\u0644\u0645\u0648\u0642\u0639 \u0641\u0627\u0636\u0644 \u0641\u064A\u0647 \u0627\u0644\u0645\u0627\u062F\u0629 \u062F\u064A \u0628\u0633 \u0644\u062D\u062F \u0645\u0627 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u064A\u0639\u062F\u0651\u064A." })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-hero", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("h1", { children: "\u0627\u0644\u0645\u0646\u0647\u062C: \u0623\u0633\u0626\u0644\u0629 \u0648\u0645\u0631\u0627\u062C\u0639\u0627\u062A \u0648\u0641\u0647\u0645" }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "zk-hero-sub", children: "\u0644\u0643\u0644 \u0645\u062D\u0627\u0636\u0631\u0629: \u0641\u0647\u0645 \u0645\u0646 \u0645\u0644\u0641 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629\u060C \u0645\u0644\u062E\u0635\u060C \u0648\u0623\u0633\u0626\u0644\u0629 \u0628\u0625\u062C\u0627\u0628\u0627\u062A\u0647\u0627. \u0645\u0638\u0628\u0648\u0637 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0628\u0627\u064A\u0644\u060C \u0648\u0627\u0641\u062A\u062D\u0647 \u0644\u0623\u0635\u062D\u0627\u0628\u0643." }),
-        !focus && /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-stats", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "zk-chip", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("b", { children: ar(remaining.length) }),
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-hero", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("h1", { children: "\u0627\u0644\u0645\u0646\u0647\u062C: \u0623\u0633\u0626\u0644\u0629 \u0648\u0645\u0631\u0627\u062C\u0639\u0627\u062A \u0648\u0641\u0647\u0645" }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "zk-hero-sub", children: "\u0644\u0643\u0644 \u0645\u062D\u0627\u0636\u0631\u0629: \u0641\u0647\u0645 \u0645\u0646 \u0645\u0644\u0641 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629\u060C \u0645\u0644\u062E\u0635\u060C \u0648\u0623\u0633\u0626\u0644\u0629 \u0628\u0625\u062C\u0627\u0628\u0627\u062A\u0647\u0627. \u0645\u0638\u0628\u0648\u0637 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0628\u0627\u064A\u0644\u060C \u0648\u0627\u0641\u062A\u062D\u0647 \u0644\u0623\u0635\u062D\u0627\u0628\u0643." }),
+        !focus && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-stats", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("span", { className: "zk-chip", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("b", { children: ar(remaining.length) }),
             " \u0645\u0648\u0627\u062F"
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "zk-chip", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("b", { children: ar(remaining.reduce((n, s) => n + s.lectures.length, 0)) }),
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("span", { className: "zk-chip", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("b", { children: ar(remaining.reduce((n, s) => n + s.lectures.length, 0)) }),
             " \u0645\u062D\u0627\u0636\u0631\u0629"
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "zk-chip", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("b", { children: ar(liveQuestions(remaining)) }),
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("span", { className: "zk-chip", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("b", { children: ar(liveQuestions(remaining)) }),
             " \u0633\u0624\u0627\u0644"
           ] })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Link, { to: "/ask", className: "zk-ask-cta", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-ask-cta-t", children: "\u0627\u0633\u0623\u0644 \u0632\u0643\u064A \u0648\u0628\u0633\u064A\u0637" }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-ask-cta-s", children: "\u0627\u0643\u062A\u0628 \u0633\u0624\u0627\u0644\u0643\u060C \u0648\u0647\u0645\u0627 \u064A\u0644\u0627\u0642\u0648\u0627 \u0644\u0643 \u0634\u0631\u062D \u0623\u0648 \u0627\u062E\u062A\u0628\u0627\u0631 \u0645\u0646\u0627\u0633\u0628." })
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Link, { to: "/ask", className: "zk-ask-cta", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-ask-cta-t", children: "\u0627\u0633\u0623\u0644 \u0632\u0643\u064A \u0648\u0628\u0633\u064A\u0637" }),
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-ask-cta-s", children: "\u0627\u0643\u062A\u0628 \u0633\u0624\u0627\u0644\u0643\u060C \u0648\u0647\u0645\u0627 \u064A\u0644\u0627\u0642\u0648\u0627 \u0644\u0643 \u0634\u0631\u062D \u0623\u0648 \u0627\u062E\u062A\u0628\u0627\u0631 \u0645\u0646\u0627\u0633\u0628." })
         ] })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Mascots, {}),
-      !focus && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(import_jsx_runtime28.Fragment, { children: /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u062C\u062F\u0648\u0644 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u2014 \u0627\u0644\u0641\u0635\u0644 \u0627\u0644\u0623\u0648\u0644 2026/2027", heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: "\u0627\u0644\u0641\u0631\u0642\u0629 \u0627\u0644\u0631\u0627\u0628\u0639\u0629\u060C \u0634\u0639\u0628\u0629 \u0627\u0644\u0645\u062D\u0627\u0633\u0628\u0629. \u0627\u0644\u0623\u064A\u0627\u0645 \u0645\u0646 \u062C\u062F\u0648\u0644 \u0627\u0644\u0643\u0644\u064A\u0629 \u0627\u0644\u0631\u0633\u0645\u064A\u060C \u0648\u0627\u0644\u0633\u0627\u0639\u0629 \u0648\u0627\u0644\u0645\u0628\u0646\u0649 \u0645\u0646 \u062E\u0631\u064A\u0637\u0629 \u0623\u0645\u0627\u0643\u0646 \u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u0641\u0635\u0644 \u0627\u0644\u0623\u0648\u0644 \u0627\u0644\u0631\u0633\u0645\u064A\u0629." }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Vo, { children: EXAMS.map((e2, i) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Ho, { name: e2.d, detail: e2.s }, i)) }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Ko, { title: "\u0633\u0627\u0639\u0629 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0648\u0627\u0644\u0645\u0628\u0646\u0649", tone: "note", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: "\u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0645\u0646 \u0627\u0644\u0633\u0627\u0639\u0629 \u0661 \u0638\u0647\u0631\u064B\u0627 \u0644\u0640\u0663 \u0639\u0635\u0631\u064B\u0627\u060C \u0641\u064A \u0645\u0628\u0646\u0649 \u0662\u0665 \u064A\u0646\u0627\u064A\u0631 \u0628\u0627\u0644\u0639\u0628\u0627\u062F\u064A\u0629 (\u0627\u0644\u0645\u0628\u0646\u0649 \u0627\u0644\u062A\u0639\u0644\u064A\u0645\u064A \u0628\u0627\u0644\u0643\u0644\u064A\u0629) \u2014 \u0627\u0644\u0645\u0635\u062F\u0631: \u062E\u0631\u064A\u0637\u0629 \u0623\u0645\u0627\u0643\u0646 \u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u0641\u0635\u0644 \u0627\u0644\u0623\u0648\u0644 \u0627\u0644\u0631\u0633\u0645\u064A\u0629 \u0644\u0644\u0641\u0631\u0642\u0629 \u0627\u0644\u0631\u0627\u0628\u0639\u0629." }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: "\u0645\u0643\u0627\u0646 \u0627\u0644\u0644\u062C\u0646\u0629 \u0628\u064A\u062A\u062D\u062F\u062F \u0628\u0631\u0642\u0645 \u0627\u0644\u062C\u0644\u0648\u0633\u060C \u0641\u0645\u0641\u064A\u0634 \u0623\u0631\u0642\u0627\u0645 \u062C\u0644\u0648\u0633 \u0648\u0644\u0627 \u0644\u062C\u0627\u0646 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639 \u2014 \u0631\u0627\u062C\u0639 \u0631\u0642\u0645\u0643 \u0639\u0644\u0649 \u0627\u0644\u062E\u0631\u064A\u0637\u0629 \u0627\u0644\u0631\u0633\u0645\u064A\u0629." })
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Mascots, {}),
+      !focus && /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(import_jsx_runtime29.Fragment, { children: /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u062C\u062F\u0648\u0644 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u2014 \u0627\u0644\u0641\u0635\u0644 \u0627\u0644\u0623\u0648\u0644 2026/2027", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: "\u0627\u0644\u0641\u0631\u0642\u0629 \u0627\u0644\u0631\u0627\u0628\u0639\u0629\u060C \u0634\u0639\u0628\u0629 \u0627\u0644\u0645\u062D\u0627\u0633\u0628\u0629. \u0627\u0644\u0623\u064A\u0627\u0645 \u0645\u0646 \u062C\u062F\u0648\u0644 \u0627\u0644\u0643\u0644\u064A\u0629 \u0627\u0644\u0631\u0633\u0645\u064A\u060C \u0648\u0627\u0644\u0633\u0627\u0639\u0629 \u0648\u0627\u0644\u0645\u0628\u0646\u0649 \u0645\u0646 \u062E\u0631\u064A\u0637\u0629 \u0623\u0645\u0627\u0643\u0646 \u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u0641\u0635\u0644 \u0627\u0644\u0623\u0648\u0644 \u0627\u0644\u0631\u0633\u0645\u064A\u0629." }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Vo, { children: EXAMS.map((e2, i) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Ho, { name: e2.d, detail: e2.s }, i)) }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Ko, { title: "\u0633\u0627\u0639\u0629 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0648\u0627\u0644\u0645\u0628\u0646\u0649", tone: "note", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: "\u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0645\u0646 \u0627\u0644\u0633\u0627\u0639\u0629 \u0661 \u0638\u0647\u0631\u064B\u0627 \u0644\u0640\u0663 \u0639\u0635\u0631\u064B\u0627\u060C \u0641\u064A \u0645\u0628\u0646\u0649 \u0662\u0665 \u064A\u0646\u0627\u064A\u0631 \u0628\u0627\u0644\u0639\u0628\u0627\u062F\u064A\u0629 (\u0627\u0644\u0645\u0628\u0646\u0649 \u0627\u0644\u062A\u0639\u0644\u064A\u0645\u064A \u0628\u0627\u0644\u0643\u0644\u064A\u0629) \u2014 \u0627\u0644\u0645\u0635\u062F\u0631: \u062E\u0631\u064A\u0637\u0629 \u0623\u0645\u0627\u0643\u0646 \u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u0641\u0635\u0644 \u0627\u0644\u0623\u0648\u0644 \u0627\u0644\u0631\u0633\u0645\u064A\u0629 \u0644\u0644\u0641\u0631\u0642\u0629 \u0627\u0644\u0631\u0627\u0628\u0639\u0629." }),
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: "\u0645\u0643\u0627\u0646 \u0627\u0644\u0644\u062C\u0646\u0629 \u0628\u064A\u062A\u062D\u062F\u062F \u0628\u0631\u0642\u0645 \u0627\u0644\u062C\u0644\u0648\u0633\u060C \u0641\u0645\u0641\u064A\u0634 \u0623\u0631\u0642\u0627\u0645 \u062C\u0644\u0648\u0633 \u0648\u0644\u0627 \u0644\u062C\u0627\u0646 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639 \u2014 \u0631\u0627\u062C\u0639 \u0631\u0642\u0645\u0643 \u0639\u0644\u0649 \u0627\u0644\u062E\u0631\u064A\u0637\u0629 \u0627\u0644\u0631\u0633\u0645\u064A\u0629." })
         ] })
       ] }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: focus ? "\u0645\u0627\u062F\u0629 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646" : "\u0627\u0644\u0645\u0648\u0627\u062F", heading: true, children: [
-        focus && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: "\u0648\u0636\u0639 \u0627\u0644\u062A\u0631\u0643\u064A\u0632 \u0634\u063A\u0627\u0644: \u0627\u0644\u0645\u0627\u062F\u0629 \u0627\u0644\u0644\u064A \u0639\u0644\u064A\u0647\u0627 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0628\u0633 \u0647\u064A \u0627\u0644\u0644\u064A \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639. \u0627\u0644\u0644\u064A \u0627\u0645\u062A\u062D\u0627\u0646\u0647 \u0639\u062F\u0651\u064A \u0627\u062A\u0634\u0627\u0644 \u062E\u0627\u0644\u0635\u060C \u0648\u0627\u0644\u0644\u064A \u062C\u0627\u064A \u0628\u064A\u0641\u062A\u062D \u0644\u0648\u062D\u062F\u0647." }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("ol", { className: "zk-list", children: shown.map((s) => {
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: focus ? "\u0645\u0627\u062F\u0629 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646" : "\u0627\u0644\u0645\u0648\u0627\u062F", heading: true, children: [
+        focus && /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: "\u0648\u0636\u0639 \u0627\u0644\u062A\u0631\u0643\u064A\u0632 \u0634\u063A\u0627\u0644: \u0627\u0644\u0645\u0627\u062F\u0629 \u0627\u0644\u0644\u064A \u0639\u0644\u064A\u0647\u0627 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0628\u0633 \u0647\u064A \u0627\u0644\u0644\u064A \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639. \u0627\u0644\u0644\u064A \u0627\u0645\u062A\u062D\u0627\u0646\u0647 \u0639\u062F\u0651\u064A \u0627\u062A\u0634\u0627\u0644 \u062E\u0627\u0644\u0635\u060C \u0648\u0627\u0644\u0644\u064A \u062C\u0627\u064A \u0628\u064A\u0641\u062A\u062D \u0644\u0648\u062D\u062F\u0647." }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("ol", { className: "zk-list", children: shown.map((s) => {
           const qs = s.id === "comp" ? testsCount(s) : s.lectures.reduce((n, l2) => n + l2.questions.length, 0) + s.bank.length + (s.id === "aud" ? CHAPTER_Q + EXTRA_Q : 0);
-          return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("li", { children: /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Link, { to: `/s/${s.id}`, className: "zk-card zk-subject-card", style: { borderInlineStartColor: metaOf(s.id).c1 }, children: [
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-icon-tile", style: { background: `linear-gradient(135deg, ${metaOf(s.id).c1}, ${metaOf(s.id).c2})` }, children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(SubjIcon, { id: s.id }) }),
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "zk-card-body", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-card-title", children: s.name }),
-              /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-card-meta", children: `${s.lectures.length} \u0645\u062D\u0627\u0636\u0631\u0629 \xB7 ${qs} \u0633\u0624\u0627\u0644` }),
-              /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-mini-bar", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { style: { width: `${subjectProgress(s.id, progress, quizGroupCount(s)).pct}%`, background: metaOf(s.id).c1 } }) })
+          return /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("li", { children: /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Link, { to: `/s/${s.id}`, className: "zk-card zk-subject-card", style: { borderInlineStartColor: metaOf(s.id).c1 }, children: [
+            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-icon-tile", style: { background: `linear-gradient(135deg, ${metaOf(s.id).c1}, ${metaOf(s.id).c2})` }, children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(SubjIcon, { id: s.id }) }),
+            /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("span", { className: "zk-card-body", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-card-title", children: s.name }),
+              /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-card-meta", children: `${s.lectures.length} \u0645\u062D\u0627\u0636\u0631\u0629 \xB7 ${qs} \u0633\u0624\u0627\u0644` }),
+              /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-mini-bar", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { style: { width: `${subjectProgress(s.id, progress, quizGroupCount(s)).pct}%`, background: metaOf(s.id).c1 } }) })
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-chev", "aria-hidden": "true", children: "\u2039" })
+            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-chev", "aria-hidden": "true", children: "\u2039" })
           ] }) }, s.id);
         }) }),
-        shown.length === 0 && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Ko, { title: "\u0645\u0641\u064A\u0634 \u0645\u0648\u0627\u062F \u0645\u062A\u0627\u062D\u0629 \u062F\u0644\u0648\u0642\u062A\u064A", tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: "\u0643\u0644 \u0645\u0648\u0627\u062F \u0627\u0644\u062A\u0631\u0645 \u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A\u0647\u0627 \u062E\u0644\u0635\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062D\u0627\u062C\u0629 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639. \u062C\u062F\u0648\u0644 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0644\u0633\u0647 \u062A\u062D\u062A \u0632\u064A \u0645\u0627 \u0647\u0648." }) })
+        shown.length === 0 && /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Ko, { title: "\u0645\u0641\u064A\u0634 \u0645\u0648\u0627\u062F \u0645\u062A\u0627\u062D\u0629 \u062F\u0644\u0648\u0642\u062A\u064A", tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: "\u0643\u0644 \u0645\u0648\u0627\u062F \u0627\u0644\u062A\u0631\u0645 \u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A\u0647\u0627 \u062E\u0644\u0635\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062D\u0627\u062C\u0629 \u0639\u0644\u0649 \u0627\u0644\u0645\u0648\u0642\u0639. \u062C\u062F\u0648\u0644 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0644\u0633\u0647 \u062A\u062D\u062A \u0632\u064A \u0645\u0627 \u0647\u0648." }) })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Fo, { label: "\u0635\u0641\u062D\u0627\u062A \u0627\u0644\u0627\u062E\u062A\u0628\u0627\u0631\u0627\u062A", heading: true, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(zo, { children: "\u0643\u0644 \u0645\u0627\u062F\u0629 \u0644\u064A\u0647\u0627 \u0635\u0641\u062D\u0629 \u0627\u062E\u062A\u0628\u0627\u0631\u0627\u062A \u0644\u0648\u062D\u062F\u0647\u0627 \u2014 \u0628\u0646\u0643 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0648\u0627\u0644\u0643\u0648\u064A\u0632\u0627\u062A \u0648\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u0645\u0627\u062F\u0629 \u0643\u0627\u0645\u0644\u0629\u060C \u0648\u0627\u0644\u0635\u0641\u062D\u0629 \u062F\u064A \u0644\u0644\u0634\u0631\u062D \u0648\u0627\u0644\u0645\u0644\u062E\u0635\u0627\u062A." }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("ol", { className: "zk-list", children: shown.filter(hasTestsPage).map((s) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("li", { children: /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Link, { to: `/s/${s.id}/tests`, className: "zk-card", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "zk-card-body", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-card-title", children: `\u0627\u062E\u062A\u0628\u0627\u0631\u0627\u062A ${s.name}` }),
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-card-meta", children: `${ar(testsCount(s))} \u0633\u0624\u0627\u0644` })
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Fo, { label: "\u0635\u0641\u062D\u0627\u062A \u0627\u0644\u0627\u062E\u062A\u0628\u0627\u0631\u0627\u062A", heading: true, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(zo, { children: "\u0643\u0644 \u0645\u0627\u062F\u0629 \u0644\u064A\u0647\u0627 \u0635\u0641\u062D\u0629 \u0627\u062E\u062A\u0628\u0627\u0631\u0627\u062A \u0644\u0648\u062D\u062F\u0647\u0627 \u2014 \u0628\u0646\u0643 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0648\u0627\u0644\u0643\u0648\u064A\u0632\u0627\u062A \u0648\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u0645\u0627\u062F\u0629 \u0643\u0627\u0645\u0644\u0629\u060C \u0648\u0627\u0644\u0635\u0641\u062D\u0629 \u062F\u064A \u0644\u0644\u0634\u0631\u062D \u0648\u0627\u0644\u0645\u0644\u062E\u0635\u0627\u062A." }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("ol", { className: "zk-list", children: shown.filter(hasTestsPage).map((s) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("li", { children: /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Link, { to: `/s/${s.id}/tests`, className: "zk-card", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("span", { className: "zk-card-body", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-card-title", children: `\u0627\u062E\u062A\u0628\u0627\u0631\u0627\u062A ${s.name}` }),
+            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-card-meta", children: `${ar(testsCount(s))} \u0633\u0624\u0627\u0644` })
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "zk-chev", "aria-hidden": "true", children: "\u2039" })
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "zk-chev", "aria-hidden": "true", children: "\u2039" })
         ] }) }, s.id)) })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Ko, { title: "\u0627\u0644\u0645\u062D\u062A\u0648\u0649 \u062F\u0647 \u0645\u0628\u0646\u064A \u0639\u0644\u0649 \u0625\u064A\u0647", tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: "\u0627\u0644\u0634\u0631\u062D \u0648\u0627\u0644\u0645\u0644\u062E\u0635\u0627\u062A \u0645\u0646\u0642\u0648\u0644\u0629 \u0645\u0646 \u0645\u0644\u0641 \u0645\u0631\u0627\u062C\u0639\u0629 \u0643\u0644 \u0645\u062D\u0627\u0636\u0631\u0629\u060C \u0648\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0645\u0646 \u0635\u0641\u062D\u0627\u062A \xAB\u0627\u062E\u062A\u0628\u0631 \u0646\u0641\u0633\u0643\xBB \u0641\u064A \u0646\u0641\u0633 \u0627\u0644\u0645\u0644\u0641 \u0648\u0645\u0646 \u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0627\u062F\u0629. \u0627\u0644\u0623\u0645\u062B\u0644\u0629 \u0627\u0644\u0631\u0642\u0645\u064A\u0629 \u0628\u062E\u0637\u0648\u0627\u062A\u0647\u0627 \u0627\u0644\u0643\u0627\u0645\u0644\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0646\u0641\u0633\u0647\u060C \u0648\u0627\u0633\u0645 \u0627\u0644\u0645\u0631\u062C\u0639 \u0645\u0643\u062A\u0648\u0628 \u0622\u062E\u0631 \u0643\u0644 \u0645\u062D\u0627\u0636\u0631\u0629." }) })
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Ko, { title: "\u0627\u0644\u0645\u062D\u062A\u0648\u0649 \u062F\u0647 \u0645\u0628\u0646\u064A \u0639\u0644\u0649 \u0625\u064A\u0647", tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: "\u0627\u0644\u0634\u0631\u062D \u0648\u0627\u0644\u0645\u0644\u062E\u0635\u0627\u062A \u0645\u0646\u0642\u0648\u0644\u0629 \u0645\u0646 \u0645\u0644\u0641 \u0645\u0631\u0627\u062C\u0639\u0629 \u0643\u0644 \u0645\u062D\u0627\u0636\u0631\u0629\u060C \u0648\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0645\u0646 \u0635\u0641\u062D\u0627\u062A \xAB\u0627\u062E\u062A\u0628\u0631 \u0646\u0641\u0633\u0643\xBB \u0641\u064A \u0646\u0641\u0633 \u0627\u0644\u0645\u0644\u0641 \u0648\u0645\u0646 \u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0627\u062F\u0629. \u0627\u0644\u0623\u0645\u062B\u0644\u0629 \u0627\u0644\u0631\u0642\u0645\u064A\u0629 \u0628\u062E\u0637\u0648\u0627\u062A\u0647\u0627 \u0627\u0644\u0643\u0627\u0645\u0644\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0646\u0641\u0633\u0647\u060C \u0648\u0627\u0633\u0645 \u0627\u0644\u0645\u0631\u062C\u0639 \u0645\u0643\u062A\u0648\u0628 \u0622\u062E\u0631 \u0643\u0644 \u0645\u062D\u0627\u0636\u0631\u0629." }) })
     ] });
   }
   function App() {
@@ -18168,251 +18291,251 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const [readPct] = (0, import_react31.useState)(0);
     const live = visibleSubjects();
     const liveIds = new Set(live.map((s) => s.id));
-    const mockRoutes = liveIds.has("aud") ? [/* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+    const mockRoutes = liveIds.has("aud") ? [/* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
       Route,
       {
         path: "/s/aud/mock/quiz",
-        element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: AUD_MOCK, title: "\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u2014 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u062E\u0627\u0631\u062C\u064A\u0629", backTo: "/s/aud", progressKey: "aud-mock" })
+        element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: AUD_MOCK, title: "\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u2014 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u062E\u0627\u0631\u062C\u064A\u0629", backTo: "/s/aud", progressKey: "aud-mock" })
       },
       "aud-mock"
     )] : [];
     const issBankRoutes = liveIds.has("iss") ? [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
         Route,
         {
           path: "/s/iss/bank2/quiz",
-          element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: ISS_BANK2, title: "\u0627\u062E\u062A\u0628\u0627\u0631 \u0634\u0627\u0645\u0644 \u2014 \u0642\u0636\u0627\u064A\u0627 \u0625\u062F\u0627\u0631\u064A\u0629 \u0645\u0639\u0627\u0635\u0631\u0629 (\u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u062B\u0627\u0646\u064A)", backTo: "/s/iss", progressKey: "iss-bank2" })
+          element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: ISS_BANK2, title: "\u0627\u062E\u062A\u0628\u0627\u0631 \u0634\u0627\u0645\u0644 \u2014 \u0642\u0636\u0627\u064A\u0627 \u0625\u062F\u0627\u0631\u064A\u0629 \u0645\u0639\u0627\u0635\u0631\u0629 (\u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u062B\u0627\u0646\u064A)", backTo: "/s/iss", progressKey: "iss-bank2" })
         },
         "iss-bank2"
       ),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
         Route,
         {
           path: "/s/iss/bank1/quiz",
-          element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: ISS_BANK1_MCQ, clips: ISS_BANK1_CLIPS, title: "\u062F\u0644\u064A\u0644 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u0623\u0648\u0644 \u2014 \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F", backTo: "/s/iss/tests", progressKey: "iss-bank1" })
+          element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: ISS_BANK1_MCQ, clips: ISS_BANK1_CLIPS, title: "\u062F\u0644\u064A\u0644 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u0623\u0648\u0644 \u2014 \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F", backTo: "/s/iss/tests", progressKey: "iss-bank1" })
         },
         "iss-bank1"
       ),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
         Route,
         {
           path: "/s/iss/bank1tf/quiz",
-          element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: ISS_BANK1_TF, title: "\u062F\u0644\u064A\u0644 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u0623\u0648\u0644 \u2014 \u0635\u062D \u0648\u062E\u0637\u0623", backTo: "/s/iss/tests", progressKey: "iss-bank1tf" })
+          element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: ISS_BANK1_TF, title: "\u062F\u0644\u064A\u0644 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u0623\u0648\u0644 \u2014 \u0635\u062D \u0648\u062E\u0637\u0623", backTo: "/s/iss/tests", progressKey: "iss-bank1tf" })
         },
         "iss-bank1tf"
       ),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
         Route,
         {
           path: "/s/iss/mock/quiz",
-          element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: ISS_MOCK, title: "\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u2014 \u0642\u0636\u0627\u064A\u0627 \u0625\u062F\u0627\u0631\u064A\u0629 \u0645\u0639\u0627\u0635\u0631\u0629", backTo: "/s/iss/tests", progressKey: "iss-mock", hideVoiceNote: true })
+          element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: ISS_MOCK, title: "\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u2014 \u0642\u0636\u0627\u064A\u0627 \u0625\u062F\u0627\u0631\u064A\u0629 \u0645\u0639\u0627\u0635\u0631\u0629", backTo: "/s/iss/tests", progressKey: "iss-mock", hideVoiceNote: true })
         },
         "iss-mock"
       )
     ] : [];
-    const compMockRoutes = liveIds.has("comp") ? [/* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+    const compMockRoutes = liveIds.has("comp") ? [/* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
       Route,
       {
         path: "/s/comp/mock/quiz",
-        element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: COMP_MOCK, title: "\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u2014 \u0645\u062D\u0627\u0633\u0628\u0629 \u0627\u0644\u0634\u0631\u0643\u0627\u062A", backTo: "/s/comp/tests", progressKey: "comp-mock" })
+        element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: COMP_MOCK, title: "\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u2014 \u0645\u062D\u0627\u0633\u0628\u0629 \u0627\u0644\u0634\u0631\u0643\u0627\u062A", backTo: "/s/comp/tests", progressKey: "comp-mock" })
       },
       "comp-mock"
     )] : [];
     const advFinalRoutes = liveIds.has("adv") ? [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
         Route,
         {
           path: "/s/adv/final",
-          element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(AdvFinalPage, {})
+          element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(AdvFinalPage, {})
         },
         "adv-final"
       ),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Route, { path: "/s/adv/topics", element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(AdvTopicsPage, {}) }, "adv-topics")
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Route, { path: "/s/adv/topics", element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(AdvTopicsPage, {}) }, "adv-topics")
     ] : [];
-    const compQuizRoutes = liveIds.has("comp") ? [/* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+    const compQuizRoutes = liveIds.has("comp") ? [/* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
       Route,
       {
         path: "/s/comp/platform-quiz",
-        element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: COMP_PLATFORM_QUIZ, title: "\u0643\u0648\u064A\u0632 \u0645\u062D\u0627\u0633\u0628\u0629 \u0627\u0644\u0634\u0631\u0643\u0627\u062A", backTo: "/s/comp/tests", progressKey: "comp-platform-quiz" })
+        element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: COMP_PLATFORM_QUIZ, title: "\u0643\u0648\u064A\u0632 \u0645\u062D\u0627\u0633\u0628\u0629 \u0627\u0644\u0634\u0631\u0643\u0627\u062A", backTo: "/s/comp/tests", progressKey: "comp-platform-quiz" })
       },
       "comp-platform-quiz"
     )] : [];
-    const advMockRoutes = liveIds.has("adv") ? [/* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+    const advMockRoutes = liveIds.has("adv") ? [/* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
       Route,
       {
         path: "/s/adv/mock/quiz",
-        element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: ADV_MOCK, clips: ADV_MOCK_CLIPS, title: "\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u2014 \u0645\u062D\u0627\u0633\u0628\u0629 \u0625\u062F\u0627\u0631\u064A\u0629 \u0645\u062A\u0642\u062F\u0645\u0629", backTo: "/s/adv", progressKey: "adv-mock" })
+        element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: ADV_MOCK, clips: ADV_MOCK_CLIPS, title: "\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u2014 \u0645\u062D\u0627\u0633\u0628\u0629 \u0625\u062F\u0627\u0631\u064A\u0629 \u0645\u062A\u0642\u062F\u0645\u0629", backTo: "/s/adv", progressKey: "adv-mock" })
       },
       "adv-mock"
     )] : [];
-    const quiz2bRoutes = liveIds.has("aud") ? [/* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+    const quiz2bRoutes = liveIds.has("aud") ? [/* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
       Route,
       {
         path: "/s/aud/quiz2b/quiz",
-        element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: QUIZ2B_TF, title: "\u0643\u0648\u064A\u0632 \u062C\u0632\u0621 \u0662 \u0631\u0642\u0645 \u0661 \u2014 \u062A\u0642\u0631\u064A\u0631 \u0645\u0631\u0627\u0642\u0628 \u0627\u0644\u062D\u0633\u0627\u0628\u0627\u062A", backTo: "/s/aud", progressKey: "aud-quiz2b" })
+        element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: QUIZ2B_TF, title: "\u0643\u0648\u064A\u0632 \u062C\u0632\u0621 \u0662 \u0631\u0642\u0645 \u0661 \u2014 \u062A\u0642\u0631\u064A\u0631 \u0645\u0631\u0627\u0642\u0628 \u0627\u0644\u062D\u0633\u0627\u0628\u0627\u062A", backTo: "/s/aud", progressKey: "aud-quiz2b" })
       },
       "aud-quiz2b"
     )] : [];
-    const extraRoutes = liveIds.has("aud") ? [/* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+    const extraRoutes = liveIds.has("aud") ? [/* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
       Route,
       {
         path: "/s/aud/extra/quiz",
-        element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: AUD_EXTRA, title: "\u0623\u0633\u0626\u0644\u0629 \u0645\u0646 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0634\u0627\u0645\u0644\u0629", backTo: "/s/aud/tests", progressKey: "aud-extra" })
+        element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: AUD_EXTRA, title: "\u0623\u0633\u0626\u0644\u0629 \u0645\u0646 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0634\u0627\u0645\u0644\u0629", backTo: "/s/aud/tests", progressKey: "aud-extra" })
       },
       "aud-extra"
     )] : [];
-    const modelARoutes = liveIds.has("aud") ? [/* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+    const modelARoutes = liveIds.has("aud") ? [/* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
       Route,
       {
         path: "/s/aud/model-a/quiz",
-        element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: MODEL_A_ALL, clips: MODEL_A_CLIPS, title: "\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u2014 \u0627\u0644\u0646\u0645\u0648\u0630\u062C A", backTo: "/s/aud/tests", progressKey: "aud-model-a" })
+        element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: MODEL_A_ALL, clips: MODEL_A_CLIPS, title: "\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u2014 \u0627\u0644\u0646\u0645\u0648\u0630\u062C A", backTo: "/s/aud/tests", progressKey: "aud-model-a" })
       },
       "aud-model-a"
     )] : [];
-    const quiz1Routes = liveIds.has("aud") ? [/* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+    const quiz1Routes = liveIds.has("aud") ? [/* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
       Route,
       {
         path: "/s/aud/quiz1/quiz",
-        element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: QUIZ1, title: "\u0643\u0648\u064A\u0632 \u0631\u0642\u0645 \u0661 \u2014 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629", backTo: "/s/aud", progressKey: "aud-quiz1" })
+        element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: QUIZ1, title: "\u0643\u0648\u064A\u0632 \u0631\u0642\u0645 \u0661 \u2014 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629", backTo: "/s/aud", progressKey: "aud-quiz1" })
       },
       "aud-quiz1"
     )] : [];
-    const quiz2Routes = liveIds.has("aud") ? [/* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+    const quiz2Routes = liveIds.has("aud") ? [/* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
       Route,
       {
         path: "/s/aud/quiz2/quiz",
-        element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: AUD_QUIZ2, title: "\u0627\u0644\u0643\u0648\u064A\u0632 \u0627\u0644\u062A\u0627\u0646\u064A \u2014 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629", backTo: "/s/aud", progressKey: "aud-quiz2" })
+        element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: AUD_QUIZ2, title: "\u0627\u0644\u0643\u0648\u064A\u0632 \u0627\u0644\u062A\u0627\u0646\u064A \u2014 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629", backTo: "/s/aud", progressKey: "aud-quiz2" })
       },
       "aud-quiz2"
     )] : [];
     const bankRoutes = liveIds.has("aud") ? [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
         Route,
         {
           path: "/s/aud/bank/quiz",
-          element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: BANK_P1, title: "\u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u2014 \u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u0623\u0648\u0644", backTo: "/s/aud", progressKey: "aud-bank-2025" })
+          element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: BANK_P1, title: "\u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u2014 \u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u0623\u0648\u0644", backTo: "/s/aud", progressKey: "aud-bank-2025" })
         },
         "aud-bank"
       ),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
         Route,
         {
           path: "/s/aud/bank2/quiz",
-          element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: BANK_P2_TF, title: "\u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u2014 \u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u062B\u0627\u0646\u064A", backTo: "/s/aud", progressKey: "aud-bank-2025-p2" })
+          element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: BANK_P2_TF, title: "\u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u2014 \u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u062B\u0627\u0646\u064A", backTo: "/s/aud", progressKey: "aud-bank-2025-p2" })
         },
         "aud-bank2"
       )
     ] : [];
-    const chapterRoutes = liveIds.has("aud") ? AUD_CHAPTERS.map((c, i) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+    const chapterRoutes = liveIds.has("aud") ? AUD_CHAPTERS.map((c, i) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
       Route,
       {
         path: `/s/aud/ch/${i}/quiz`,
-        element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: c.questions, title: `\u0627\u062E\u062A\u0628\u0627\u0631 ${c.name} \u2014 \u062F/ \u0646\u0639\u0645\u0629 \u0645\u0634\u0627\u0628\u0637`, backTo: "/s/aud", progressKey: `aud-ch${i}` })
+        element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: c.questions, title: `\u0627\u062E\u062A\u0628\u0627\u0631 ${c.name} \u2014 \u062F/ \u0646\u0639\u0645\u0629 \u0645\u0634\u0627\u0628\u0637`, backTo: "/s/aud", progressKey: `aud-ch${i}` })
       },
       `aud-ch${i}`
     )) : [];
     const routes = live.flatMap((s) => [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
         Route,
         {
           path: `/s/${s.id}/tests`,
-          element: hasTestsPage(s) ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(TestsPage, { subject: s }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(SubjectPage, { subject: s })
+          element: hasTestsPage(s) ? /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(TestsPage, { subject: s }) : /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(SubjectPage, { subject: s })
         },
         `${s.id}-tests`
       ),
-      ...s.id === "mkt" ? [/* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+      ...s.id === "mkt" ? [/* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
         Route,
         {
           path: `/s/${s.id}/mock/quiz`,
-          element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: MOCK_MKT, title: "\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u2014 \u0623\u0633\u0648\u0627\u0642 \u0648\u0645\u0646\u0638\u0645\u0627\u062A \u0645\u0627\u0644\u064A\u0629", backTo: `/s/${s.id}/tests`, progressKey: `${s.id}-mock`, hideVoiceNote: true })
+          element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: MOCK_MKT, title: "\u0627\u0645\u062A\u062D\u0627\u0646 \u062A\u062C\u0631\u064A\u0628\u064A \u2014 \u0623\u0633\u0648\u0627\u0642 \u0648\u0645\u0646\u0638\u0645\u0627\u062A \u0645\u0627\u0644\u064A\u0629", backTo: `/s/${s.id}/tests`, progressKey: `${s.id}-mock`, hideVoiceNote: true })
         },
         `${s.id}-mock`
       )] : [],
       ...SHOW_SEC3 && s.id === "mkt" ? [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
           Route,
           {
             path: `/s/${s.id}/sec3/quiz`,
-            element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: SEC3_MCQ, clips: SEC3_MCQ_CLIPS, title: "\u0633\u0643\u0634\u0646 \u0663 \u2014 \u0627\u0644\u0628\u0646\u0648\u0643 \u0627\u0644\u0625\u0633\u0644\u0627\u0645\u064A\u0629: \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F", backTo: `/s/${s.id}/tests`, progressKey: `${s.id}-sec3` })
+            element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: SEC3_MCQ, clips: SEC3_MCQ_CLIPS, title: "\u0633\u0643\u0634\u0646 \u0663 \u2014 \u0627\u0644\u0628\u0646\u0648\u0643 \u0627\u0644\u0625\u0633\u0644\u0627\u0645\u064A\u0629: \u0627\u062E\u062A\u064A\u0627\u0631 \u0645\u0646 \u0645\u062A\u0639\u062F\u062F", backTo: `/s/${s.id}/tests`, progressKey: `${s.id}-sec3` })
           },
           `${s.id}-sec3`
         ),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
           Route,
           {
             path: `/s/${s.id}/sec3tf/quiz`,
-            element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: SEC3_TF, clips: SEC3_TF_CLIPS, title: "\u0633\u0643\u0634\u0646 \u0663 \u2014 \u0627\u0644\u0628\u0646\u0648\u0643 \u0627\u0644\u0625\u0633\u0644\u0627\u0645\u064A\u0629: \u0635\u062D \u0648\u062E\u0637\u0623", backTo: `/s/${s.id}/tests`, progressKey: `${s.id}-sec3tf` })
+            element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: SEC3_TF, clips: SEC3_TF_CLIPS, title: "\u0633\u0643\u0634\u0646 \u0663 \u2014 \u0627\u0644\u0628\u0646\u0648\u0643 \u0627\u0644\u0625\u0633\u0644\u0627\u0645\u064A\u0629: \u0635\u062D \u0648\u062E\u0637\u0623", backTo: `/s/${s.id}/tests`, progressKey: `${s.id}-sec3tf` })
           },
           `${s.id}-sec3tf`
         )
       ] : [],
-      ...s.id === "mkt" ? [/* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+      ...s.id === "mkt" ? [/* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
         Route,
         {
           path: `/s/${s.id}/review/quiz`,
-          element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: MKT_REVIEW_Q, title: "\u0623\u0633\u0626\u0644\u0629 \u0645\u0646 \u0645\u0644\u0641\u0627\u062A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u2014 \u0623\u0633\u0648\u0627\u0642 \u0648\u0645\u0646\u0638\u0645\u0627\u062A \u0645\u0627\u0644\u064A\u0629", backTo: `/s/${s.id}/tests`, progressKey: `${s.id}-review`, hideVoiceNote: true })
+          element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: MKT_REVIEW_Q, title: "\u0623\u0633\u0626\u0644\u0629 \u0645\u0646 \u0645\u0644\u0641\u0627\u062A \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u2014 \u0623\u0633\u0648\u0627\u0642 \u0648\u0645\u0646\u0638\u0645\u0627\u062A \u0645\u0627\u0644\u064A\u0629", backTo: `/s/${s.id}/tests`, progressKey: `${s.id}-review`, hideVoiceNote: true })
         },
         `${s.id}-review`
       )] : [],
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
         Route,
         {
           path: `/s/${s.id}/bank`,
-          element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: s.bank, clips: s.id === "adv" ? ADV_BANK_CLIPS : s.id === "comp" ? COMP_BANK_CLIPS : s.id === "mkt" ? MKT_BANK_CLIPS : s.id === "iss" ? ISS_BANK_CLIPS : void 0, title: `\u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 ${s.name}`, backTo: `/s/${s.id}`, progressKey: `${s.id}-bank` })
+          element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: s.bank, clips: s.id === "adv" ? ADV_BANK_CLIPS : s.id === "comp" ? COMP_BANK_CLIPS : s.id === "mkt" ? MKT_BANK_CLIPS : s.id === "iss" ? ISS_BANK_CLIPS : void 0, title: `\u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 ${s.name}`, backTo: `/s/${s.id}`, progressKey: `${s.id}-bank` })
         },
         `${s.id}-bank`
       ),
       ...s.lectures.flatMap((l2) => [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
           Route,
           {
             path: `/s/${s.id}/l/${l2.n}/quiz`,
-            element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: l2.questions, clips: s.id === "adv" ? ADV_LECTURE_CLIPS[l2.n] : s.id === "comp" ? COMP_LECTURE_CLIPS[l2.n] : s.id === "mkt" ? MKT_LECTURE_CLIPS[l2.n] : s.id === "iss" ? ISS_LECTURE_CLIPS[l2.n] : void 0, title: `\u0627\u062E\u062A\u0628\u0627\u0631 ${s.name} \u2014 \u0645\u062D\u0627\u0636\u0631\u0629 ${l2.n}`, backTo: `/s/${s.id}/l/${l2.n}`, progressKey: lectureProgressKey(s.id, l2.n) })
+            element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: l2.questions, clips: s.id === "adv" ? ADV_LECTURE_CLIPS[l2.n] : s.id === "comp" ? COMP_LECTURE_CLIPS[l2.n] : s.id === "mkt" ? MKT_LECTURE_CLIPS[l2.n] : s.id === "iss" ? ISS_LECTURE_CLIPS[l2.n] : void 0, title: `\u0627\u062E\u062A\u0628\u0627\u0631 ${s.name} \u2014 \u0645\u062D\u0627\u0636\u0631\u0629 ${l2.n}`, backTo: `/s/${s.id}/l/${l2.n}`, progressKey: lectureProgressKey(s.id, l2.n) })
           },
           `${s.id}-${l2.n}-quiz`
         ),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Route, { path: `/s/${s.id}/l/${l2.n}`, element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(LecturePage, { subject: s, n: l2.n }) }, `${s.id}-${l2.n}`)
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Route, { path: `/s/${s.id}/l/${l2.n}`, element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(LecturePage, { subject: s, n: l2.n }) }, `${s.id}-${l2.n}`)
       ]),
-      ...s.platform.map((p) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+      ...s.platform.map((p) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
         Route,
         {
           path: `/s/${s.id}/p/${p.n}`,
-          element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(PlatformPage, { subject: s, n: p.n, kind: "p" })
+          element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(PlatformPage, { subject: s, n: p.n, kind: "p" })
         },
         `${s.id}-p-${p.n}`
       )),
-      ...s.sessions.map((p) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+      ...s.sessions.map((p) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
         Route,
         {
           path: `/s/${s.id}/x/${p.n}`,
-          element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(PlatformPage, { subject: s, n: p.n, kind: "x" })
+          element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(PlatformPage, { subject: s, n: p.n, kind: "x" })
         },
         `${s.id}-x-${p.n}`
       )),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Route, { path: `/s/${s.id}`, element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(SubjectPage, { subject: s }) }, s.id)
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Route, { path: `/s/${s.id}`, element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(SubjectPage, { subject: s }) }, s.id)
     ]);
     const legacy = liveIds.has("zakat") ? subjects[0].lectures.flatMap((l2) => [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
         Route,
         {
           path: `/l${l2.n}/quiz`,
-          element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Quiz, { questions: l2.questions, title: `\u0627\u062E\u062A\u0628\u0627\u0631 \u0645\u062D\u0627\u0633\u0628\u0629 \u0627\u0644\u0632\u0643\u0627\u0629 \u2014 \u0645\u062D\u0627\u0636\u0631\u0629 ${l2.n}`, backTo: `/l${l2.n}`, progressKey: `zakat-${l2.n}` })
+          element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Quiz, { questions: l2.questions, title: `\u0627\u062E\u062A\u0628\u0627\u0631 \u0645\u062D\u0627\u0633\u0628\u0629 \u0627\u0644\u0632\u0643\u0627\u0629 \u2014 \u0645\u062D\u0627\u0636\u0631\u0629 ${l2.n}`, backTo: `/l${l2.n}`, progressKey: `zakat-${l2.n}` })
         },
         `old-${l2.n}-q`
       ),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Route, { path: `/l${l2.n}`, element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(LecturePage, { subject: subjects[0], n: l2.n }) }, `old-${l2.n}`)
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Route, { path: `/l${l2.n}`, element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(LecturePage, { subject: subjects[0], n: l2.n }) }, `old-${l2.n}`)
     ]) : [];
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(cu, { lang: "ar", dir: "rtl", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "zk-readbar", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { style: { width: `${readPct}%` } }) }),
+    return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(cu, { lang: "ar", dir: "rtl", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-readbar", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { style: { width: `${readPct}%` } }) }),
       "        ",
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("nav", { className: "file-nav zk-nav", "aria-label": "\u0635\u0641\u062D\u0627\u062A \u0627\u0644\u0645\u0648\u0642\u0639", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("img", { className: "zk-logo", src: ame_logo_default, alt: "AME Senior 27", width: 76, height: 40 }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "zk-nav-links", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(NavLink, { to: "/", end: true, children: "\u0627\u0644\u0645\u0648\u0627\u062F" }),
-          (focusNow() ? live : live.slice(0, 2)).map((s) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(NavLink, { to: `/s/${s.id}`, children: s.name.split(" ").slice(0, 2).join(" ") }, s.id)),
-          !focusPaused() && /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(NavLink, { to: "/ask", children: "\u0627\u0633\u0623\u0644\u0646\u064A" })
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("nav", { className: "file-nav zk-nav", "aria-label": "\u0635\u0641\u062D\u0627\u062A \u0627\u0644\u0645\u0648\u0642\u0639", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("img", { className: "zk-logo", src: ame_logo_default, alt: SITE_TAGLINE, width: 76, height: 40 }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-nav-links", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(NavLink, { to: "/", end: true, children: "\u0627\u0644\u0645\u0648\u0627\u062F" }),
+          (focusNow() ? live : live.slice(0, 2)).map((s) => /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(NavLink, { to: `/s/${s.id}`, children: s.name.split(" ").slice(0, 2).join(" ") }, s.id)),
+          !focusPaused() && /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(NavLink, { to: "/ask", children: "\u0627\u0633\u0623\u0644\u0646\u064A" })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
           "button",
           {
             type: "button",
@@ -18423,7 +18546,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           }
         )
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Routes, { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Routes, { children: [
         legacy,
         routes,
         mockRoutes,
@@ -18439,16 +18562,16 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         quiz2Routes,
         bankRoutes,
         chapterRoutes,
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Route, { path: "/ask", element: focusPaused() ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Home, {}) : /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(AskPage, {}) }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Route, { path: "/", element: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Home, {}) })
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Route, { path: "/ask", element: focusPaused() ? /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Home, {}) : /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(AskPage, {}) }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Route, { path: "/", element: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Home, {}) })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Xo, { children: "\u0623\u064A \u0631\u0642\u0645 \u0645\u0634 \u0645\u062A\u0623\u0643\u062F \u0645\u0646\u0647\u060C \u0631\u0627\u062C\u0639\u0647 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0623\u0635\u0644\u064A." })
+      /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Xo, { children: "\u0623\u064A \u0631\u0642\u0645 \u0645\u0634 \u0645\u062A\u0623\u0643\u062F \u0645\u0646\u0647\u060C \u0631\u0627\u062C\u0639\u0647 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0623\u0635\u0644\u064A." })
     ] });
   }
 
   // src/main.tsx
-  var import_jsx_runtime29 = __toESM(require_jsx_runtime());
-  (0, import_client.createRoot)(document.getElementById("root")).render(/* @__PURE__ */ (0, import_jsx_runtime29.jsx)(FileRouter, { children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(App, {}) }));
+  var import_jsx_runtime30 = __toESM(require_jsx_runtime());
+  (0, import_client.createRoot)(document.getElementById("root")).render(/* @__PURE__ */ (0, import_jsx_runtime30.jsx)(FileRouter, { children: /* @__PURE__ */ (0, import_jsx_runtime30.jsx)(App, {}) }));
 })();
 /*! Bundled license information:
 
