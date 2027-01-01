@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#10344a">
 <title>موقع المنهج — أسئلة ومراجعات وفهم</title>
+<style>
+/* Static hosting only: the bundle pins #root to the viewer frame (overflow:visible!important),
+   which clips the page at one screen when the site is served on its own. The rule is scoped to
+   html.static-host, which the shim adds only when the page is top-level (not inside the File
+   viewer, where the frame itself is the scroller). Higher specificity beats the injected rule. */
+html.static-host body #root { overflow-y: auto !important; -webkit-overflow-scrolling: touch; overscroll-behavior-y: contain; }
+</style>
 <script>
 /* Static-host shim. The bundle was built for the Instinct file viewer and expects
    window.instinctFile (initial route, route bridge, visitor storage). On a plain
@@ -14,6 +21,8 @@
    normalised to the site root on load, so the bundle's relative asset URLs
    ("./assets/...") resolve from the root on every page, not just the home page. */
 (function () {
+  var topLevel = window.parent === window;
+  if (topLevel) document.documentElement.className += " static-host";
   var seg = location.pathname.split("/")[1] || "";
   var base = seg ? "/" + seg : "";
   function appPath() {
@@ -56,16 +65,21 @@
   css.rel = "stylesheet";
   css.href = base + "/main.css";
   document.head.appendChild(css);
+  function fixScroll() {
+    if (!topLevel) return;
+    var st = document.createElement("style");
+    st.textContent = "html.static-host body #root{overflow-y:auto !important;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain}";
+    document.head.appendChild(st);
+  }
+  fixScroll();
   document.addEventListener("DOMContentLoaded", function () {
     var js = document.createElement("script");
     js.src = base + "/main.js";
+    js.onload = fixScroll;
     document.body.appendChild(js);
   });
 })();
 </script>
-<style>
-  #root { overflow-y: auto !important; -webkit-overflow-scrolling: touch; overscroll-behavior-y: contain; }
-</style>
 </head>
 <body>
 <div id="root"></div>

@@ -5995,6 +5995,23 @@ html[data-theme=dark] .file-button[data-variant=secondary] {
   border-color: var(--zk-gold) !important;
   color: var(--zk-gold) !important;
 }
+html[data-theme=dark] .zk-options .file-button {
+  border-color: #2b4356 !important;
+  color: var(--zk-ink) !important;
+}
+html[data-theme=dark] .zk-options .file-button:hover {
+  border-color: var(--zk-gold) !important;
+}
+html[data-theme=dark] .zk-opt-right .file-button,
+html[data-theme=dark] .zk-opt-right .file-button[disabled] {
+  border-color: var(--zk-ok) !important;
+  color: var(--zk-ink) !important;
+}
+html[data-theme=dark] .zk-opt-wrong .file-button,
+html[data-theme=dark] .zk-opt-wrong .file-button[disabled] {
+  border-color: var(--ds-red) !important;
+  color: var(--zk-ink) !important;
+}
 .zk-q-text {
   color: var(--zk-ink);
 }
@@ -6207,5 +6224,55 @@ html[data-theme=dark] .zk-card:hover {
 html[data-theme=dark] .zk-num {
   background: var(--zk-gold-soft);
   color: var(--zk-gold);
+}
+.zk-logo {
+  flex: 0 0 auto;
+  height: 30px;
+  width: auto;
+  display: block;
+  margin-inline-end: 6px;
+}
+html[data-theme=dark] .zk-logo {
+  filter: none;
+}
+@media (max-width: 400px) {
+  .zk-logo {
+    height: 26px;
+    margin-inline-end: 2px;
+  }
+}
+nav.file-nav.zk-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.zk-logo {
+  order: 1;
+}
+.zk-theme {
+  order: 2;
+  margin-inline-start: auto;
+}
+.zk-nav-links {
+  order: 3;
+  flex: 1 0 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+@media (min-width: 720px) {
+  .zk-nav-links {
+    order: 2;
+    flex: 0 1 auto;
+    margin-inline-end: 8px;
+  }
+  .zk-theme {
+    order: 3;
+  }
+  .zk-logo {
+    height: 34px;
+  }
 }
 /*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/
