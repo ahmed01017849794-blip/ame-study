@@ -11,10 +11,10 @@
 (function () {
   var seg = location.pathname.split("/")[1] || "";
   var base = seg ? "/" + seg : "";
-  function currentRoute() {
+  /* full path, base included: the router is given the base as its basename */
+  function currentPath() {
     var p = location.pathname;
-    if (base && p.indexOf(base) === 0) p = p.slice(base.length);
-    if (p === "/index.html") p = "/";
+    if (/\/index\.html$/.test(p)) p = p.replace(/index\.html$/, "");
     if (!p) p = "/";
     return p + location.search + location.hash;
   }
@@ -33,7 +33,7 @@
     return Promise.resolve({ status: "memory" });
   }
   window.instinctFile = {
-    initialRoute: currentRoute(),
+    initialRoute: currentPath(),
     basename: base || "/",
     route: function (p) {
       try { history.replaceState(history.state, "", base + p); } catch (e) {}
