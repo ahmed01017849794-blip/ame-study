@@ -12545,7 +12545,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     return null;
   }
   function FileRouter({ children }) {
-    return /* @__PURE__ */ (0, import_jsx_runtime26.jsxs)(MemoryRouter, { initialEntries: [window.instinctFile.initialRoute], children: [
+    return /* @__PURE__ */ (0, import_jsx_runtime26.jsxs)(MemoryRouter, { initialEntries: [window.instinctFile.initialRoute], basename: window.instinctFile.basename || "/", children: [
       /* @__PURE__ */ (0, import_jsx_runtime26.jsx)(RouteBridge, {}),
       children
     ] });

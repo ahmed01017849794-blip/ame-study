@@ -34,6 +34,7 @@
   }
   window.instinctFile = {
     initialRoute: currentRoute(),
+    basename: base || "/",
     route: function (p) {
       try { history.replaceState(history.state, "", base + p); } catch (e) {}
     },
