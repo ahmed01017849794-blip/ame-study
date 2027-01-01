@@ -8,16 +8,21 @@
 <script>
 /* Static-host shim. The bundle was built for the Instinct file viewer and expects
    window.instinctFile (initial route, route bridge, visitor storage). On a plain
-   static host we provide those here, backed by localStorage, and load the assets
-   from the site's own root so deep links served by 404.html also resolve. */
+   static host we provide those here, backed by localStorage.
+
+   Addresses are kept in hash form (/ame-study/#/s/iss/...) and the document URL is
+   normalised to the site root on load, so the bundle's relative asset URLs
+   ("./assets/...") resolve from the root on every page, not just the home page. */
 (function () {
   var seg = location.pathname.split("/")[1] || "";
   var base = seg ? "/" + seg : "";
-  function currentPath() {
+  function appPath() {
+    if (location.hash.indexOf("#/") === 0) return location.hash.slice(1);
     var p = location.pathname;
-    if (/\/index\.html$/.test(p)) p = p.replace(/index\.html$/, "");
+    if (base && p.indexOf(base) === 0) p = p.slice(base.length);
+    if (/\/index\.html$/.test(p)) p = p.replace(/\/index\.html$/, "");
     if (!p) p = "/";
-    return p + location.search + location.hash;
+    return p + location.search;
   }
   function request(op, args) {
     args = args || {};
@@ -33,11 +38,17 @@
     } catch (e) {}
     return Promise.resolve({ status: "memory" });
   }
+  var start = appPath();
+  try {
+    if (location.hash.indexOf("#/") !== 0 && start !== "/") {
+      history.replaceState(null, "", base + "/#" + start);
+    }
+  } catch (e) {}
   window.instinctFile = {
-    initialRoute: currentPath(),
+    initialRoute: base + start,
     basename: base || "/",
     route: function (p) {
-      try { history.replaceState(history.state, "", base + p); } catch (e) {}
+      try { history.replaceState(null, "", base + "/#" + p); } catch (e) {}
     },
     request: request
   };
