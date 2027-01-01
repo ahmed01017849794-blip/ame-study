@@ -6,12 +6,13 @@
 <meta name="theme-color" content="#10344a">
 <title>موقع المنهج — أسئلة ومراجعات وفهم</title>
 <script>
-/* static-host shim: the bundle was built for the Instinct file viewer and expects
-   window.instinctFile. Provide the parts it uses, backed by localStorage. */
+/* Static-host shim. The bundle was built for the Instinct file viewer and expects
+   window.instinctFile (initial route, route bridge, visitor storage). On a plain
+   static host we provide those here, backed by localStorage, and load the assets
+   from the site's own root so deep links served by 404.html also resolve. */
 (function () {
   var seg = location.pathname.split("/")[1] || "";
   var base = seg ? "/" + seg : "";
-  /* full path, base included: the router is given the base as its basename */
   function currentPath() {
     var p = location.pathname;
     if (/\/index\.html$/.test(p)) p = p.replace(/index\.html$/, "");
@@ -40,12 +41,19 @@
     },
     request: request
   };
+  var css = document.createElement("link");
+  css.rel = "stylesheet";
+  css.href = base + "/main.css";
+  document.head.appendChild(css);
+  document.addEventListener("DOMContentLoaded", function () {
+    var js = document.createElement("script");
+    js.src = base + "/main.js";
+    document.body.appendChild(js);
+  });
 })();
 </script>
-<link rel="stylesheet" href="./main.css">
 </head>
 <body>
 <div id="root"></div>
-<script src="./main.js"></script>
 </body>
 </html>
