@@ -17661,7 +17661,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const bankFp = questions[0]?.q || "";
     const savedRun = resumeMap[progressKey];
     const canResume = !!savedRun && savedRun.fp === bankFp && savedRun.i > 0 && savedRun.i < questions.length;
-    const [banner, setBanner] = (0, import_react31.useState)(canResume);
+    const [resumeHidden, setResumeHidden] = (0, import_react31.useState)(false);
+    const showResume = canResume && !resumeHidden;
     const remember = (nextIdx, nextAnswers) => {
       setResumeMap({ ...resumeMap, [progressKey]: { i: nextIdx, a: nextAnswers, fp: bankFp } });
     };
@@ -17805,20 +17806,20 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(import_jsx_runtime29.Fragment, { children: [
       /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(Do, { title, fact: `\u0633\u0624\u0627\u0644 ${ar(idx + 1)} \u0645\u0646 ${ar(questions.length)}` }),
       /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-progress", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { style: { width: `${Math.round(idx / questions.length * 100)}%` } }) }),
-      banner && canResume && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-resume", children: [
+      showResume && /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-resume", children: [
         /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { children: `\u0648\u0642\u0641\u062A \u0639\u0646\u062F \u0633\u0624\u0627\u0644 ${ar(savedRun.i + 1)} \u2014 \u0625\u062C\u0627\u0628\u0627\u062A\u0643 \u0627\u0644\u0644\u064A \u0641\u0627\u062A\u062A \u0645\u062D\u0641\u0648\u0638\u0629.` }),
         /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "zk-resume-actions", children: [
           /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(ne2, { variant: "primary", onClick: () => {
             setIdx(savedRun.i);
             setAnswers(savedRun.a.slice(0, savedRun.i));
             setPicked(null);
-            setBanner(false);
+            setResumeHidden(true);
           }, children: `\u0643\u0645\u0651\u0644 \u0645\u0646 \u0633\u0624\u0627\u0644 ${ar(savedRun.i + 1)}` }),
           /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(ne2, { variant: "secondary", onClick: () => {
             setIdx(0);
             setAnswers([]);
             setPicked(null);
-            setBanner(false);
+            setResumeHidden(true);
             setResumeMap({ ...resumeMap, [progressKey]: { i: 0, a: [], fp: bankFp } });
           }, children: "\u0627\u0628\u062F\u0623 \u0645\u0646 \u0627\u0644\u0623\u0648\u0644" })
         ] })
@@ -17952,7 +17953,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "zk-tabs", role: "tablist", children: [
         { v: "understand", l: "\u0641\u0647\u0645", s: "\u0634\u0631\u062D \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0629" },
         { v: "summary", l: "\u0645\u0644\u062E\u0635", s: "\u0623\u0647\u0645 \u0627\u0644\u0646\u0642\u0627\u0637" },
-        { v: "quiz", l: "\u0627\u062E\u062A\u0628\u0631 \u0646\u0641\u0633\u0643", s: best !== void 0 ? `\u0623\u0641\u0636\u0644 \u0646\u062A\u064A\u062C\u0629 ${best}/${lecture.questions.length}` : `${lecture.questions.length} ${lecture.questions.length >= 3 && lecture.questions.length <= 10 ? "\u0623\u0633\u0626\u0644\u0629" : "\u0633\u0624\u0627\u0644"}` }
+        { v: "quiz", l: "\u0627\u062E\u062A\u0628\u0631 \u0646\u0641\u0633\u0643", s: best !== void 0 ? `\u0623\u0641\u0636\u0644 \u0646\u062A\u064A\u062C\u0629 ${best}/${lecture.questions.length}` : `${ar(lecture.questions.length)} ${lecture.questions.length >= 3 && lecture.questions.length <= 10 ? "\u0623\u0633\u0626\u0644\u0629" : "\u0633\u0624\u0627\u0644"}` }
       ].map((t) => /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(
         "button",
         {
