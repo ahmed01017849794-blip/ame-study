@@ -6430,4 +6430,32 @@ html[data-theme=dark] .zk-back:hover {
 .zk-resume-actions .file-button {
   flex: 1 1 auto;
 }
+body,
+body * {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+input,
+textarea,
+select,
+[contenteditable=true] {
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  user-select: text;
+  -webkit-touch-callout: default;
+}
+@media print {
+  body > *:not(.zk-print-note) {
+    display: none !important;
+  }
+  body::before {
+    content: "\627\644\645\62d\62a\648\649  \62f\647  \644\644\645\630\627\643\631\629  \639\644\649  \627\644\645\648\642\639\60c  \648\627\644\637\628\627\639\629  \645\642\641\648\644\629.";
+    display: block;
+    padding: 24px;
+    font: 600 16px/1.6 system-ui, sans-serif;
+    color: #10344a;
+  }
+}
 /*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/
